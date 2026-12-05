@@ -936,3 +936,145 @@
         label: Before 2032
         deadline: 2031-12-31
   primary_venue: polymarket
+- id: trump-impeached-house
+  name: House impeaches Trump
+  description: Date the US House passes articles of impeachment against President Trump (Senate trial or removal
+    not required)
+  category: politics
+  notes: 'Both venues: the House passes at least one article of impeachment against President Trump; Senate trial,
+    conviction or removal not needed. Kalshi also requires that he still holds office when it passes. Kalshi is
+    primary (10 points). Both ladders jump in early 2027, when the new Congress is seated.'
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXIMPEACH
+      shape: cumulative
+      markets:
+      - ticker: KXIMPEACH-27-JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXIMPEACH-27-FEB01
+        label: Before Feb 1, 2027
+        deadline: 2027-01-31
+      - ticker: KXIMPEACH-27-MAR01
+        label: Before Mar 1, 2027
+        deadline: 2027-02-28
+      - ticker: KXIMPEACH-27-APR01
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+      - ticker: KXIMPEACH-27-MAY01
+        label: Before May 1, 2027
+        deadline: 2027-04-30
+      - ticker: KXIMPEACH-27-JUN01
+        label: Before Jun 1, 2027
+        deadline: 2027-05-31
+      - ticker: KXIMPEACH-27-JUL01
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+      - ticker: KXIMPEACH-27-AUG01
+        label: Before Aug 1, 2027
+        deadline: 2027-07-31
+      - ticker: KXIMPEACH-27-OCT01
+        label: Before Oct 1, 2027
+        deadline: 2027-09-30
+      - ticker: KXIMPEACH-28-JAN01
+        label: Before Jan 1, 2028
+        deadline: 2027-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: will-trump-be-impeached-by-december-31-2026
+      shape: cumulative
+      markets:
+      - id: '568116'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '4595916'
+        label: June 30, 2027
+        deadline: 2027-06-30
+      - id: '4595915'
+        label: December 31, 2027
+        deadline: 2027-12-31
+  primary_venue: kalshi
+- id: hegseth-impeached
+  name: House impeaches Pete Hegseth
+  description: Date the US House adopts at least one article of impeachment against Pete Hegseth
+  category: politics
+  notes: 'Both venues: the House adopts at least one article of impeachment against Pete Hegseth. Difference: Polymarket
+    resolves No at once if he permanently leaves office first; Kalshi''s rules don''t say. Kalshi is primary (5
+    points).'
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXHEGSETHIMPEACH-27JUL01
+      shape: cumulative
+      markets:
+      - ticker: KXHEGSETHIMPEACH-27JUL01-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXHEGSETHIMPEACH-27JUL01-27FEB01
+        label: Before Feb 1, 2027
+        deadline: 2027-01-31
+      - ticker: KXHEGSETHIMPEACH-27JUL01-27MAR01
+        label: Before Mar 1, 2027
+        deadline: 2027-02-28
+      - ticker: KXHEGSETHIMPEACH-27JUL01-27APR01
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+      - ticker: KXHEGSETHIMPEACH-27JUL01-27JUL01
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+    polymarket:
+      platform: polymarket
+      event_slug: pete-hegseth-impeached-by-june-30
+      shape: cumulative
+      markets:
+      - id: '2724048'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '5608146'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '5608145'
+        label: June 30, 2027
+        deadline: 2027-06-30
+  primary_venue: kalshi
+- id: trump-kim-meeting
+  name: Trump and Kim Jong Un meet in person
+  description: Date Donald Trump and Kim Jong Un next meet and interact in person
+  category: politics
+  notes: 'Both venues: Trump and Kim Jong Un are physically together and directly interact (handshake, conversation);
+    calls, letters, intermediaries or mere co-attendance don''t count. Kalshi is primary (4 points); its later points
+    are thin (under 4k contracts).'
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXTRUMPKIMMEET-29JAN01
+      shape: cumulative
+      markets:
+      - ticker: KXTRUMPKIMMEET-29JAN01-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXTRUMPKIMMEET-29JAN01-27JUL01
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+      - ticker: KXTRUMPKIMMEET-29JAN01-28JAN01
+        label: Before Jan 1, 2028
+        deadline: 2027-12-31
+      - ticker: KXTRUMPKIMMEET-29JAN01-29JAN01
+        label: Before Jan 1, 2029
+        deadline: 2028-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: trump-meets-with-kim-jong-un-by
+      shape: cumulative
+      markets:
+      - id: '6946448'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '6946449'
+        label: June 30, 2027
+        deadline: 2027-06-30
+      - id: '6946450'
+        label: December 31, 2027
+        deadline: 2027-12-31
+  primary_venue: kalshi

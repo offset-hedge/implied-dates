@@ -8,7 +8,7 @@ Prices are the YES midpoint when the spread is ≤ $0.10, else last trade. Kalsh
 
 | # | event | qualifies via | venues (points) | headline venue | implied date | median | P(by cap) | headline volume | flags |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | OpenAI IPO | both venues | kalshi (10), polymarket (3) | kalshi | Jul 31, 2027 | Sep 27, 2027 | 50% by Sep 30, 2027 | 369k ct | — |
+| 1 | OpenAI IPO | both venues | kalshi (10), polymarket (3) | kalshi | Jul 29, 2027 | Sep 23, 2027 | 52% by Sep 30, 2027 | 369k ct | — |
 | 2 | Databricks IPO | 13 points (> 10) | kalshi (13) | kalshi | Nov 4, 2027 | after Dec 31, 2027 | 38% by Dec 31, 2027 | 26k ct | mostly_capped, thin |
 | 3 | Next Fed rate cut | both venues | kalshi (5), polymarket (6) | kalshi | Oct 24, 2027 | Sep 14, 2027 | 92% by Dec 31, 2028 | 33k ct | thin |
 | 4 | GTA VI Online release | both venues | kalshi (5), polymarket (3) | kalshi | Jul 22, 2027 | Jul 18, 2027 | 82% by Dec 31, 2027 | 1,361k ct | — |
@@ -17,14 +17,17 @@ Prices are the YES midpoint when the spread is ≤ $0.10, else last trade. Kalsh
 | 7 | Claude 6 release | both venues | kalshi (5), polymarket (4) | kalshi | May 3, 2027 | Apr 6, 2027 | 92% by Dec 30, 2027 | 144k ct | — |
 | 8 | Tesla–SpaceX merger announced | both venues | kalshi (10), polymarket (5) | kalshi | Jan 31, 2027 | Jan 6, 2027 | 96% by Dec 31, 2027 | 1,160k ct | — |
 | 9 | Marijuana rescheduled | 12 points (> 10) | kalshi (12) | kalshi | Oct 12, 2027 | Jun 5, 2027 | 80% by Jan 19, 2029 | 1,160k ct | — |
-| 10 | Starship Flight Test 16 launch | both venues | kalshi (6), polymarket (3) | kalshi | Jan 4, 2027 | Dec 30, 2026 | 98% by Mar 31, 2027 | 101k ct | — |
-| 11 | Next Claude Opus (5.6+) release | both venues | polymarket (12), kalshi (4) | polymarket | Dec 27, 2026 | Dec 24, 2026 | 96% by Jan 31, 2027 | 122k $ | isotonic_adjusted, wide |
+| 10 | Starship Flight Test 16 launch | both venues | kalshi (6), polymarket (3) | kalshi | Jan 3, 2027 | Dec 29, 2026 | 98% by Mar 31, 2027 | 101k ct | — |
+| 11 | Next Claude Opus (5.6+) release | both venues | polymarket (12), kalshi (4) | polymarket | Dec 26, 2026 | Dec 24, 2026 | 96% by Jan 31, 2027 | 124k $ | wide |
 | 12 | OpenAI GPT Astra 6.3+ release | both venues | kalshi (5), polymarket (3) | kalshi | Jan 5, 2027 | Dec 27, 2026 | 88% by Feb 27, 2027 | 47k ct | isotonic_adjusted, thin |
 | 13 | Next Gemini Carbon (4.1+) release | 26 points (> 10) | polymarket_buckets (26) | polymarket_buckets | Dec 29, 2026 | after Dec 31, 2026 | 15% by Dec 31, 2026 | 56k $ | mostly_capped, thin, wide |
 | 14 | A company announces it has achieved AGI | 11 points (> 10) | kalshi (11) | kalshi | Aug 13, 2028 | Dec 24, 2027 | 81% by Dec 31, 2030 | 365k ct | — |
 | 15 | RSA-2048 factored | both venues | polymarket (6), kalshi (5) | polymarket | Sep 2, 2028 | after Dec 31, 2028 | 26% by Dec 31, 2028 | 1,217k $ | mostly_capped |
 | 16 | Polynomial-time classical factoring algorithm found | both venues | kalshi (5), polymarket (3) | kalshi | Jul 12, 2031 | Sep 18, 2030 | 53% by Dec 31, 2034 | 55k ct | thin |
-| 17 | RSA-1024 factored | both venues | polymarket (4), kalshi (5) | polymarket | Mar 25, 2028 | Sep 17, 2028 | 52% by Dec 31, 2028 | 54k $ | thin |
+| 17 | RSA-1024 factored | both venues | polymarket (4), kalshi (5) | polymarket | Mar 27, 2028 | Sep 17, 2028 | 52% by Dec 31, 2028 | 54k $ | thin |
+| 18 | House impeaches Trump | both venues | kalshi (10), polymarket (3) | kalshi | Sep 1, 2027 | Oct 11, 2027 | 62% by Dec 31, 2027 | 6,279k ct | — |
+| 19 | House impeaches Pete Hegseth | both venues | kalshi (5), polymarket (3) | kalshi | May 3, 2027 | Jun 26, 2027 | 50% by Jun 30, 2027 | 848k ct | — |
+| 20 | Trump and Kim Jong Un meet in person | both venues | kalshi (4), polymarket (3) | kalshi | May 15, 2028 | after Dec 31, 2028 | 46% by Dec 31, 2028 | 53k ct | mostly_capped, thin |
 
 ## Ladder points
 
@@ -34,9 +37,9 @@ _Date OpenAI completes its IPO (Polymarket: first sale of stock to the public; K
 
 > Venues define the event slightly differently: Kalshi resolves when the S-1 is declared effective, the IPO is priced, or a ticker is assigned (typically 0-2 days before first trade); Polymarket resolves on the first sale of stock to the public. Treated as the same event; expect Kalshi to lead by a day or so.
 
-Cross-venue at common cap Jun 30, 2027: kalshi → Jun 8, 2027 (P beyond 64%); polymarket → Jun 1, 2027 (P beyond 64%) — max difference 7 days.
+Cross-venue at common cap Jun 30, 2027: kalshi → Jun 6, 2027 (P beyond 64%); polymarket → Jun 1, 2027 (P beyond 64%) — max difference 5 days.
 
-**kalshi** — `KXIPOOPENAI` (cumulative); implied Jul 31, 2027, median Sep 27, 2027, P(by cap) 50%, volume 369k ct, flags: —
+**kalshi** — `KXIPOOPENAI` (cumulative); implied Jul 29, 2027, median Sep 23, 2027, P(by cap) 52%, volume 369k ct, flags: —
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
@@ -45,11 +48,11 @@ Cross-venue at common cap Jun 30, 2027: kalshi → Jun 8, 2027 (P beyond 64%); p
 | 2027-02-28 | KXIPOOPENAI-27MAR01 | Before Mar 1, 2027 | 5.5% | midpoint | 0.04 / 0.07 | 5.5% | 32k ct |
 | 2027-03-31 | KXIPOOPENAI-27APR01 | Before Apr 1, 2027 | 14% | midpoint | 0.12 / 0.15 | 14% | 45k ct |
 | 2027-04-30 | KXIPOOPENAI-27MAY01 | Before May 1, 2027 | 16% | midpoint | 0.13 / 0.18 | 16% | 26k ct |
-| 2027-05-31 | KXIPOOPENAI-27JUN01 | Before Jun 1, 2027 | 18% | midpoint | 0.15 / 0.2 | 18% | 40k ct |
+| 2027-05-31 | KXIPOOPENAI-27JUN01 | Before Jun 1, 2027 | 23% | midpoint | 0.2 / 0.26 | 23% | 40k ct |
 | 2027-06-30 | KXIPOOPENAI-DATE-27JUL01 | Before Jul 1, 2027 | 36% | midpoint | 0.33 / 0.38 | 36% | 4k ct |
 | 2027-07-31 | KXIPOOPENAI-DATE-27AUG01 | Before Aug 1, 2027 | 40% | midpoint | 0.37 / 0.44 | 40% | 914 ct |
-| 2027-08-31 | KXIPOOPENAI-DATE-27SEP01 | Before Sep 1, 2027 | 45% | midpoint | 0.41 / 0.49 | 45% | 970 ct |
-| 2027-09-30 | KXIPOOPENAI-DATE-27OCT01 | Before Oct 1, 2027 | 50% | midpoint | 0.48 / 0.53 | 50% | 3k ct |
+| 2027-08-31 | KXIPOOPENAI-DATE-27SEP01 | Before Sep 1, 2027 | 45% | midpoint | 0.41 / 0.49 | 45% | 990 ct |
+| 2027-09-30 | KXIPOOPENAI-DATE-27OCT01 | Before Oct 1, 2027 | 52% | midpoint | 0.49 / 0.54 | 52% | 3k ct |
 
 **polymarket** — `openai-ipo-by` (cumulative); implied Jun 1, 2027, median after Jun 30, 2027, P(by cap) 36%, volume 1,202k $, flags: mostly_capped
 
@@ -163,7 +166,7 @@ Cross-venue at common cap Mar 31, 2027: kalshi → Mar 8, 2027 (P beyond 61%); p
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31 | 6264970 | December 31, 2026 | 1.6% | midpoint | 0.015 / 0.017 | 1.6% | 70k $ |
+| 2026-12-31 | 6264970 | December 31, 2026 | 1.6% | midpoint | 0.014 / 0.017 | 1.6% | 70k $ |
 | 2027-03-31 | 6264969 | March 31, 2027 | 38% | midpoint | 0.38 / 0.39 | 38% | 46k $ |
 | 2027-06-30 | 5144353 | June 30, 2027 | 71% | midpoint | 0.68 / 0.74 | 71% | 29k $ |
 | 2027-12-31 | 5144354 | December 31, 2027 | 83% | midpoint | 0.82 / 0.84 | 83% | 16k $ |
@@ -172,8 +175,8 @@ Cross-venue at common cap Mar 31, 2027: kalshi → Mar 8, 2027 (P beyond 61%); p
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31 | 6264956 | Before January 2027 | 2.4% | midpoint | 0.017 / 0.031 | 2.4% | 19k $ |
-| 2027-01-31 | 6264957 | January 2027 | 12% | midpoint | 0.12 / 0.124 | 15% | 32k $ |
+| 2026-12-31 | 6264956 | Before January 2027 | 2.3% | midpoint | 0.016 / 0.03 | 2.3% | 19k $ |
+| 2027-01-31 | 6264957 | January 2027 | 12% | midpoint | 0.122 / 0.125 | 15% | 32k $ |
 | 2027-02-28 | 6264958 | February 2027 | 15% | midpoint | 0.14 / 0.152 | 29% | 14k $ |
 | 2027-03-31 | 6264959 | March 2027 | 12% | midpoint | 0.117 / 0.118 | 41% | 31k $ |
 | beyond | 6264960 | After March 2027 | 60% | midpoint | 0.59 / 0.6 | — | 73k $ |
@@ -184,7 +187,7 @@ _Date Apple releases the base iPhone 18 to the public (US availability)_
 
 > Kalshi's 'iPhone 18' ladder is in practice the base model: its 'Before Oct 1, 2026' market settled No after the Sept 2026 iPhone 18 Pro launch. Polymarket's 'Base iPhone 18' ladder states the same scope explicitly (excludes Pro, Pro Max, 18e, Air, foldable). Release = available for purchase and delivery/pickup in the US. Polymarket ladder is thin (~$6k).
 
-Cross-venue at common cap Mar 31, 2027: kalshi → Mar 14, 2027 (P beyond 18%); polymarket → Mar 10, 2027 (P beyond 14%) — max difference 4 days.
+Cross-venue at common cap Mar 31, 2027: kalshi → Mar 14, 2027 (P beyond 18%); polymarket → Mar 9, 2027 (P beyond 20%) — max difference 5 days.
 
 **kalshi** — `KXIPHONERELEASE-IPHONE18` (cumulative); implied Mar 14, 2027, median Mar 17, 2027, P(by cap) 82%, volume 1,828k ct, flags: —
 
@@ -195,12 +198,12 @@ Cross-venue at common cap Mar 31, 2027: kalshi → Mar 14, 2027 (P beyond 18%); 
 | 2027-02-28 | KXIPHONERELEASE-IPHONE18-27MAR01 | Before March 2027 | 10% | midpoint | 0.09 / 0.12 | 10% | 61k ct |
 | 2027-03-31 | KXIPHONERELEASE-IPHONE18-27APR01 | Before April 2027 | 82% | midpoint | 0.82 / 0.83 | 82% | 21k ct |
 
-**polymarket** — `base-iphone-18-released-by` (cumulative); implied Mar 14, 2027, median Mar 16, 2027, P(by cap) 89%, volume 6k $, flags: thin
+**polymarket** — `base-iphone-18-released-by` (cumulative); implied Mar 14, 2027, median Mar 16, 2027, P(by cap) 89%, volume 6k $, flags: stale, thin, wide
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2027-02-28 | 4710028 | February 28, 2027 | 13% | midpoint | 0.1 / 0.16 | 13% | 755 $ |
-| 2027-03-31 | 4710029 | March 31, 2027 | 86% | midpoint | 0.81 / 0.91 | 86% | 1k $ |
+| 2027-02-28 | 4710028 | February 28, 2027 | 16% | midpoint | 0.11 / 0.21 | 16% | 755 $ |
+| 2027-03-31 | 4710029 | March 31, 2027 | 80% | last_trade | 0.81 / 0.92 | 80% | 1k $ |
 | 2027-04-30 | 4710030 | April 30, 2027 | 89% | midpoint | 0.85 / 0.93 | 89% | 4k $ |
 
 ### Claude 6 release  (`claude-6`)
@@ -209,7 +212,7 @@ _Date Anthropic makes a Claude 6 (or higher) model publicly available_
 
 > Kalshi markets are 'before Dec 31' style, so their deadlines fall one day before Polymarket's 'by Dec 31' deadlines.
 
-Cross-venue at common cap Dec 30, 2027: kalshi → May 3, 2027 (P beyond 8.0%); polymarket → May 15, 2027 (P beyond 8.6%) — max difference 12 days.
+Cross-venue at common cap Dec 30, 2027: kalshi → May 3, 2027 (P beyond 8.5%); polymarket → May 15, 2027 (P beyond 8.6%) — max difference 12 days.
 
 **kalshi** — `KXCLAUDE-CLAUDE6` (cumulative); implied May 3, 2027, median Apr 6, 2027, P(by cap) 92%, volume 144k ct, flags: —
 
@@ -217,15 +220,15 @@ Cross-venue at common cap Dec 30, 2027: kalshi → May 3, 2027 (P beyond 8.0%); 
 |---|---|---|---|---|---|---|---|
 | 2026-12-30 | KXCLAUDE-CLAUDE6-26DEC31 | Before Dec 31, 2026 | 24% | midpoint | 0.22 / 0.25 | 24% | 96k ct |
 | 2027-03-30 | KXCLAUDE-CLAUDE6-27MAR31 | Before Mar 31, 2027 | 48% | midpoint | 0.46 / 0.5 | 48% | 44k ct |
-| 2027-06-29 | KXCLAUDE-CLAUDE6-27JUN30 | Before Jun 30, 2027 | 74% | midpoint | 0.71 / 0.76 | 74% | 3k ct |
+| 2027-06-29 | KXCLAUDE-CLAUDE6-27JUN30 | Before Jun 30, 2027 | 74% | midpoint | 0.71 / 0.78 | 74% | 3k ct |
 | 2027-09-29 | KXCLAUDE-CLAUDE6-27SEP30 | Before Sep 30, 2027 | 80% | midpoint | 0.78 / 0.83 | 80% | 946 ct |
-| 2027-12-30 | KXCLAUDE-CLAUDE6-27DEC31 | Before Dec 31, 2027 | 92% | midpoint | 0.89 / 0.95 | 92% | 195 ct |
+| 2027-12-30 | KXCLAUDE-CLAUDE6-27DEC31 | Before Dec 31, 2027 | 92% | midpoint | 0.88 / 0.95 | 92% | 195 ct |
 
 **polymarket** — `claude-6-released-byptptpt` (cumulative); implied May 15, 2027, median Apr 24, 2027, P(by cap) 92%, volume 109k $, flags: —
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31 | 6907487 | December 31, 2026 | 16% | midpoint | 0.14 / 0.186 | 16% | 23k $ |
+| 2026-12-31 | 6907487 | December 31, 2026 | 16% | midpoint | 0.139 / 0.186 | 16% | 23k $ |
 | 2027-03-31 | 4215003 | March 31, 2027 | 42% | midpoint | 0.42 / 0.43 | 42% | 57k $ |
 | 2027-06-30 | 4215004 | June 30, 2027 | 71% | midpoint | 0.7 / 0.72 | 71% | 17k $ |
 | 2027-12-31 | 4215005 | December 31, 2027 | 92% | midpoint | 0.91 / 0.92 | 92% | 12k $ |
@@ -234,7 +237,7 @@ Cross-venue at common cap Dec 30, 2027: kalshi → May 3, 2027 (P beyond 8.0%); 
 
 _Date Tesla or SpaceX officially announces a definitive merger/acquisition agreement_
 
-Cross-venue at common cap Dec 31, 2027: kalshi → Jan 31, 2027 (P beyond 4.5%); polymarket → Feb 12, 2027 (P beyond 8.5%) — max difference 12 days.
+Cross-venue at common cap Dec 31, 2027: kalshi → Jan 31, 2027 (P beyond 4.5%); polymarket → Feb 14, 2027 (P beyond 8.5%) — max difference 14 days.
 
 **kalshi** — `KXCOMPANYACTIONMERGER-27` (cumulative); implied Jan 31, 2027, median Jan 6, 2027, P(by cap) 96%, volume 1,160k ct, flags: —
 
@@ -242,22 +245,22 @@ Cross-venue at common cap Dec 31, 2027: kalshi → Jan 31, 2027 (P beyond 4.5%);
 |---|---|---|---|---|---|---|---|
 | 2026-12-10 | KXCOMPANYACTIONMERGER-27-26DEC11 | Before Dec 11, 2026 | 9.0% | midpoint | 0.08 / 0.1 | 9.0% | 5k ct |
 | 2026-12-17 | KXCOMPANYACTIONMERGER-27-26DEC18 | Before Dec 18, 2026 | 12% | midpoint | 0.11 / 0.14 | 12% | 15k ct |
-| 2026-12-24 | KXCOMPANYACTIONMERGER-27-26DEC25 | Before Dec 25, 2026 | 39% | midpoint | 0.38 / 0.4 | 39% | 20k ct |
-| 2026-12-31 | KXCOMPANYACTIONMERGER-27-27JAN01 | Before Jan 1, 2027 | 40% | midpoint | 0.4 / 0.41 | 40% | 467k ct |
-| 2027-01-15 | KXCOMPANYACTIONMERGER-27-27JAN16 | Before Jan 16, 2027 | 65% | midpoint | 0.64 / 0.66 | 65% | 18k ct |
+| 2026-12-24 | KXCOMPANYACTIONMERGER-27-26DEC25 | Before Dec 25, 2026 | 38% | midpoint | 0.38 / 0.39 | 38% | 20k ct |
+| 2026-12-31 | KXCOMPANYACTIONMERGER-27-27JAN01 | Before Jan 1, 2027 | 40% | midpoint | 0.39 / 0.4 | 40% | 468k ct |
+| 2027-01-15 | KXCOMPANYACTIONMERGER-27-27JAN16 | Before Jan 16, 2027 | 66% | midpoint | 0.64 / 0.67 | 66% | 18k ct |
 | 2027-01-31 | KXCOMPANYACTIONMERGER-27-27FEB01 | Before Feb 1, 2027 | 72% | midpoint | 0.71 / 0.72 | 72% | 127k ct |
 | 2027-02-28 | KXCOMPANYACTIONMERGER-27-27MAR01 | Before Mar 1, 2027 | 86% | midpoint | 0.85 / 0.87 | 86% | 119k ct |
 | 2027-03-31 | KXCOMPANYACTIONMERGER-27-27APR01 | Before Apr 1, 2027 | 90% | midpoint | 0.9 / 0.91 | 90% | 124k ct |
 | 2027-04-30 | KXCOMPANYACTIONMERGER-27-27MAY01 | Before May 1, 2027 | 94% | midpoint | 0.94 / 0.95 | 94% | 164k ct |
 | 2027-12-31 | KXCOMPANYACTIONMERGER-27-28JAN01 | Before 2028 | 96% | midpoint | 0.95 / 0.96 | 96% | 101k ct |
 
-**polymarket** — `tesla-and-spacex-merger-officially-announced-by-june-30` (cumulative); implied Feb 12, 2027, median Jan 9, 2027, P(by cap) 92%, volume 1,004k $, flags: —
+**polymarket** — `tesla-and-spacex-merger-officially-announced-by-june-30` (cumulative); implied Feb 14, 2027, median Jan 10, 2027, P(by cap) 92%, volume 1,004k $, flags: —
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
 | 2026-12-31 | 2252540 | December 31, 2026 | 41% | midpoint | 0.4 / 0.42 | 41% | 520k $ |
-| 2027-01-31 | 3585429 | January 31, 2027 | 72% | midpoint | 0.69 / 0.75 | 72% | 113k $ |
-| 2027-02-28 | 3585431 | February 28, 2027 | 86% | midpoint | 0.84 / 0.88 | 86% | 86k $ |
+| 2027-01-31 | 3585429 | January 31, 2027 | 69% | midpoint | 0.67 / 0.71 | 69% | 113k $ |
+| 2027-02-28 | 3585431 | February 28, 2027 | 84% | midpoint | 0.82 / 0.87 | 84% | 86k $ |
 | 2027-06-30 | 3585432 | June 30, 2027 | 92% | midpoint | 0.9 / 0.93 | 92% | 122k $ |
 | 2027-12-31 | 3585430 | December 31, 2027 | 92% | midpoint | 0.91 / 0.92 | 92% | 162k $ |
 
@@ -288,16 +291,16 @@ _Date SpaceX launches Starship flight test 16 (liftoff date)_
 
 > Liftoff of Starship flight test 16. Kalshi uses the launch site's local date and 'before X' deadlines (one day earlier than Polymarket's 'by X'). Polymarket's event also lists outcome markets (booster explodes, splashdown, chopsticks catches); those are not timing markets and are excluded.
 
-Cross-venue at common cap Jan 31, 2027: kalshi → Jan 2, 2027 (P beyond 5.5%); polymarket → Jan 1, 2027 (P beyond 9.5%) — max difference 1 days.
+Cross-venue at common cap Jan 31, 2027: kalshi → Jan 2, 2027 (P beyond 6.0%); polymarket → Jan 1, 2027 (P beyond 9.5%) — max difference 1 days.
 
-**kalshi** — `KXSPACEXSTARSHIP-16` (cumulative); implied Jan 4, 2027, median Dec 30, 2026, P(by cap) 98%, volume 101k ct, flags: —
+**kalshi** — `KXSPACEXSTARSHIP-16` (cumulative); implied Jan 3, 2027, median Dec 29, 2026, P(by cap) 98%, volume 101k ct, flags: —
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
 | 2026-12-14 | KXSPACEXSTARSHIP-16-26DEC15 | Before Dec 15, 2026 | 0.5% | midpoint | 0.0 / 0.01 | 0.5% | 35k ct |
-| 2026-12-31 | KXSPACEXSTARSHIP-16-27JAN01 | Before Jan 1, 2027 | 55% | midpoint | 0.53 / 0.56 | 55% | 28k ct |
-| 2027-01-14 | KXSPACEXSTARSHIP-16-27JAN15 | Before Jan 15, 2027 | 79% | midpoint | 0.77 / 0.81 | 79% | 20k ct |
-| 2027-01-31 | KXSPACEXSTARSHIP-16-27FEB01 | Before Feb 1, 2027 | 94% | midpoint | 0.93 / 0.96 | 94% | 3k ct |
+| 2026-12-31 | KXSPACEXSTARSHIP-16-27JAN01 | Before Jan 1, 2027 | 55% | midpoint | 0.54 / 0.56 | 55% | 28k ct |
+| 2027-01-14 | KXSPACEXSTARSHIP-16-27JAN15 | Before Jan 15, 2027 | 80% | midpoint | 0.78 / 0.83 | 80% | 20k ct |
+| 2027-01-31 | KXSPACEXSTARSHIP-16-27FEB01 | Before Feb 1, 2027 | 94% | midpoint | 0.92 / 0.96 | 94% | 3k ct |
 | 2027-02-28 | KXSPACEXSTARSHIP-16-27MAR01 | Before Mar 1, 2027 | 98% | midpoint | 0.98 / 0.99 | 98% | 7k ct |
 | 2027-03-31 | KXSPACEXSTARSHIP-16-27APR01 | Before Apr 1, 2027 | 98% | midpoint | 0.98 / 0.99 | 98% | 8k ct |
 
@@ -306,7 +309,7 @@ Cross-venue at common cap Jan 31, 2027: kalshi → Jan 2, 2027 (P beyond 5.5%); 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
 | 2026-12-15 | 7182938 | December 15, 2026 | 0.1% | midpoint | 0.001 / 0.002 | 0.1% | 3k $ |
-| 2026-12-31 | 7182939 | December 31, 2026 | 70% | last_trade | 0.67 / 0.87 | 70% | 4k $ |
+| 2026-12-31 | 7182939 | December 31, 2026 | 70% | last_trade | 0.67 / 0.81 | 70% | 4k $ |
 | 2027-01-31 | 7182940 | January 31, 2027 | 90% | midpoint | 0.89 / 0.92 | 90% | 3k $ |
 
 ### Next Claude Opus (5.6+) release  (`claude-opus-5-6`)
@@ -315,9 +318,9 @@ _Date Anthropic makes a Claude Opus model versioned 5.6 or higher publicly avail
 
 > Both venues require a model named Claude Opus with version 5.6 or higher to be publicly available. Polymarket is primary (12 points vs Kalshi's 4); Kalshi's ladder is thin (~20k contracts) and uses 'before X' deadlines.
 
-Cross-venue at common cap Dec 31, 2026: polymarket → Dec 22, 2026 (P beyond 38%); kalshi → Dec 22, 2026 (P beyond 40%) — max difference 0 days.
+Cross-venue at common cap Dec 31, 2026: polymarket → Dec 22, 2026 (P beyond 34%); kalshi → Dec 22, 2026 (P beyond 38%) — max difference 0 days.
 
-**polymarket** — `next-claude-opus-released-byptptpt-20260923144500000` (cumulative); implied Dec 27, 2026, median Dec 24, 2026, P(by cap) 96%, volume 122k $, flags: wide, isotonic_adjusted
+**polymarket** — `next-claude-opus-released-byptptpt-20260923144500000` (cumulative); implied Dec 26, 2026, median Dec 24, 2026, P(by cap) 96%, volume 124k $, flags: wide
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
@@ -326,22 +329,22 @@ Cross-venue at common cap Dec 31, 2026: polymarket → Dec 22, 2026 (P beyond 38
 | 2026-12-09 | 7399052 | December 9 | 8.0% | midpoint | 0.07 / 0.09 | 8.0% | 2k $ |
 | 2026-12-10 | 7399059 | December 10 | 10% | midpoint | 0.09 / 0.12 | 10% | 6k $ |
 | 2026-12-11 | 7399060 | December 11 | 12% | midpoint | 0.11 / 0.12 | 12% | 15k $ |
-| 2026-12-14 | 7399053 | December 14 | 22% | midpoint | 0.2 / 0.23 | 22% | 12k $ |
-| 2026-12-15 | 7181819 | December 15 | 32% | midpoint | 0.32 / 0.33 | 32% | 35k $ |
-| 2026-12-16 | 7504075 | December 16 | 34% | midpoint | 0.33 / 0.36 | 34% | 2k $ |
-| 2026-12-31 | 4895505 | December 31 | 62% | midpoint | 0.61 / 0.629 | 62% | 41k $ |
-| 2027-01-08 | 7578193 | January 8 | 86% | last_trade | 0.59 / 0.89 | 85% | 2 $ |
-| 2027-01-15 | 7578192 | January 15 | 85% | midpoint | 0.82 / 0.88 | 85% | 18 $ |
-| 2027-01-31 | 7504076 | January 31 | 96% | midpoint | 0.947 / 0.978 | 96% | 2k $ |
+| 2026-12-14 | 7399053 | December 14 | 22% | midpoint | 0.22 / 0.23 | 22% | 12k $ |
+| 2026-12-15 | 7181819 | December 15 | 30% | midpoint | 0.3 / 0.31 | 30% | 35k $ |
+| 2026-12-16 | 7504075 | December 16 | 32% | midpoint | 0.3 / 0.33 | 32% | 2k $ |
+| 2026-12-31 | 4895505 | December 31 | 66% | midpoint | 0.66 / 0.67 | 66% | 42k $ |
+| 2027-01-08 | 7578193 | January 8 | 86% | last_trade | 0.61 / 0.95 | 86% | 2 $ |
+| 2027-01-15 | 7578192 | January 15 | 88% | last_trade | 0.82 / 0.93 | 88% | 18 $ |
+| 2027-01-31 | 7504076 | January 31 | 96% | midpoint | 0.947 / 0.976 | 96% | 2k $ |
 
-**kalshi** — `KXCLAUDE-OPUS56` (cumulative); implied Dec 22, 2026, median Dec 22, 2026, P(by cap) 60%, volume 20k ct, flags: thin
+**kalshi** — `KXCLAUDE-OPUS56` (cumulative); implied Dec 22, 2026, median Dec 22, 2026, P(by cap) 62%, volume 20k ct, flags: thin
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2026-12-10 | KXCLAUDE-OPUS56-26DEC11 | Before Dec 11, 2026 | 16% | midpoint | 0.14 / 0.17 | 16% | 2k ct |
-| 2026-12-15 | KXCLAUDE-OPUS56-26DEC16 | Before Dec 16, 2026 | 32% | midpoint | 0.3 / 0.33 | 32% | 8k ct |
+| 2026-12-10 | KXCLAUDE-OPUS56-26DEC11 | Before Dec 11, 2026 | 15% | midpoint | 0.14 / 0.16 | 15% | 2k ct |
+| 2026-12-15 | KXCLAUDE-OPUS56-26DEC16 | Before Dec 16, 2026 | 31% | midpoint | 0.3 / 0.32 | 31% | 8k ct |
 | 2026-12-24 | KXCLAUDE-OPUS56-26DEC25 | Before Dec 25, 2026 | 55% | midpoint | 0.5 / 0.59 | 55% | 390 ct |
-| 2026-12-31 | KXCLAUDE-OPUS56-27JAN01 | Before Jan 1, 2027 | 60% | midpoint | 0.59 / 0.6 | 60% | 9k ct |
+| 2026-12-31 | KXCLAUDE-OPUS56-27JAN01 | Before Jan 1, 2027 | 62% | midpoint | 0.59 / 0.65 | 62% | 9k ct |
 
 ### OpenAI GPT Astra 6.3+ release  (`gpt-astra-6-3`)
 
@@ -366,7 +369,7 @@ Cross-venue at common cap Feb 27, 2027: kalshi → Jan 5, 2027 (P beyond 12%); p
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
 | 2026-12-31 | 7182951 | December 31 | 56% | midpoint | 0.55 / 0.58 | 56% | 13k $ |
-| 2027-01-31 | 7182952 | January 31 | 65% | last_trade | 0.63 / 0.83 | 65% | 1k $ |
+| 2027-01-31 | 7182952 | January 31 | 65% | last_trade | 0.63 / 0.82 | 65% | 1k $ |
 | 2027-02-28 | 7182953 | February 28 | 82% | midpoint | 0.8 / 0.83 | 82% | 1k $ |
 
 ### Next Gemini Carbon (4.1+) release  (`gemini-carbon-4-1`)
@@ -379,33 +382,33 @@ _Date Google makes a Gemini Carbon model versioned 4.1 or higher publicly availa
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2026-12-06 | 7029448 | December 6 | 0.4% | midpoint | 0.001 / 0.006 | 0.4% | 704 $ |
-| 2026-12-07 | 7029449 | December 7 | 0.5% | midpoint | 0.003 / 0.008 | 0.9% | 605 $ |
-| 2026-12-08 | 7029450 | December 8 | 0.4% | midpoint | 0.002 / 0.007 | 1.4% | 629 $ |
-| 2026-12-09 | 7029451 | December 9 | 0.5% | midpoint | 0.002 / 0.009 | 1.9% | 499 $ |
-| 2026-12-10 | 7029452 | December 10 | 0.9% | midpoint | 0.002 / 0.017 | 2.9% | 715 $ |
-| 2026-12-11 | 7029453 | December 11 | 5.1% | last_trade | 0.02 / 0.138 | 8.1% | 1k $ |
-| 2026-12-12 | 7029454 | December 12 | 0.1% | midpoint | 0.001 / 0.002 | 8.3% | 899 $ |
-| 2026-12-13 | 7029455 | December 13 | 0.5% | midpoint | 0.002 / 0.009 | 8.8% | 524 $ |
-| 2026-12-14 | 7029456 | December 14 | 0.1% | midpoint | 0.001 / 0.002 | 9.0% | 461 $ |
-| 2026-12-15 | 7029457 | December 15 | 0.1% | midpoint | 0.001 / 0.002 | 9.2% | 660 $ |
-| 2026-12-16 | 7029458 | December 16 | 0.1% | midpoint | 0.001 / 0.002 | 9.3% | 569 $ |
-| 2026-12-17 | 7029459 | December 17 | 0.5% | midpoint | 0.002 / 0.009 | 9.9% | 534 $ |
+| 2026-12-06 | 7029448 | December 6 | 0.4% | midpoint | 0.001 / 0.008 | 0.5% | 704 $ |
+| 2026-12-07 | 7029449 | December 7 | 0.5% | midpoint | 0.003 / 0.008 | 1.0% | 605 $ |
+| 2026-12-08 | 7029450 | December 8 | 0.4% | midpoint | 0.002 / 0.007 | 1.5% | 629 $ |
+| 2026-12-09 | 7029451 | December 9 | 0.5% | midpoint | 0.002 / 0.009 | 2.1% | 499 $ |
+| 2026-12-10 | 7029452 | December 10 | 0.9% | midpoint | 0.002 / 0.017 | 3.1% | 715 $ |
+| 2026-12-11 | 7029453 | December 11 | 5.1% | last_trade | 0.02 / 0.138 | 8.3% | 1k $ |
+| 2026-12-12 | 7029454 | December 12 | 0.1% | midpoint | 0.001 / 0.002 | 8.5% | 899 $ |
+| 2026-12-13 | 7029455 | December 13 | 0.5% | midpoint | 0.002 / 0.009 | 9.1% | 524 $ |
+| 2026-12-14 | 7029456 | December 14 | 0.1% | midpoint | 0.001 / 0.002 | 9.2% | 461 $ |
+| 2026-12-15 | 7029457 | December 15 | 0.1% | midpoint | 0.001 / 0.002 | 9.4% | 660 $ |
+| 2026-12-16 | 7029458 | December 16 | 0.1% | midpoint | 0.001 / 0.002 | 9.5% | 569 $ |
+| 2026-12-17 | 7029459 | December 17 | 0.5% | midpoint | 0.002 / 0.009 | 10% | 534 $ |
 | 2026-12-18 | 7029460 | December 18 | 0.1% | midpoint | 0.001 / 0.002 | 10% | 461 $ |
-| 2026-12-19 | 7029462 | December 19 | 0.4% | midpoint | 0.001 / 0.006 | 10% | 745 $ |
+| 2026-12-19 | 7029462 | December 19 | 0.4% | midpoint | 0.001 / 0.006 | 11% | 745 $ |
 | 2026-12-20 | 7029464 | December 20 | 0.1% | midpoint | 0.001 / 0.002 | 11% | 621 $ |
 | 2026-12-21 | 7029466 | December 21 | 0.5% | midpoint | 0.002 / 0.009 | 11% | 628 $ |
-| 2026-12-22 | 7029468 | December 22 | 0.1% | midpoint | 0.001 / 0.002 | 11% | 664 $ |
+| 2026-12-22 | 7029468 | December 22 | 0.1% | midpoint | 0.001 / 0.002 | 12% | 664 $ |
 | 2026-12-23 | 7029471 | December 23 | 0.5% | midpoint | 0.002 / 0.009 | 12% | 703 $ |
-| 2026-12-24 | 7029474 | December 24 | 0.5% | midpoint | 0.001 / 0.009 | 12% | 725 $ |
+| 2026-12-24 | 7029474 | December 24 | 0.5% | midpoint | 0.001 / 0.009 | 13% | 725 $ |
 | 2026-12-25 | 7029478 | December 25 | 0.5% | midpoint | 0.001 / 0.009 | 13% | 749 $ |
 | 2026-12-26 | 7029484 | December 26 | 0.1% | midpoint | 0.001 / 0.002 | 13% | 662 $ |
 | 2026-12-27 | 7029486 | December 27 | 0.6% | midpoint | 0.003 / 0.009 | 14% | 623 $ |
 | 2026-12-28 | 7029488 | December 28 | 0.3% | midpoint | 0.001 / 0.005 | 14% | 1k $ |
 | 2026-12-29 | 7029490 | December 29 | 0.1% | midpoint | 0.001 / 0.002 | 14% | 669 $ |
-| 2026-12-30 | 7029492 | December 30 | 0.4% | midpoint | 0.001 / 0.007 | 14% | 725 $ |
+| 2026-12-30 | 7029492 | December 30 | 0.4% | midpoint | 0.001 / 0.007 | 15% | 725 $ |
 | 2026-12-31 | 7029494 | December 31 | 0.1% | midpoint | 0.001 / 0.002 | 15% | 923 $ |
-| beyond | 7029497 | No release by December 31 | 84% | midpoint | 0.79 / 0.88 | — | 38k $ |
+| beyond | 7029497 | No release by December 31 | 82% | midpoint | 0.79 / 0.85 | — | 38k $ |
 
 ### A company announces it has achieved AGI  (`agi-announced`)
 
@@ -435,7 +438,7 @@ _Date verifiable prime factors of the RSA-2048 challenge number are first public
 
 > Both venues: verifiable prime factors of the RSA-2048 challenge number publicly released. Polymarket is primary (6 points, ~$1.2M); Kalshi's ladder runs to 2034, so the cross-venue comparison uses Polymarket's 2028-12-31 cap.
 
-Cross-venue at common cap Dec 31, 2028: polymarket → Sep 2, 2028 (P beyond 74%); kalshi → Aug 22, 2028 (P beyond 68%) — max difference 11 days.
+Cross-venue at common cap Dec 31, 2028: polymarket → Sep 2, 2028 (P beyond 74%); kalshi → Aug 19, 2028 (P beyond 67%) — max difference 14 days.
 
 **polymarket** — `will-rsa-2048-be-factored-by` (cumulative); implied Sep 2, 2028, median after Dec 31, 2028, P(by cap) 26%, volume 1,217k $, flags: mostly_capped
 
@@ -443,17 +446,17 @@ Cross-venue at common cap Dec 31, 2028: polymarket → Sep 2, 2028 (P beyond 74%
 |---|---|---|---|---|---|---|---|
 | 2026-12-31 | 7468164 | December 31, 2026 | 2.4% | midpoint | 0.023 / 0.025 | 2.4% | 382k $ |
 | 2027-01-31 | 7560525 | January 31, 2027 | 3.4% | midpoint | 0.03 / 0.037 | 3.4% | 3k $ |
-| 2027-03-31 | 7468165 | March 31, 2027 | 7.3% | midpoint | 0.071 / 0.076 | 7.3% | 355k $ |
+| 2027-03-31 | 7468165 | March 31, 2027 | 7.4% | midpoint | 0.072 / 0.076 | 7.4% | 355k $ |
 | 2027-06-30 | 7560526 | June 30, 2027 | 14% | midpoint | 0.13 / 0.14 | 14% | 1k $ |
 | 2027-12-31 | 7468166 | December 31, 2027 | 16% | midpoint | 0.16 / 0.17 | 16% | 315k $ |
 | 2028-12-31 | 7475983 | December 31, 2028 | 26% | midpoint | 0.26 / 0.27 | 26% | 161k $ |
 
-**kalshi** — `KXRSA2048-RSAB` (cumulative); implied May 5, 2031, median Oct 19, 2030, P(by cap) 70%, volume 65k ct, flags: thin, wide
+**kalshi** — `KXRSA2048-RSAB` (cumulative); implied May 1, 2031, median Oct 19, 2030, P(by cap) 70%, volume 65k ct, flags: thin, wide
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31 | KXRSA2048-RSAB-27JAN01 | Before 2027 | 2.0% | midpoint | 0.01 / 0.03 | 2.0% | 26k ct |
-| 2027-12-31 | KXRSA2048-RSAB-28JAN01 | Before 2028 | 18% | midpoint | 0.18 / 0.19 | 18% | 38k ct |
+| 2026-12-31 | KXRSA2048-RSAB-27JAN01 | Before 2027 | 2.5% | midpoint | 0.02 / 0.03 | 2.5% | 26k ct |
+| 2027-12-31 | KXRSA2048-RSAB-28JAN01 | Before 2028 | 19% | midpoint | 0.18 / 0.2 | 19% | 38k ct |
 | 2029-12-31 | KXRSA2048-RSAB-30JAN01 | Before 2030 | 46% | midpoint | 0.42 / 0.5 | 46% | 623 ct |
 | 2031-12-31 | KXRSA2048-RSAB-32JAN01 | Before 2032 | 56% | midpoint | 0.55 / 0.57 | 56% | 280 ct |
 | 2034-12-31 | KXRSA2048-RSAB-35JAN01 | Before 2035 | 70% | last_trade | 0.71 / 0.99 | 70% | 303 ct |
@@ -490,26 +493,108 @@ _Date verifiable prime factors of the RSA-1024 challenge number are first public
 
 > Both venues: verifiable prime factors of the RSA-1024 challenge number publicly released. Polymarket is primary (Kalshi's ladder has ~6k contracts, two points with zero volume, and runs to 2031).
 
-Cross-venue at common cap Dec 31, 2028: polymarket → Mar 25, 2028 (P beyond 48%); kalshi → Apr 3, 2028 (P beyond 41%) — max difference 9 days.
+Cross-venue at common cap Dec 31, 2028: polymarket → Mar 27, 2028 (P beyond 48%); kalshi → Apr 5, 2028 (P beyond 41%) — max difference 9 days.
 
-**polymarket** — `will-rsa-1024-be-factored-by` (cumulative); implied Mar 25, 2028, median Sep 17, 2028, P(by cap) 52%, volume 54k $, flags: thin
+**polymarket** — `will-rsa-1024-be-factored-by` (cumulative); implied Mar 27, 2028, median Sep 17, 2028, P(by cap) 52%, volume 54k $, flags: thin
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31 | 7477571 | December 31, 2026 | 6.5% | midpoint | 0.059 / 0.07 | 6.5% | 18k $ |
+| 2026-12-31 | 7477571 | December 31, 2026 | 2.3% | midpoint | 0.015 / 0.031 | 2.3% | 18k $ |
 | 2027-03-31 | 7477573 | March 31, 2027 | 21% | midpoint | 0.19 / 0.23 | 21% | 12k $ |
 | 2027-12-31 | 7477575 | December 31, 2027 | 45% | midpoint | 0.44 / 0.46 | 45% | 16k $ |
 | 2028-12-31 | 7477577 | December 31, 2028 | 52% | midpoint | 0.5 / 0.54 | 52% | 8k $ |
 
-**kalshi** — `KXRSA1024-RSAB` (cumulative); implied Mar 1, 2029, median Jul 1, 2028, P(by cap) 78%, volume 6k ct, flags: thin
+**kalshi** — `KXRSA1024-RSAB` (cumulative); implied Mar 3, 2029, median Jul 1, 2028, P(by cap) 78%, volume 6k ct, flags: thin
 
 | deadline | market | label | price | method | bid / ask | B | volume |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31 | KXRSA1024-RSAB-27JAN01 | Before 2027 | 7.0% | midpoint | 0.05 / 0.09 | 7.0% | 3k ct |
+| 2026-12-31 | KXRSA1024-RSAB-27JAN01 | Before 2027 | 6.0% | midpoint | 0.05 / 0.07 | 6.0% | 3k ct |
 | 2027-12-31 | KXRSA1024-RSAB-28JAN01 | Before 2028 | 41% | midpoint | 0.4 / 0.42 | 41% | 3k ct |
 | 2028-12-31 | KXRSA1024-RSAB-29JAN01 | Before 2029 | 59% | midpoint | 0.55 / 0.63 | 59% | 489 ct |
 | 2029-12-31 | KXRSA1024-RSAB-30JAN01 | Before 2030 | 68% | midpoint | 0.63 / 0.72 | 68% | 0 ct |
 | 2031-12-31 | KXRSA1024-RSAB-32JAN01 | Before 2032 | 78% | midpoint | 0.74 / 0.83 | 78% | 0 ct |
+
+### House impeaches Trump  (`trump-impeached-house`)
+
+_Date the US House passes articles of impeachment against President Trump (Senate trial or removal not required)_
+
+> Both venues: the House passes at least one article of impeachment against President Trump; Senate trial, conviction or removal not needed. Kalshi also requires that he still holds office when it passes. Kalshi is primary (10 points). Both ladders jump in early 2027, when the new Congress is seated.
+
+Cross-venue at common cap Dec 31, 2027: kalshi → Sep 1, 2027 (P beyond 38%); polymarket → Aug 30, 2027 (P beyond 42%) — max difference 2 days.
+
+**kalshi** — `KXIMPEACH` (cumulative); implied Sep 1, 2027, median Oct 11, 2027, P(by cap) 62%, volume 6,279k ct, flags: —
+
+| deadline | market | label | price | method | bid / ask | B | volume |
+|---|---|---|---|---|---|---|---|
+| 2026-12-31 | KXIMPEACH-27-JAN01 | Before Jan 1, 2027 | 0.6% | midpoint | 0.005 / 0.007 | 0.6% | 3,043k ct |
+| 2027-01-31 | KXIMPEACH-27-FEB01 | Before Feb 1, 2027 | 5.5% | midpoint | 0.05 / 0.06 | 5.5% | 267k ct |
+| 2027-02-28 | KXIMPEACH-27-MAR01 | Before Mar 1, 2027 | 8.5% | midpoint | 0.08 / 0.09 | 8.5% | 743k ct |
+| 2027-03-31 | KXIMPEACH-27-APR01 | Before Apr 1, 2027 | 15% | midpoint | 0.14 / 0.16 | 15% | 122k ct |
+| 2027-04-30 | KXIMPEACH-27-MAY01 | Before May 1, 2027 | 24% | midpoint | 0.23 / 0.24 | 24% | 97k ct |
+| 2027-05-31 | KXIMPEACH-27-JUN01 | Before Jun 1, 2027 | 30% | midpoint | 0.29 / 0.3 | 30% | 89k ct |
+| 2027-06-30 | KXIMPEACH-27-JUL01 | Before Jul 1, 2027 | 34% | midpoint | 0.34 / 0.35 | 34% | 115k ct |
+| 2027-07-31 | KXIMPEACH-27-AUG01 | Before Aug 1, 2027 | 42% | midpoint | 0.42 / 0.43 | 42% | 129k ct |
+| 2027-09-30 | KXIMPEACH-27-OCT01 | Before Oct 1, 2027 | 48% | midpoint | 0.48 / 0.49 | 48% | 99k ct |
+| 2027-12-31 | KXIMPEACH-28-JAN01 | Before Jan 1, 2028 | 62% | midpoint | 0.61 / 0.62 | 62% | 1,575k ct |
+
+**polymarket** — `will-trump-be-impeached-by-december-31-2026` (cumulative); implied Aug 30, 2027, median Oct 18, 2027, P(by cap) 58%, volume 1,514k $, flags: —
+
+| deadline | market | label | price | method | bid / ask | B | volume |
+|---|---|---|---|---|---|---|---|
+| 2026-12-31 | 568116 | December 31, 2026 | 0.7% | midpoint | 0.006 / 0.008 | 0.7% | 1,192k $ |
+| 2027-06-30 | 4595916 | June 30, 2027 | 38% | midpoint | 0.37 / 0.38 | 38% | 203k $ |
+| 2027-12-31 | 4595915 | December 31, 2027 | 58% | midpoint | 0.58 / 0.59 | 58% | 118k $ |
+
+### House impeaches Pete Hegseth  (`hegseth-impeached`)
+
+_Date the US House adopts at least one article of impeachment against Pete Hegseth_
+
+> Both venues: the House adopts at least one article of impeachment against Pete Hegseth. Difference: Polymarket resolves No at once if he permanently leaves office first; Kalshi's rules don't say. Kalshi is primary (5 points).
+
+Cross-venue at common cap Jun 30, 2027: kalshi → May 3, 2027 (P beyond 50%); polymarket → Apr 30, 2027 (P beyond 49%) — max difference 3 days.
+
+**kalshi** — `KXHEGSETHIMPEACH-27JUL01` (cumulative); implied May 3, 2027, median Jun 26, 2027, P(by cap) 50%, volume 848k ct, flags: —
+
+| deadline | market | label | price | method | bid / ask | B | volume |
+|---|---|---|---|---|---|---|---|
+| 2026-12-31 | KXHEGSETHIMPEACH-27JUL01-27JAN01 | Before Jan 1, 2027 | 0.5% | midpoint | 0.0 / 0.01 | 0.5% | 605k ct |
+| 2027-01-31 | KXHEGSETHIMPEACH-27JUL01-27FEB01 | Before Feb 1, 2027 | 14% | midpoint | 0.12 / 0.16 | 14% | 7k ct |
+| 2027-02-28 | KXHEGSETHIMPEACH-27JUL01-27MAR01 | Before Mar 1, 2027 | 24% | midpoint | 0.23 / 0.25 | 24% | 18k ct |
+| 2027-03-31 | KXHEGSETHIMPEACH-27JUL01-27APR01 | Before Apr 1, 2027 | 38% | midpoint | 0.38 / 0.39 | 38% | 113k ct |
+| 2027-06-30 | KXHEGSETHIMPEACH-27JUL01-27JUL01 | Before Jul 1, 2027 | 50% | midpoint | 0.5 / 0.51 | 50% | 105k ct |
+
+**polymarket** — `pete-hegseth-impeached-by-june-30` (cumulative); implied Apr 30, 2027, median Jun 21, 2027, P(by cap) 51%, volume 837k $, flags: —
+
+| deadline | market | label | price | method | bid / ask | B | volume |
+|---|---|---|---|---|---|---|---|
+| 2026-12-31 | 2724048 | December 31, 2026 | 1.5% | midpoint | 0.009 / 0.02 | 1.5% | 703k $ |
+| 2027-03-31 | 5608146 | March 31, 2027 | 40% | midpoint | 0.4 / 0.41 | 40% | 75k $ |
+| 2027-06-30 | 5608145 | June 30, 2027 | 51% | midpoint | 0.49 / 0.53 | 51% | 59k $ |
+
+### Trump and Kim Jong Un meet in person  (`trump-kim-meeting`)
+
+_Date Donald Trump and Kim Jong Un next meet and interact in person_
+
+> Both venues: Trump and Kim Jong Un are physically together and directly interact (handshake, conversation); calls, letters, intermediaries or mere co-attendance don't count. Kalshi is primary (4 points); its later points are thin (under 4k contracts).
+
+Cross-venue at common cap Dec 31, 2027: kalshi → Oct 13, 2027 (P beyond 64%); polymarket → Oct 12, 2027 (P beyond 62%) — max difference 1 days.
+
+**kalshi** — `KXTRUMPKIMMEET-29JAN01` (cumulative); implied May 15, 2028, median after Dec 31, 2028, P(by cap) 46%, volume 53k ct, flags: mostly_capped, thin
+
+| deadline | market | label | price | method | bid / ask | B | volume |
+|---|---|---|---|---|---|---|---|
+| 2026-12-31 | KXTRUMPKIMMEET-29JAN01-27JAN01 | Before Jan 1, 2027 | 1.5% | midpoint | 0.01 / 0.02 | 1.5% | 47k ct |
+| 2027-06-30 | KXTRUMPKIMMEET-29JAN01-27JUL01 | Before Jul 1, 2027 | 24% | midpoint | 0.23 / 0.26 | 24% | 3k ct |
+| 2027-12-31 | KXTRUMPKIMMEET-29JAN01-28JAN01 | Before Jan 1, 2028 | 36% | midpoint | 0.34 / 0.38 | 36% | 2k ct |
+| 2028-12-31 | KXTRUMPKIMMEET-29JAN01-29JAN01 | Before Jan 1, 2029 | 46% | midpoint | 0.42 / 0.51 | 46% | 460 ct |
+
+**polymarket** — `trump-meets-with-kim-jong-un-by` (cumulative); implied Oct 12, 2027, median after Dec 31, 2027, P(by cap) 38%, volume 74k $, flags: mostly_capped, thin
+
+| deadline | market | label | price | method | bid / ask | B | volume |
+|---|---|---|---|---|---|---|---|
+| 2026-12-31 | 6946448 | December 31, 2026 | 1.9% | midpoint | 0.019 / 0.02 | 1.9% | 65k $ |
+| 2027-06-30 | 6946449 | June 30, 2027 | 24% | midpoint | 0.22 / 0.26 | 24% | 5k $ |
+| 2027-12-31 | 6946450 | December 31, 2027 | 38% | midpoint | 0.37 / 0.38 | 38% | 4k $ |
 
 ## Not included under the new filter
 
@@ -529,7 +614,7 @@ Cross-venue at common cap Dec 31, 2028: polymarket → Mar 25, 2028 (P beyond 48
 | Bloomberg IPO | both | Below 25k volume on both venues (Kalshi 11k ct, Polymarket $14k). |
 | Canva, Skims, Waymo IPOs; Bitcoin below $40k | Kalshi (12–13 points) | More than 10 points but below 25k volume. |
 | Data-center moratoriums | Kalshi (national / any state) vs Polymarket (per state) | Different definitions; no single-venue ladder > 10 points. |
-| **Political cross-listings (opt-in)**: Trump impeached by the House; Hegseth impeached; Trump–Kim meeting | both | Meet your filter and are liquid (Kalshi `KXIMPEACH` 10 points / 6.3M ct + Polymarket $1.5M; Hegseth 848k ct + $837k; Trump–Kim 53k ct + $74k) but are outside the original topic list. Say the word and I'll add them. |
+| Trump impeached *and removed*; Trump impeached before his term ends; Hegseth impeached and removed | Polymarket | Single markets or 2-point ladders, not timing ladders; removal is a different event from House impeachment. |
 | Strait of Hormuz traffic normal (15 points), US–Iran deal / meetings, Putin–Zelenskyy meetings | both | Excluded by rule: war/conflict outcomes. |
 | "X out as …" (Jensen Huang, Netanyahu, Merz, Hegseth, …) | both | Excluded by rule: can resolve via death. |
 | Venezuela election call, Israeli government formation | both | Elections / government formation: outside the topic list. |
@@ -543,5 +628,6 @@ Cross-venue at common cap Dec 31, 2028: polymarket → Mar 25, 2028 (P beyond 48
 - On cross-listed events, the second venue is kept even when thin (it's flagged `thin`); it feeds the cross-venue comparison, not the headline.
 - Headline venue: the one with more usable future points (ties → volume), provided it clears the 25k volume floor. Exception: RSA-1024 uses Polymarket because Kalshi's ladder (5 points) has only ~6k contracts.
 - Deadlines parsed from rules/title text and checked by hand (`pipeline/config/events.yaml`). Non-date markets inside a dated event (Starship outcome markets) are skipped.
+- Political cross-listings (House impeaches Trump, House impeaches Hegseth, Trump–Kim meeting) were added at your request on 2026-12-05 after checking that both venues' rules match.
 - AGI: in the first pass I set AGI markets aside as subjective. Kalshi's `KXAGICO-COMP` resolves only on an explicit, official company announcement, so it is objective and now included (11 points).
 - `thin`: ladder volume < 100,000. `stale`: any price used older than 72h. `wide`: any spread > $0.10 or any point priced from the last trade. `mostly_capped`: P(beyond cap) > 50%. `isotonic_adjusted`: raw prices weren't monotone and were fixed.

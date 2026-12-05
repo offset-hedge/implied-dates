@@ -25,3 +25,6 @@ No 1-day or 7-day changes yet (history starts the first day the pipeline ran).
 | RSA-2048 factored | Sep 2, 2028 | after Dec 31, 2028 | 26% by Dec 31, 2028 | mostly_capped |
 | Polynomial-time classical factoring algorithm found | Jul 12, 2031 | Sep 18, 2030 | 53% by Dec 31, 2034 | thin |
 | RSA-1024 factored | Mar 27, 2028 | Sep 17, 2028 | 52% by Dec 31, 2028 | thin |
+| House impeaches Trump | Sep 1, 2027 | Oct 11, 2027 | 62% by Dec 31, 2027 |  |
+| House impeaches Pete Hegseth | May 3, 2027 | Jun 26, 2027 | 50% by Jun 30, 2027 |  |
+| Trump and Kim Jong Un meet in person | May 15, 2028 | after Dec 31, 2028 | 46% by Dec 31, 2028 | mostly_capped, thin |

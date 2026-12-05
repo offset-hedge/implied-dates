@@ -169,3 +169,34 @@
     kalshi:
       id: KXRSA1024-RSAB
   primary_venue: polymarket
+- id: trump-impeached-house
+  name: House impeaches Trump
+  description: Date the US House passes articles of impeachment against President Trump (Senate trial or removal
+    not required)
+  category: politics
+  venues:
+    kalshi:
+      id: KXIMPEACH
+    polymarket:
+      id: will-trump-be-impeached-by-december-31-2026
+  primary_venue: kalshi
+- id: hegseth-impeached
+  name: House impeaches Pete Hegseth
+  description: Date the US House adopts at least one article of impeachment against Pete Hegseth
+  category: politics
+  venues:
+    kalshi:
+      id: KXHEGSETHIMPEACH-27JUL01
+    polymarket:
+      id: pete-hegseth-impeached-by-june-30
+  primary_venue: kalshi
+- id: trump-kim-meeting
+  name: Trump and Kim Jong Un meet in person
+  description: Date Donald Trump and Kim Jong Un next meet and interact in person
+  category: politics
+  venues:
+    kalshi:
+      id: KXTRUMPKIMMEET-29JAN01
+    polymarket:
+      id: trump-meets-with-kim-jong-un-by
+  primary_venue: kalshi
