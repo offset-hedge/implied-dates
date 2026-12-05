@@ -74,7 +74,7 @@ def test_outputs_written(tmp_path):
     assert [r["date"] for r in hist] == ["2026-12-05"]
     assert hist[0]["points"]
     post = (tmp_path / "out" / "daily_post.md").read_text()
-    assert "Not for posting" in post and "OpenAI IPO" in post
+    assert "review before posting" in post and "OpenAI IPO" in post
 
 
 def test_history_is_append_only(tmp_path):

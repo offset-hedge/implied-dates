@@ -1,10 +1,8 @@
-# Daily data refresh. For a PRIVATE repository only: the data is for personal
-# use (Kalshi and Polymarket terms restrict redistribution), so never make the
-# repo public and don't attach a public deploy to it.
+# Daily data refresh, then a site deploy (pages.yml).
 #
-# Order: pipeline -> tests -> commit. API failures don't fail the run (affected
-# events keep yesterday's data and are flagged stale); a failing test stops the
-# commit, so bad data never lands.
+# Order: pipeline -> tests -> commit -> publish. API failures don't fail the run
+# (affected events keep yesterday's data and are flagged stale); a failing test
+# stops the commit and the deploy, so bad data never lands or goes live.
 name: daily
 
 on:
@@ -14,6 +12,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: daily
@@ -51,3 +51,7 @@ jobs:
             git commit -m "data: daily update $(date -u +%F)"
             git push
           fi
+
+  publish:
+    needs: refresh
+    uses: ./.github/workflows/pages.yml

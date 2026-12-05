@@ -104,8 +104,8 @@ export default function Methodology() {
 
       <h2>Terms</h2>
       <p>
-        This is a private research copy for personal use. Kalshi’s and Polymarket’s terms restrict storing and redistributing
-        their data, so the site is not published. Not investment advice; not affiliated with either venue.
+        Prices come from the public APIs of Kalshi and Polymarket and remain subject to their terms. This site is an
+        independent research project: not investment advice, and not affiliated with either venue.
       </p>
     </div>
   );

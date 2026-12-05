@@ -4,14 +4,11 @@ The **market-implied date** of upcoming events (an IPO, a product release, the
 next Fed cut), computed once a day from Kalshi and Polymarket *timing ladders*,
 the sets of "X by date?" markets that together say when something happens.
 
-> **Private use only.** Kalshi's Developer Agreement (§3, §3.1) limits API use
-> to a member's own trading and bars storing or sharing the data without written
-> authorization. Polymarket's Terms (§4.2) bar data redistributors and capital-market
-> clients from using API data without a written agreement. This repo is therefore a
-> personal research copy: **no public repo, no public deploy, no posting**. Keep
-> any GitHub repo **private**.
+**Site:** https://offset-hedge.github.io/implied-dates/ · **How it works:** [METHODOLOGY.md](METHODOLOGY.md)
 
-How the number is computed: [METHODOLOGY.md](METHODOLOGY.md).
+> Not investment advice. Not affiliated with Kalshi or Polymarket. Data may be
+> delayed or wrong. Prices come from each venue's public API and remain subject
+> to their terms.
 
 ## Layout
 
@@ -32,11 +29,13 @@ data/
   current.json            latest snapshot, every event
   history/<event_id>.json append-only, one record per day
 out/
-  daily_post.md           private movers digest (never posted)
+  daily_post.md           movers digest with draft sentences (review before posting)
   checkpoint1_ladders.md  event review document (2026-12-05)
-web/                      Next.js static viewer (local only)
+web/                      Next.js static site (GitHub Pages)
 scripts/daily.sh          local daily runner (pipeline -> tests -> local commit)
-.github/workflows/daily.yml  same thing on GitHub Actions (private repo only)
+.github/workflows/
+  daily.yml               13:00 UTC: pipeline -> tests -> commit data -> deploy site
+  pages.yml               build web/ and publish to GitHub Pages
 ```
 
 ## Setup
@@ -47,7 +46,7 @@ python3.11 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
 
-For the viewer (Node 20.9+):
+For the site (Node 20.9+):
 
 ```bash
 cd web && npm install
@@ -59,7 +58,7 @@ cd web && npm install
 .venv/bin/python -m pipeline.build
 ```
 
-This fetches every ladder in `pipeline/config/events.yaml` (about 300 GET requests,
+This fetches every ladder in `pipeline/config/events.yaml` (about 350 GET requests,
 throttled), then writes `data/current.json`, appends today's record to
 `data/history/`, and writes `out/daily_post.md`. Today's responses are cached in
 `.cache/<date>/`, so a same-day rerun makes no new requests and replaces only
@@ -75,58 +74,48 @@ Useful flags: `--today YYYY-MM-DD`, `--now <ISO time>`, `--no-cache`,
 .venv/bin/python -m pytest -q
 ```
 
-- `test_math.py`: the worked example from the spec (359.05 days → 2027-11-29, median
-  2027-09-30, hazard ≈ 350.47 days → 2027-11-20, p_beyond 0.15) plus the edge cases.
+- `test_math.py`: the worked example (359.05 days → 2027-11-29, median 2027-09-30,
+  hazard ≈ 350.47 days → 2027-11-20, p_beyond 0.15) plus the edge cases.
 - `test_deadlines.py`: deadline parsing.
 - `test_integration.py`: full pipeline replayed from `pipeline/tests/fixtures/recorded`
   (offline client; any unrecorded request raises).
 - `test_data.py`: sanity checks on the real `data/` output (monotone curves, dates
   inside the cap, append-only history, no personal data). The daily job only commits
-  if these pass.
+  and deploys if these pass.
 
-## View locally
+## The site
+
+Live at https://offset-hedge.github.io/implied-dates/, rebuilt and deployed by
+`.github/workflows/pages.yml`. That runs after every daily refresh, on pushes to
+`main` that touch `web/` or `data/`, and by hand (Actions → pages → Run workflow).
+
+To preview locally:
 
 ```bash
 cd web
 npm run build      # reads ../data at build time -> web/out
-npm run serve      # http://127.0.0.1:3000 (bound to localhost only)
+npm run serve      # http://127.0.0.1:3000
 ```
 
-Or `npm run dev` for a live-reloading dev server, also on 127.0.0.1. Rebuild after each
-pipeline run to see new data. The pages carry `noindex` and there are no Open Graph
-tags, since nothing is meant to be shared.
+Or `npm run dev` for a live-reloading dev server. Build the same way Pages does
+(served under `/implied-dates`) with:
+
+```bash
+PAGES_BASE_PATH=/implied-dates SITE_URL=https://offset-hedge.github.io/implied-dates npm run build
+```
+
+Every event page carries Open Graph tags (title plus the headline date) so links
+preview well. Generated OG images are not done yet.
 
 ## Daily updates
 
-Pick one.
+`.github/workflows/daily.yml` runs at 13:00 UTC: pipeline → tests → commit `data/`
+and `out/` if the tests pass → deploy the site. API failures don't fail the run;
+a failing test stops both the commit and the deploy. Run it by hand from the Actions
+tab ("daily" → "Run workflow"). After a run, `git pull` before you edit locally.
 
-**A. Local (simplest, nothing leaves your machine).** Make an initial commit first
-(`git add -A && git commit -m "initial"`), then:
-
-```bash
-scripts/daily.sh --web
-```
-
-This runs the pipeline, then the tests, and makes a local commit of `data/` and `out/`
-only if the tests pass. It never pushes. To schedule it, add a crontab line (`crontab -e`):
-
-```
-0 13 * * * "/path/to/implied-dates/scripts/daily.sh" --web >> "$HOME/implied-dates.log" 2>&1
-```
-
-macOS may block cron from reading `~/Desktop`. If the log shows "Operation not
-permitted", either move the repo out of Desktop or give `cron` Full Disk Access
-(System Settings → Privacy & Security).
-
-**B. GitHub Actions, private repo only.** `.github/workflows/daily.yml` runs at 13:00 UTC:
-pipeline → tests → commit `data/` and `out/` if the tests pass. To use it:
-
-1. Create a **private** GitHub repository (never public) and push this repo to it.
-2. Settings → Actions → General → Workflow permissions: "Read and write permissions".
-3. Actions tab → "daily" → "Run workflow" once to check it.
-
-Data then lives on GitHub's servers. That is still storage under Kalshi §3.1, the
-same as storing it locally; it is not sharing as long as the repo stays private.
+`scripts/daily.sh [--web]` does the same pipeline → tests → local commit on your own
+machine (it never pushes), if you ever want to run without GitHub.
 
 ## Adding or changing events
 
@@ -148,17 +137,15 @@ headline-ladder volume of at least 25,000, and B(cap) ≥ 0.10. See METHODOLOGY.
 - Only official public, unauthenticated endpoints. No API keys, no HTML scraping.
 - User-Agent `implied-dates-bot/0.1`; no names or emails in any request.
 - Every response is cached, throttled (≥ 0.25 s between calls), with exponential
-  backoff on 429/5xx. Run once a day.
+  backoff on 429/5xx. One run per day.
 - Responses are sanitized before caching. Polymarket's trade feed and event payloads
   contain wallet addresses and pseudonyms; only timestamp and price are kept, and
   creator wallets are stripped.
 - No secrets, credentials or personal data in the repo; `test_data.py` checks the outputs.
 
-## Public deploy: intentionally not set up
+## Data terms
 
-The spec called for Vercel. It is not configured because both venues' terms restrict
-redistribution. Only with written authorization from **both** Kalshi and Polymarket would a
-deploy make sense, and then the steps are short: in Vercel, import the repo, set Root
-Directory `web`, Build Command `npm run build`, Output Directory `out`, and auto-deploy on
-push. Add the required attribution, Open Graph tags, and remove `noindex` at that point.
-Don't do any of this without the authorization in hand.
+Kalshi's Developer Agreement and Polymarket's Terms of Use both restrict storing and
+redistributing API data without written permission (Kalshi §3.1 and §3.5;
+Polymarket §4.2). Neither grants a trademark license, so the site uses no venue logos.
+Anyone reusing this data should read those terms first.

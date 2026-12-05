@@ -9,6 +9,7 @@ import { FLAG_TEXT } from "@/lib/flags";
 import {
   fmtDate, fmtPrice, fmtTimestamp, fmtVolume, medianText, pct, quantileText, toDays, venueColor, venueLabel,
 } from "@/lib/format";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 import type { EventEntry } from "@/lib/types";
 
 export const dynamicParams = false;
@@ -24,7 +25,23 @@ function find(id: string): EventEntry | undefined {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
   const e = find(id);
-  return { title: e?.name ?? id };
+  if (!e) return { title: id };
+  const h = e.headline;
+  // Preview text leads with the median when most probability is past the cap (same rule as the page).
+  const headline = !h
+    ? e.status === "resolved" ? "Resolved" : "Not enough data"
+    : (e.flags ?? []).includes("mostly_capped")
+      ? `Market median: ${medianText(h)} (${pct(h.p_by_cap)} chance by ${fmtDate(h.cap_date)})`
+      : `Market expects: ${fmtDate(h.implied_date)} (median ${medianText(h)})`;
+  const url = `${SITE_URL}/e/${e.id}/`;
+  const title = `${e.name}: ${headline}`;
+  return {
+    title: e.name,
+    description: `${headline}. ${e.description}.`,
+    alternates: { canonical: url },
+    openGraph: { siteName: SITE_NAME, title, description: e.description, url, type: "article" },
+    twitter: { card: "summary", title, description: e.description },
+  };
 }
 
 export default async function EventPage({ params }: { params: Promise<{ id: string }> }) {

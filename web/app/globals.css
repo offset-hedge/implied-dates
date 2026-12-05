@@ -57,7 +57,6 @@ header.site { border-bottom: 1px solid var(--border); background: var(--surface-
 header.site .wrap { display: flex; align-items: center; gap: 20px; height: 52px; }
 header.site .brand { font-weight: 650; color: var(--text-primary); }
 header.site nav { display: flex; gap: 16px; font-size: 14px; }
-header.site .private { margin-left: auto; font-size: 12px; color: var(--text-secondary); border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; }
 
 main { padding: 24px 0 40px; }
 h1 { font-size: 26px; line-height: 1.25; margin: 4px 0 6px; font-weight: 650; }
@@ -132,5 +131,4 @@ details summary { cursor: pointer; color: var(--link); font-size: 14px; margin: 
 @media (max-width: 640px) {
   .hero { font-size: 38px; }
   h1 { font-size: 22px; }
-  header.site .private { display: none; }
 }

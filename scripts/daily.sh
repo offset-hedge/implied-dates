@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Local alternative to .github/workflows/daily.yml (no GitHub needed).
+# Local alternative to .github/workflows/daily.yml (no GitHub needed; doesn't deploy).
 #   scripts/daily.sh            # pipeline -> tests -> local git commit of data/ and out/
 #   scripts/daily.sh --web      # ...then rebuild the local viewer (web/out)
 # It never pushes. API failures don't stop it (events are flagged stale);
