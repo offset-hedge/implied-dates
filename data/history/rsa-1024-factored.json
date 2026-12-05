@@ -2,13 +2,13 @@
  {
   "date": "2026-12-05",
   "venue": "polymarket",
-  "implied_date": "2028-03-25",
+  "implied_date": "2028-03-27",
   "median_date": "2028-09-17",
   "p25_date": "2027-05-16",
   "p75_date": null,
   "p_beyond_cap": 0.48,
   "cap_date": "2028-12-31",
-  "hazard_implied_date": "2028-03-22",
+  "hazard_implied_date": "2028-03-24",
   "n_points": 4,
   "flags": [
    "thin"
@@ -18,8 +18,8 @@
     "venue": "polymarket",
     "market_id": "7477571",
     "deadline": "2026-12-31",
-    "p": 0.0645,
-    "b": 0.0645,
+    "p": 0.023,
+    "b": 0.023,
     "method": "midpoint"
    },
    {
@@ -50,8 +50,8 @@
     "venue": "kalshi",
     "market_id": "KXRSA1024-RSAB-27JAN01",
     "deadline": "2026-12-31",
-    "p": 0.07,
-    "b": 0.07,
+    "p": 0.06,
+    "b": 0.06,
     "method": "midpoint"
    },
    {

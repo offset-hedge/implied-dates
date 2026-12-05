@@ -34,8 +34,8 @@
     "venue": "polymarket",
     "market_id": "7468165",
     "deadline": "2027-03-31",
-    "p": 0.0735,
-    "b": 0.0735,
+    "p": 0.074,
+    "b": 0.074,
     "method": "midpoint"
    },
    {
@@ -66,16 +66,16 @@
     "venue": "kalshi",
     "market_id": "KXRSA2048-RSAB-27JAN01",
     "deadline": "2026-12-31",
-    "p": 0.02,
-    "b": 0.02,
+    "p": 0.025,
+    "b": 0.025,
     "method": "midpoint"
    },
    {
     "venue": "kalshi",
     "market_id": "KXRSA2048-RSAB-28JAN01",
     "deadline": "2027-12-31",
-    "p": 0.185,
-    "b": 0.185,
+    "p": 0.19,
+    "b": 0.19,
     "method": "midpoint"
    },
    {

@@ -5,8 +5,8 @@
   "implied_date": "2027-05-03",
   "median_date": "2027-04-06",
   "p25_date": "2027-01-05",
-  "p75_date": "2027-07-19",
-  "p_beyond_cap": 0.08,
+  "p75_date": "2027-07-07",
+  "p_beyond_cap": 0.085,
   "cap_date": "2027-12-30",
   "hazard_implied_date": "2027-04-30",
   "n_points": 5,
@@ -32,8 +32,8 @@
     "venue": "kalshi",
     "market_id": "KXCLAUDE-CLAUDE6-27JUN30",
     "deadline": "2027-06-29",
-    "p": 0.735,
-    "b": 0.735,
+    "p": 0.745,
+    "b": 0.745,
     "method": "midpoint"
    },
    {
@@ -48,16 +48,16 @@
     "venue": "kalshi",
     "market_id": "KXCLAUDE-CLAUDE6-27DEC31",
     "deadline": "2027-12-30",
-    "p": 0.92,
-    "b": 0.92,
+    "p": 0.915,
+    "b": 0.915,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "6907487",
     "deadline": "2026-12-31",
-    "p": 0.163,
-    "b": 0.163,
+    "p": 0.1625,
+    "b": 0.1625,
     "method": "midpoint"
    },
    {

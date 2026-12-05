@@ -2,16 +2,15 @@
  {
   "date": "2026-12-05",
   "venue": "polymarket",
-  "implied_date": "2026-12-27",
+  "implied_date": "2026-12-26",
   "median_date": "2026-12-24",
   "p25_date": "2026-12-14",
-  "p75_date": "2027-01-04",
-  "p_beyond_cap": 0.0375,
+  "p75_date": "2027-01-03",
+  "p_beyond_cap": 0.0385,
   "cap_date": "2027-01-31",
   "hazard_implied_date": "2026-12-26",
   "n_points": 12,
   "flags": [
-   "isotonic_adjusted",
    "wide"
   ],
   "points": [
@@ -59,32 +58,32 @@
     "venue": "polymarket",
     "market_id": "7399053",
     "deadline": "2026-12-14",
-    "p": 0.215,
-    "b": 0.215,
+    "p": 0.225,
+    "b": 0.225,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7181819",
     "deadline": "2026-12-15",
-    "p": 0.325,
-    "b": 0.325,
+    "p": 0.305,
+    "b": 0.305,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7504075",
     "deadline": "2026-12-16",
-    "p": 0.345,
-    "b": 0.345,
+    "p": 0.315,
+    "b": 0.315,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "4895505",
     "deadline": "2026-12-31",
-    "p": 0.6195,
-    "b": 0.6195,
+    "p": 0.665,
+    "b": 0.665,
     "method": "midpoint"
    },
    {
@@ -92,39 +91,39 @@
     "market_id": "7578193",
     "deadline": "2027-01-08",
     "p": 0.86,
-    "b": 0.8532,
+    "b": 0.86,
     "method": "last_trade"
    },
    {
     "venue": "polymarket",
     "market_id": "7578192",
     "deadline": "2027-01-15",
-    "p": 0.85,
-    "b": 0.8532,
-    "method": "midpoint"
+    "p": 0.88,
+    "b": 0.88,
+    "method": "last_trade"
    },
    {
     "venue": "polymarket",
     "market_id": "7504076",
     "deadline": "2027-01-31",
-    "p": 0.9625,
-    "b": 0.9625,
+    "p": 0.9615,
+    "b": 0.9615,
     "method": "midpoint"
    },
    {
     "venue": "kalshi",
     "market_id": "KXCLAUDE-OPUS56-26DEC11",
     "deadline": "2026-12-10",
-    "p": 0.155,
-    "b": 0.155,
+    "p": 0.15,
+    "b": 0.15,
     "method": "midpoint"
    },
    {
     "venue": "kalshi",
     "market_id": "KXCLAUDE-OPUS56-26DEC16",
     "deadline": "2026-12-15",
-    "p": 0.315,
-    "b": 0.315,
+    "p": 0.31,
+    "b": 0.31,
     "method": "midpoint"
    },
    {
@@ -139,8 +138,8 @@
     "venue": "kalshi",
     "market_id": "KXCLAUDE-OPUS56-27JAN01",
     "deadline": "2026-12-31",
-    "p": 0.595,
-    "b": 0.595,
+    "p": 0.62,
+    "b": 0.62,
     "method": "midpoint"
    }
   ]

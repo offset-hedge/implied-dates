@@ -8,7 +8,7 @@ No 1-day or 7-day changes yet (history starts the first day the pipeline ran).
 
 | event | implied | median | P(by cap) | flags |
 |---|---|---|---|---|
-| OpenAI IPO | Jul 31, 2027 | Sep 27, 2027 | 50% by Sep 30, 2027 |  |
+| OpenAI IPO | Jul 29, 2027 | Sep 23, 2027 | 52% by Sep 30, 2027 |  |
 | Databricks IPO | Nov 4, 2027 | after Dec 31, 2027 | 38% by Dec 31, 2027 | mostly_capped, thin |
 | Next Fed rate cut | Oct 24, 2027 | Sep 14, 2027 | 92% by Dec 31, 2028 | thin |
 | GTA VI Online release | Jul 22, 2027 | Jul 18, 2027 | 82% by Dec 31, 2027 |  |
@@ -17,11 +17,11 @@ No 1-day or 7-day changes yet (history starts the first day the pipeline ran).
 | Claude 6 release | May 3, 2027 | Apr 6, 2027 | 92% by Dec 30, 2027 |  |
 | Tesla–SpaceX merger announced | Jan 31, 2027 | Jan 6, 2027 | 96% by Dec 31, 2027 |  |
 | Marijuana rescheduled | Oct 12, 2027 | Jun 5, 2027 | 80% by Jan 19, 2029 |  |
-| Starship Flight Test 16 launch | Jan 4, 2027 | Dec 30, 2026 | 98% by Mar 31, 2027 |  |
-| Next Claude Opus (5.6+) release | Dec 27, 2026 | Dec 24, 2026 | 96% by Jan 31, 2027 | isotonic_adjusted, wide |
+| Starship Flight Test 16 launch | Jan 3, 2027 | Dec 29, 2026 | 98% by Mar 31, 2027 |  |
+| Next Claude Opus (5.6+) release | Dec 26, 2026 | Dec 24, 2026 | 96% by Jan 31, 2027 | wide |
 | OpenAI GPT Astra 6.3+ release | Jan 5, 2027 | Dec 27, 2026 | 88% by Feb 27, 2027 | isotonic_adjusted, thin |
 | Next Gemini Carbon (4.1+) release | Dec 29, 2026 | after Dec 31, 2026 | 15% by Dec 31, 2026 | mostly_capped, thin, wide |
 | A company announces it has achieved AGI | Aug 13, 2028 | Dec 24, 2027 | 81% by Dec 31, 2030 |  |
 | RSA-2048 factored | Sep 2, 2028 | after Dec 31, 2028 | 26% by Dec 31, 2028 | mostly_capped |
 | Polynomial-time classical factoring algorithm found | Jul 12, 2031 | Sep 18, 2030 | 53% by Dec 31, 2034 | thin |
-| RSA-1024 factored | Mar 25, 2028 | Sep 17, 2028 | 52% by Dec 31, 2028 | thin |
+| RSA-1024 factored | Mar 27, 2028 | Sep 17, 2028 | 52% by Dec 31, 2028 | thin |

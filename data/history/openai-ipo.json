@@ -2,13 +2,13 @@
  {
   "date": "2026-12-05",
   "venue": "kalshi",
-  "implied_date": "2027-07-31",
-  "median_date": "2027-09-27",
-  "p25_date": "2027-06-13",
+  "implied_date": "2027-07-29",
+  "median_date": "2027-09-23",
+  "p25_date": "2027-06-05",
   "p75_date": null,
-  "p_beyond_cap": 0.495,
+  "p_beyond_cap": 0.485,
   "cap_date": "2027-09-30",
-  "hazard_implied_date": "2027-07-31",
+  "hazard_implied_date": "2027-07-29",
   "n_points": 10,
   "flags": [],
   "points": [
@@ -56,8 +56,8 @@
     "venue": "kalshi",
     "market_id": "KXIPOOPENAI-27JUN01",
     "deadline": "2027-05-31",
-    "p": 0.175,
-    "b": 0.175,
+    "p": 0.23,
+    "b": 0.23,
     "method": "midpoint"
    },
    {
@@ -88,8 +88,8 @@
     "venue": "kalshi",
     "market_id": "KXIPOOPENAI-DATE-27OCT01",
     "deadline": "2027-09-30",
-    "p": 0.505,
-    "b": 0.505,
+    "p": 0.515,
+    "b": 0.515,
     "method": "midpoint"
    },
    {

@@ -115,8 +115,8 @@
     "venue": "polymarket",
     "market_id": "6264970",
     "deadline": "2026-12-31",
-    "p": 0.016,
-    "b": 0.016,
+    "p": 0.0155,
+    "b": 0.0155,
     "method": "midpoint"
    },
    {
@@ -147,16 +147,16 @@
     "venue": "polymarket_buckets",
     "market_id": "6264956",
     "deadline": "2026-12-31",
-    "p": 0.024,
-    "b": 0.0239,
+    "p": 0.023,
+    "b": 0.0229,
     "method": "midpoint"
    },
    {
     "venue": "polymarket_buckets",
     "market_id": "6264957",
     "deadline": "2027-01-31",
-    "p": 0.122,
-    "b": 0.1453,
+    "p": 0.1235,
+    "b": 0.1458,
     "method": "midpoint"
    },
    {
@@ -164,7 +164,7 @@
     "market_id": "6264958",
     "deadline": "2027-02-28",
     "p": 0.146,
-    "b": 0.2907,
+    "b": 0.291,
     "method": "midpoint"
    },
    {
@@ -172,7 +172,7 @@
     "market_id": "6264959",
     "deadline": "2027-03-31",
     "p": 0.1175,
-    "b": 0.4077,
+    "b": 0.408,
     "method": "midpoint"
    },
    {
