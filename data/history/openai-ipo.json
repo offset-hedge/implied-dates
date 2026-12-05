@@ -1,0 +1,121 @@
+[
+ {
+  "date": "2026-12-05",
+  "venue": "kalshi",
+  "implied_date": "2027-07-31",
+  "median_date": "2027-09-27",
+  "p25_date": "2027-06-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.495,
+  "cap_date": "2027-09-30",
+  "hazard_implied_date": "2027-07-31",
+  "n_points": 10,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.02,
+    "b": 0.02,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.055,
+    "b": 0.055,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.135,
+    "b": 0.135,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.155,
+    "b": 0.155,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JUN01",
+    "deadline": "2027-05-31",
+    "p": 0.175,
+    "b": 0.175,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.355,
+    "b": 0.355,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27AUG01",
+    "deadline": "2027-07-31",
+    "p": 0.405,
+    "b": 0.405,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27SEP01",
+    "deadline": "2027-08-31",
+    "p": 0.45,
+    "b": 0.45,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27OCT01",
+    "deadline": "2027-09-30",
+    "p": 0.505,
+    "b": 0.505,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "656312",
+    "deadline": "2026-12-31",
+    "p": 0.003,
+    "b": 0.003,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "3956999",
+    "deadline": "2027-03-31",
+    "p": 0.14,
+    "b": 0.14,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "3957123",
+    "deadline": "2027-06-30",
+    "p": 0.355,
+    "b": 0.355,
+    "method": "midpoint"
+   }
+  ]
+ }
+]

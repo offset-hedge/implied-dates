@@ -1,0 +1,938 @@
+# Human-reviewed event -> market mapping. This file is the source of truth.
+#
+# Each event has one or more ladders under `venues`. A ladder is either
+#   shape: cumulative  - markets "X by <deadline>?"
+#   shape: buckets     - mutually exclusive date buckets; the bucket marked
+#                        `beyond: true` holds "after the last date / never".
+# `platform` says which API to call (kalshi | polymarket); the ladder key is
+# just a label (it defaults to the platform name).
+#
+# Deadlines are INCLUSIVE end-of-day dates parsed from each market's
+# title/rules text - never from close_time/endDate - and checked by hand
+# ("Before Jan 1, 2027" -> 2026-12-31). The build re-parses the rules text
+# every day and flags `deadline_mismatch` if a venue edits its rules.
+# Drafted 2026-12-05 with `python -m pipeline.discover draft`.
+#
+# Inclusion (user rule, 2026-12-05): the event is listed on BOTH Kalshi and
+# Polymarket with a matching definition, OR has one ladder with more than 10
+# future points. Then, as before: >= 3 usable future points, headline ladder
+# volume >= 25,000 (contracts or USDC), and B(cap) >= 0.10.
+#
+# `primary_venue` supplies the headline number. Default rule used when
+# drafting: the venue with the most usable future points, ties -> volume.
+
+- id: openai-ipo
+  name: OpenAI IPO
+  description: 'Date OpenAI completes its IPO (Polymarket: first sale of stock to the public; Kalshi: S-1 effective,
+    IPO priced, or ticker assigned)'
+  category: ipo
+  notes: 'Venues define the event slightly differently: Kalshi resolves when the S-1 is declared effective, the
+    IPO is priced, or a ticker is assigned (typically 0-2 days before first trade); Polymarket resolves on the first
+    sale of stock to the public. Treated as the same event; expect Kalshi to lead by a day or so.'
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXIPOOPENAI
+      shape: cumulative
+      markets:
+      - ticker: KXIPOOPENAI-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXIPOOPENAI-27FEB01
+        label: Before Feb 1, 2027
+        deadline: 2027-01-31
+      - ticker: KXIPOOPENAI-27MAR01
+        label: Before Mar 1, 2027
+        deadline: 2027-02-28
+      - ticker: KXIPOOPENAI-27APR01
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+      - ticker: KXIPOOPENAI-27MAY01
+        label: Before May 1, 2027
+        deadline: 2027-04-30
+      - ticker: KXIPOOPENAI-27JUN01
+        label: Before Jun 1, 2027
+        deadline: 2027-05-31
+      - ticker: KXIPOOPENAI-DATE-27JUL01
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+      - ticker: KXIPOOPENAI-DATE-27AUG01
+        label: Before Aug 1, 2027
+        deadline: 2027-07-31
+      - ticker: KXIPOOPENAI-DATE-27SEP01
+        label: Before Sep 1, 2027
+        deadline: 2027-08-31
+      - ticker: KXIPOOPENAI-DATE-27OCT01
+        label: Before Oct 1, 2027
+        deadline: 2027-09-30
+    polymarket:
+      platform: polymarket
+      event_slug: openai-ipo-by
+      shape: cumulative
+      markets:
+      - id: '656312'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '3956999'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '3957123'
+        label: June 30, 2027
+        deadline: 2027-06-30
+  primary_venue: kalshi
+- id: databricks-ipo
+  name: Databricks IPO
+  description: Date Databricks confirms an IPO (S-1 effective, IPO priced, or ticker assigned)
+  category: ipo
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXDATABRICKS-DATE
+      shape: cumulative
+      markets:
+      - ticker: KXDATABRICKS-DATE-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXDATABRICKS-DATE-27FEB01
+        label: Before Feb 1, 2027
+        deadline: 2027-01-31
+      - ticker: KXDATABRICKS-DATE-27MAR01
+        label: Before Mar 1, 2027
+        deadline: 2027-02-28
+      - ticker: KXDATABRICKS-DATE-27APR01
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+      - ticker: KXDATABRICKS-DATE-27MAY01
+        label: Before May 1, 2027
+        deadline: 2027-04-30
+      - ticker: KXDATABRICKS-DATE-27JUN01
+        label: Before Jun 1, 2027
+        deadline: 2027-05-31
+      - ticker: KXDATABRICKS-DATE-27JUL01
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+      - ticker: KXDATABRICKS-DATE-27AUG01
+        label: Before Aug 1, 2027
+        deadline: 2027-07-31
+      - ticker: KXDATABRICKS-DATE-27SEP01
+        label: Before Sep 1, 2027
+        deadline: 2027-08-31
+      - ticker: KXDATABRICKS-DATE-27OCT01
+        label: Before Oct 1, 2027
+        deadline: 2027-09-30
+      - ticker: KXDATABRICKS-DATE-27NOV01
+        label: Before Nov 1, 2027
+        deadline: 2027-10-31
+      - ticker: KXDATABRICKS-DATE-27DEC01
+        label: Before Dec 1, 2027
+        deadline: 2027-11-30
+      - ticker: KXDATABRICKS-DATE-28JAN01
+        label: Before Jan 1, 2028
+        deadline: 2027-12-31
+  primary_venue: kalshi
+- id: next-fed-cut
+  name: Next Fed rate cut
+  description: Date the FOMC next announces a cut to the federal funds target range
+  category: fed
+  notes: FOMC decisions only happen at scheduled meetings, so the true distribution is lumpy; the linear CDF between
+    ladder points spreads mass across days with no meeting. Polymarket deadlines are the last day of each scheduled
+    FOMC meeting (from its rules text). Kalshi deadlines are calendar half-years.
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXFEDCUT-31DEC28
+      shape: cumulative
+      markets:
+      - ticker: KXFEDCUT-31DEC28-31DEC26
+        label: Before 2027
+        deadline: 2026-12-31
+      - ticker: KXFEDCUT-31DEC28-30JUN27
+        label: Before July 2027
+        deadline: 2027-06-30
+      - ticker: KXFEDCUT-31DEC28-31DEC27
+        label: Before 2028
+        deadline: 2027-12-31
+      - ticker: KXFEDCUT-31DEC28-30JUN28
+        label: Before July 2028
+        deadline: 2028-06-30
+      - ticker: KXFEDCUT-31DEC28-31DEC28
+        label: Before 2029
+        deadline: 2028-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: fed-rate-cut-by-629
+      shape: cumulative
+      markets:
+      - id: '1439555'
+        label: December 2026 Meeting
+        deadline: 2026-12-09
+      - id: '4617380'
+        label: January 2027 Meeting
+        deadline: 2027-01-27
+      - id: '4617381'
+        label: March 2027 Meeting
+        deadline: 2027-03-17
+      - id: '4617384'
+        label: April 2027 Meeting
+        deadline: 2027-04-28
+      - id: '4617383'
+        label: June 2027 Meeting
+        deadline: 2027-06-09
+      - id: '4617382'
+        label: July 2027 Meeting
+        deadline: 2027-07-28
+  primary_venue: kalshi
+- id: gta6-online
+  name: GTA VI Online release
+  description: Date Rockstar releases GTA VI's online multiplayer to the public
+  category: product
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXGTAONLINE-GTA6ONLINE
+      shape: cumulative
+      markets:
+      - ticker: KXGTAONLINE-GTA6ONLINE-27
+        label: Before 2027
+        deadline: 2026-12-31
+      - ticker: KXGTAONLINE-GTA6ONLINE-27FEB
+        label: Before February 2027
+        deadline: 2027-01-31
+      - ticker: KXGTAONLINE-GTA6ONLINE-27MAY
+        label: Before May 2027
+        deadline: 2027-04-30
+      - ticker: KXGTAONLINE-GTA6ONLINE-27B
+        label: Before July 2027
+        deadline: 2027-06-30
+      - ticker: KXGTAONLINE-GTA6ONLINE-28
+        label: Before 2028
+        deadline: 2027-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: gta-vi-online-released-by
+      shape: cumulative
+      markets:
+      - id: '6919933'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '7003889'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '6919935'
+        label: June 30, 2027
+        deadline: 2027-06-30
+  primary_venue: kalshi
+- id: gta6-pc
+  name: GTA VI PC release
+  description: Date Rockstar releases the PC version of GTA VI to the public
+  category: product
+  notes: polymarket_buckets is Polymarket's exclusive 'which month' market (Before Jan / Jan / Feb / Mar / After
+    Mar 2027) - kept as a cross-check on the cumulative ladders.
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXGTAPCRELEASE-GTA6PC
+      shape: cumulative
+      markets:
+      - ticker: KXGTAPCRELEASE-GTA6PC-27FEB
+        label: Before February 2027
+        deadline: 2027-01-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27MAR
+        label: Before March 2027
+        deadline: 2027-02-28
+      - ticker: KXGTAPCRELEASE-GTA6PC-27APR
+        label: Before April 2027
+        deadline: 2027-03-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27MAY
+        label: Before May 2027
+        deadline: 2027-04-30
+      - ticker: KXGTAPCRELEASE-GTA6PC-27JUN
+        label: Before June 2027
+        deadline: 2027-05-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27JUL
+        label: Before July 2027
+        deadline: 2027-06-30
+      - ticker: KXGTAPCRELEASE-GTA6PC-27AUG
+        label: Before August 2027
+        deadline: 2027-07-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27SEP
+        label: Before September 2027
+        deadline: 2027-08-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27OCT
+        label: Before October 2027
+        deadline: 2027-09-30
+      - ticker: KXGTAPCRELEASE-GTA6PC-27NOV
+        label: Before November 2027
+        deadline: 2027-10-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27DEC
+        label: Before December 2027
+        deadline: 2027-11-30
+      - ticker: KXGTAPCRELEASE-GTA6PC-28
+        label: Before 2028
+        deadline: 2027-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: rockstar-releases-pc-version-of-gta-vi-by
+      shape: cumulative
+      markets:
+      - id: '6264970'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '6264969'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '5144353'
+        label: June 30, 2027
+        deadline: 2027-06-30
+      - id: '5144354'
+        label: December 31, 2027
+        deadline: 2027-12-31
+    polymarket_buckets:
+      platform: polymarket
+      event_slug: gta-vi-on-pc-in-what-month-20261021185317733
+      shape: buckets
+      markets:
+      - id: '6264956'
+        label: Before January 2027
+        deadline: 2026-12-31
+      - id: '6264957'
+        label: January 2027
+        deadline: 2027-01-31
+      - id: '6264958'
+        label: February 2027
+        deadline: 2027-02-28
+      - id: '6264959'
+        label: March 2027
+        deadline: 2027-03-31
+      - id: '6264960'
+        label: After March 2027
+        beyond: true
+  primary_venue: kalshi
+- id: iphone-18
+  name: iPhone 18 release
+  description: Date Apple releases the base iPhone 18 to the public (US availability)
+  category: product
+  notes: 'Kalshi''s ''iPhone 18'' ladder is in practice the base model: its ''Before Oct 1, 2026'' market settled
+    No after the Sept 2026 iPhone 18 Pro launch. Polymarket''s ''Base iPhone 18'' ladder states the same scope explicitly
+    (excludes Pro, Pro Max, 18e, Air, foldable). Release = available for purchase and delivery/pickup in the US.
+    Polymarket ladder is thin (~$6k).'
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXIPHONERELEASE-IPHONE18
+      shape: cumulative
+      markets:
+      - ticker: KXIPHONERELEASE-IPHONE18-27JAN01
+        label: Before 2027
+        deadline: 2026-12-31
+      - ticker: KXIPHONERELEASE-IPHONE18-27FEB01
+        label: Before February 2027
+        deadline: 2027-01-31
+      - ticker: KXIPHONERELEASE-IPHONE18-27MAR01
+        label: Before March 2027
+        deadline: 2027-02-28
+      - ticker: KXIPHONERELEASE-IPHONE18-27APR01
+        label: Before April 2027
+        deadline: 2027-03-31
+    polymarket:
+      platform: polymarket
+      event_slug: base-iphone-18-released-by
+      shape: cumulative
+      markets:
+      - id: '4710028'
+        label: February 28, 2027
+        deadline: 2027-02-28
+      - id: '4710029'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '4710030'
+        label: April 30, 2027
+        deadline: 2027-04-30
+  primary_venue: kalshi
+- id: claude-6
+  name: Claude 6 release
+  description: Date Anthropic makes a Claude 6 (or higher) model publicly available
+  category: product
+  notes: Kalshi markets are 'before Dec 31' style, so their deadlines fall one day before Polymarket's 'by Dec 31'
+    deadlines.
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXCLAUDE-CLAUDE6
+      shape: cumulative
+      markets:
+      - ticker: KXCLAUDE-CLAUDE6-26DEC31
+        label: Before Dec 31, 2026
+        deadline: 2026-12-30
+      - ticker: KXCLAUDE-CLAUDE6-27MAR31
+        label: Before Mar 31, 2027
+        deadline: 2027-03-30
+      - ticker: KXCLAUDE-CLAUDE6-27JUN30
+        label: Before Jun 30, 2027
+        deadline: 2027-06-29
+      - ticker: KXCLAUDE-CLAUDE6-27SEP30
+        label: Before Sep 30, 2027
+        deadline: 2027-09-29
+      - ticker: KXCLAUDE-CLAUDE6-27DEC31
+        label: Before Dec 31, 2027
+        deadline: 2027-12-30
+    polymarket:
+      platform: polymarket
+      event_slug: claude-6-released-byptptpt
+      shape: cumulative
+      markets:
+      - id: '6907487'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '4215003'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '4215004'
+        label: June 30, 2027
+        deadline: 2027-06-30
+      - id: '4215005'
+        label: December 31, 2027
+        deadline: 2027-12-31
+  primary_venue: kalshi
+- id: tesla-spacex-merger
+  name: Tesla–SpaceX merger announced
+  description: Date Tesla or SpaceX officially announces a definitive merger/acquisition agreement
+  category: corporate
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXCOMPANYACTIONMERGER-27
+      shape: cumulative
+      markets:
+      - ticker: KXCOMPANYACTIONMERGER-27-26DEC11
+        label: Before Dec 11, 2026
+        deadline: 2026-12-10
+      - ticker: KXCOMPANYACTIONMERGER-27-26DEC18
+        label: Before Dec 18, 2026
+        deadline: 2026-12-17
+      - ticker: KXCOMPANYACTIONMERGER-27-26DEC25
+        label: Before Dec 25, 2026
+        deadline: 2026-12-24
+      - ticker: KXCOMPANYACTIONMERGER-27-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXCOMPANYACTIONMERGER-27-27JAN16
+        label: Before Jan 16, 2027
+        deadline: 2027-01-15
+      - ticker: KXCOMPANYACTIONMERGER-27-27FEB01
+        label: Before Feb 1, 2027
+        deadline: 2027-01-31
+      - ticker: KXCOMPANYACTIONMERGER-27-27MAR01
+        label: Before Mar 1, 2027
+        deadline: 2027-02-28
+      - ticker: KXCOMPANYACTIONMERGER-27-27APR01
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+      - ticker: KXCOMPANYACTIONMERGER-27-27MAY01
+        label: Before May 1, 2027
+        deadline: 2027-04-30
+      - ticker: KXCOMPANYACTIONMERGER-27-28JAN01
+        label: Before 2028
+        deadline: 2027-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: tesla-and-spacex-merger-officially-announced-by-june-30
+      shape: cumulative
+      markets:
+      - id: '2252540'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '3585429'
+        label: January 31, 2027
+        deadline: 2027-01-31
+      - id: '3585431'
+        label: February 28, 2027
+        deadline: 2027-02-28
+      - id: '3585432'
+        label: June 30, 2027
+        deadline: 2027-06-30
+      - id: '3585430'
+        label: December 31, 2027
+        deadline: 2027-12-31
+  primary_venue: kalshi
+- id: marijuana-rescheduling
+  name: Marijuana rescheduled
+  description: Date marijuana is moved from Schedule I to a lower schedule under the Controlled Substances Act
+  category: policy
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXMJSCHEDULE
+      shape: cumulative
+      markets:
+      - ticker: KXMJSCHEDULE-27
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXMJSCHEDULE-27FEB
+        label: Before Feb 1, 2027
+        deadline: 2027-01-31
+      - ticker: KXMJSCHEDULE-27MAR
+        label: Before Mar 1, 2027
+        deadline: 2027-02-28
+      - ticker: KXMJSCHEDULE-27APR
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+      - ticker: KXMJSCHEDULE-27MAY
+        label: Before May 1, 2027
+        deadline: 2027-04-30
+      - ticker: KXMJSCHEDULE-27JUN
+        label: Before Jun 1, 2027
+        deadline: 2027-05-31
+      - ticker: KXMJSCHEDULE-27JUL
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+      - ticker: KXMJSCHEDULE-27AUG
+        label: Before Aug 1, 2027
+        deadline: 2027-07-31
+      - ticker: KXMJSCHEDULE-27SEP
+        label: Before Sep 1, 2027
+        deadline: 2027-08-31
+      - ticker: KXMJSCHEDULE-27OCT
+        label: Before Oct 1, 2027
+        deadline: 2027-09-30
+      - ticker: KXMJSCHEDULE-28
+        label: Before Jan 1, 2028
+        deadline: 2027-12-31
+      - ticker: KXMJSCHEDULE-29
+        label: Before Jan 20, 2029
+        deadline: 2029-01-19
+  primary_venue: kalshi
+- id: starship-flight-16
+  name: Starship Flight Test 16 launch
+  description: Date SpaceX launches Starship flight test 16 (liftoff date)
+  category: product
+  notes: Liftoff of Starship flight test 16. Kalshi uses the launch site's local date and 'before X' deadlines (one
+    day earlier than Polymarket's 'by X'). Polymarket's event also lists outcome markets (booster explodes, splashdown,
+    chopsticks catches); those are not timing markets and are excluded.
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXSPACEXSTARSHIP-16
+      shape: cumulative
+      markets:
+      - ticker: KXSPACEXSTARSHIP-16-26DEC15
+        label: Before Dec 15, 2026
+        deadline: 2026-12-14
+      - ticker: KXSPACEXSTARSHIP-16-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXSPACEXSTARSHIP-16-27JAN15
+        label: Before Jan 15, 2027
+        deadline: 2027-01-14
+      - ticker: KXSPACEXSTARSHIP-16-27FEB01
+        label: Before Feb 1, 2027
+        deadline: 2027-01-31
+      - ticker: KXSPACEXSTARSHIP-16-27MAR01
+        label: Before Mar 1, 2027
+        deadline: 2027-02-28
+      - ticker: KXSPACEXSTARSHIP-16-27APR01
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+    polymarket:
+      platform: polymarket
+      event_slug: spacex-starship-flight-test-16
+      shape: cumulative
+      markets:
+      - id: '7182938'
+        label: December 15, 2026
+        deadline: 2026-12-15
+      - id: '7182939'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '7182940'
+        label: January 31, 2027
+        deadline: 2027-01-31
+  primary_venue: kalshi
+- id: claude-opus-5-6
+  name: Next Claude Opus (5.6+) release
+  description: Date Anthropic makes a Claude Opus model versioned 5.6 or higher publicly available
+  category: product
+  notes: Both venues require a model named Claude Opus with version 5.6 or higher to be publicly available. Polymarket
+    is primary (12 points vs Kalshi's 4); Kalshi's ladder is thin (~20k contracts) and uses 'before X' deadlines.
+  venues:
+    polymarket:
+      platform: polymarket
+      event_slug: next-claude-opus-released-byptptpt-20260923144500000
+      shape: cumulative
+      markets:
+      - id: '7399058'
+        label: December 7
+        deadline: 2026-12-07
+      - id: '7399054'
+        label: December 8
+        deadline: 2026-12-08
+      - id: '7399052'
+        label: December 9
+        deadline: 2026-12-09
+      - id: '7399059'
+        label: December 10
+        deadline: 2026-12-10
+      - id: '7399060'
+        label: December 11
+        deadline: 2026-12-11
+      - id: '7399053'
+        label: December 14
+        deadline: 2026-12-14
+      - id: '7181819'
+        label: December 15
+        deadline: 2026-12-15
+      - id: '7504075'
+        label: December 16
+        deadline: 2026-12-16
+      - id: '4895505'
+        label: December 31
+        deadline: 2026-12-31
+      - id: '7578193'
+        label: January 8
+        deadline: 2027-01-08
+      - id: '7578192'
+        label: January 15
+        deadline: 2027-01-15
+      - id: '7504076'
+        label: January 31
+        deadline: 2027-01-31
+    kalshi:
+      platform: kalshi
+      event_ticker: KXCLAUDE-OPUS56
+      shape: cumulative
+      markets:
+      - ticker: KXCLAUDE-OPUS56-26DEC11
+        label: Before Dec 11, 2026
+        deadline: 2026-12-10
+      - ticker: KXCLAUDE-OPUS56-26DEC16
+        label: Before Dec 16, 2026
+        deadline: 2026-12-15
+      - ticker: KXCLAUDE-OPUS56-26DEC25
+        label: Before Dec 25, 2026
+        deadline: 2026-12-24
+      - ticker: KXCLAUDE-OPUS56-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+  primary_venue: polymarket
+- id: gpt-astra-6-3
+  name: OpenAI GPT Astra 6.3+ release
+  description: Date OpenAI makes a GPT Astra model versioned 6.3 or higher publicly available
+  category: product
+  notes: Both venues require a GPT Astra model versioned 6.3 or higher to be publicly available. Kalshi's ladder
+    is not monotone as quoted (the isotonic fix applies); Polymarket's is thin (~$15k).
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXGPT-ASTRA63
+      shape: cumulative
+      markets:
+      - ticker: KXGPT-ASTRA63-26DEC31
+        label: Before Dec 31, 2026
+        deadline: 2026-12-30
+      - ticker: KXGPT-ASTRA63-27JAN16
+        label: Before Jan 16, 2027
+        deadline: 2027-01-15
+      - ticker: KXGPT-ASTRA63-27JAN31
+        label: Before Jan 31, 2027
+        deadline: 2027-01-30
+      - ticker: KXGPT-ASTRA63-27FEB16
+        label: Before Feb 16, 2027
+        deadline: 2027-02-15
+      - ticker: KXGPT-ASTRA63-27FEB28
+        label: Before Feb 28, 2027
+        deadline: 2027-02-27
+    polymarket:
+      platform: polymarket
+      event_slug: gpt-astra-6pt3-released-byptptpt
+      shape: cumulative
+      markets:
+      - id: '7182951'
+        label: December 31
+        deadline: 2026-12-31
+      - id: '7182952'
+        label: January 31
+        deadline: 2027-01-31
+      - id: '7182953'
+        label: February 28
+        deadline: 2027-02-28
+  primary_venue: kalshi
+- id: gemini-carbon-4-1
+  name: Next Gemini Carbon (4.1+) release
+  description: Date Google makes a Gemini Carbon model versioned 4.1 or higher publicly available
+  category: product
+  notes: 'Single venue: Polymarket''s mutually exclusive daily buckets (calendar date in ET) for December 2026,
+    plus ''No release by December 31'' as the beyond bucket. Day labels carry no year; it is taken from each market''s
+    question. Gemini 4 Carbon (released Nov 10, 2026) and modality variants (image, TTS, Live) do not qualify.'
+  venues:
+    polymarket_buckets:
+      platform: polymarket
+      event_slug: next-gemini-carbon-4pt1-released-onptptpt-20261113
+      shape: buckets
+      markets:
+      - id: '7029448'
+        label: December 6
+        deadline: 2026-12-06
+      - id: '7029449'
+        label: December 7
+        deadline: 2026-12-07
+      - id: '7029450'
+        label: December 8
+        deadline: 2026-12-08
+      - id: '7029451'
+        label: December 9
+        deadline: 2026-12-09
+      - id: '7029452'
+        label: December 10
+        deadline: 2026-12-10
+      - id: '7029453'
+        label: December 11
+        deadline: 2026-12-11
+      - id: '7029454'
+        label: December 12
+        deadline: 2026-12-12
+      - id: '7029455'
+        label: December 13
+        deadline: 2026-12-13
+      - id: '7029456'
+        label: December 14
+        deadline: 2026-12-14
+      - id: '7029457'
+        label: December 15
+        deadline: 2026-12-15
+      - id: '7029458'
+        label: December 16
+        deadline: 2026-12-16
+      - id: '7029459'
+        label: December 17
+        deadline: 2026-12-17
+      - id: '7029460'
+        label: December 18
+        deadline: 2026-12-18
+      - id: '7029462'
+        label: December 19
+        deadline: 2026-12-19
+      - id: '7029464'
+        label: December 20
+        deadline: 2026-12-20
+      - id: '7029466'
+        label: December 21
+        deadline: 2026-12-21
+      - id: '7029468'
+        label: December 22
+        deadline: 2026-12-22
+      - id: '7029471'
+        label: December 23
+        deadline: 2026-12-23
+      - id: '7029474'
+        label: December 24
+        deadline: 2026-12-24
+      - id: '7029478'
+        label: December 25
+        deadline: 2026-12-25
+      - id: '7029484'
+        label: December 26
+        deadline: 2026-12-26
+      - id: '7029486'
+        label: December 27
+        deadline: 2026-12-27
+      - id: '7029488'
+        label: December 28
+        deadline: 2026-12-28
+      - id: '7029490'
+        label: December 29
+        deadline: 2026-12-29
+      - id: '7029492'
+        label: December 30
+        deadline: 2026-12-30
+      - id: '7029494'
+        label: December 31
+        deadline: 2026-12-31
+      - id: '7029497'
+        label: No release by December 31
+        beyond: true
+  primary_venue: polymarket_buckets
+- id: agi-announced
+  name: A company announces it has achieved AGI
+  description: Date any company officially and explicitly announces it has achieved AGI
+  category: ai
+  notes: Single venue (Kalshi), 11 points. Resolves only on an explicit, official company announcement that it has
+    achieved AGI - no judgment of capability is involved.
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXAGICO-COMP
+      shape: cumulative
+      markets:
+      - ticker: KXAGICO-COMP-26Q4
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXAGICO-COMP-27Q1
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+      - ticker: KXAGICO-COMP-27Q2
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+      - ticker: KXAGICO-COMP-27Q3
+        label: Before Oct 1, 2027
+        deadline: 2027-09-30
+      - ticker: KXAGICO-COMP-27Q4
+        label: Before Jan 1, 2028
+        deadline: 2027-12-31
+      - ticker: KXAGICO-COMP-28Q1
+        label: Before Apr 1, 2028
+        deadline: 2028-03-31
+      - ticker: KXAGICO-COMP-28Q2
+        label: Before Jul 1, 2028
+        deadline: 2028-06-30
+      - ticker: KXAGICO-COMP-28Q3
+        label: Before Oct 1, 2028
+        deadline: 2028-09-30
+      - ticker: KXAGICO-COMP-28Q4
+        label: Before Jan 1, 2029
+        deadline: 2028-12-31
+      - ticker: KXAGICO-COMP-29
+        label: Before Jan 1, 2030
+        deadline: 2029-12-31
+      - ticker: KXAGICO-COMP-30
+        label: Before Jan 1, 2031
+        deadline: 2030-12-31
+  primary_venue: kalshi
+- id: rsa-2048-factored
+  name: RSA-2048 factored
+  description: Date verifiable prime factors of the RSA-2048 challenge number are first publicly released
+  category: tech
+  notes: 'Both venues: verifiable prime factors of the RSA-2048 challenge number publicly released. Polymarket is
+    primary (6 points, ~$1.2M); Kalshi''s ladder runs to 2034, so the cross-venue comparison uses Polymarket''s
+    2028-12-31 cap.'
+  venues:
+    polymarket:
+      platform: polymarket
+      event_slug: will-rsa-2048-be-factored-by
+      shape: cumulative
+      markets:
+      - id: '7468164'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '7560525'
+        label: January 31, 2027
+        deadline: 2027-01-31
+      - id: '7468165'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '7560526'
+        label: June 30, 2027
+        deadline: 2027-06-30
+      - id: '7468166'
+        label: December 31, 2027
+        deadline: 2027-12-31
+      - id: '7475983'
+        label: December 31, 2028
+        deadline: 2028-12-31
+    kalshi:
+      platform: kalshi
+      event_ticker: KXRSA2048-RSAB
+      shape: cumulative
+      markets:
+      - ticker: KXRSA2048-RSAB-27JAN01
+        label: Before 2027
+        deadline: 2026-12-31
+      - ticker: KXRSA2048-RSAB-28JAN01
+        label: Before 2028
+        deadline: 2027-12-31
+      - ticker: KXRSA2048-RSAB-30JAN01
+        label: Before 2030
+        deadline: 2029-12-31
+      - ticker: KXRSA2048-RSAB-32JAN01
+        label: Before 2032
+        deadline: 2031-12-31
+      - ticker: KXRSA2048-RSAB-35JAN01
+        label: Before 2035
+        deadline: 2034-12-31
+  primary_venue: polymarket
+- id: poly-time-factoring
+  name: Polynomial-time classical factoring algorithm found
+  description: Date a polynomial-time classical (non-quantum) integer factoring algorithm is publicly found
+  category: tech
+  notes: 'Both venues: a polynomial-time classical (non-quantum) factoring algorithm is publicly found. Kalshi is
+    primary (5 points); its ladder runs to 2034.'
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXFACTORP-35
+      shape: cumulative
+      markets:
+      - ticker: KXFACTORP-35-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXFACTORP-35-27JUL01
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+      - ticker: KXFACTORP-35-28JAN01
+        label: Before Jan 1, 2028
+        deadline: 2027-12-31
+      - ticker: KXFACTORP-35-30JAN01
+        label: Before Jan 1, 2030
+        deadline: 2029-12-31
+      - ticker: KXFACTORP-35-35JAN01
+        label: Before Jan 1, 2035
+        deadline: 2034-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: will-a-polynomial-time-classical-factoring-algorithm-be-found-byptptpt
+      shape: cumulative
+      markets:
+      - id: '7492401'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '7492402'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '7492403'
+        label: December 31, 2027
+        deadline: 2027-12-31
+  primary_venue: kalshi
+- id: rsa-1024-factored
+  name: RSA-1024 factored
+  description: Date verifiable prime factors of the RSA-1024 challenge number are first publicly released
+  category: tech
+  notes: 'Both venues: verifiable prime factors of the RSA-1024 challenge number publicly released. Polymarket is
+    primary (Kalshi''s ladder has ~6k contracts, two points with zero volume, and runs to 2031).'
+  venues:
+    polymarket:
+      platform: polymarket
+      event_slug: will-rsa-1024-be-factored-by
+      shape: cumulative
+      markets:
+      - id: '7477571'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '7477573'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '7477575'
+        label: December 31, 2027
+        deadline: 2027-12-31
+      - id: '7477577'
+        label: December 31, 2028
+        deadline: 2028-12-31
+    kalshi:
+      platform: kalshi
+      event_ticker: KXRSA1024-RSAB
+      shape: cumulative
+      markets:
+      - ticker: KXRSA1024-RSAB-27JAN01
+        label: Before 2027
+        deadline: 2026-12-31
+      - ticker: KXRSA1024-RSAB-28JAN01
+        label: Before 2028
+        deadline: 2027-12-31
+      - ticker: KXRSA1024-RSAB-29JAN01
+        label: Before 2029
+        deadline: 2028-12-31
+      - ticker: KXRSA1024-RSAB-30JAN01
+        label: Before 2030
+        deadline: 2029-12-31
+      - ticker: KXRSA1024-RSAB-32JAN01
+        label: Before 2032
+        deadline: 2031-12-31
+  primary_venue: polymarket

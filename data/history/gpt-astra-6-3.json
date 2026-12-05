@@ -1,0 +1,84 @@
+[
+ {
+  "date": "2026-12-05",
+  "venue": "kalshi",
+  "implied_date": "2027-01-05",
+  "median_date": "2026-12-27",
+  "p25_date": "2026-12-16",
+  "p75_date": "2027-01-23",
+  "p_beyond_cap": 0.1151,
+  "cap_date": "2027-02-27",
+  "hazard_implied_date": "2027-01-04",
+  "n_points": 5,
+  "flags": [
+   "isotonic_adjusted",
+   "thin"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXGPT-ASTRA63-26DEC31",
+    "deadline": "2026-12-30",
+    "p": 0.575,
+    "b": 0.575,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGPT-ASTRA63-27JAN16",
+    "deadline": "2027-01-15",
+    "p": 0.725,
+    "b": 0.725,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGPT-ASTRA63-27JAN31",
+    "deadline": "2027-01-30",
+    "p": 0.775,
+    "b": 0.775,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGPT-ASTRA63-27FEB16",
+    "deadline": "2027-02-15",
+    "p": 0.9,
+    "b": 0.8849,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGPT-ASTRA63-27FEB28",
+    "deadline": "2027-02-27",
+    "p": 0.875,
+    "b": 0.8849,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "7182951",
+    "deadline": "2026-12-31",
+    "p": 0.565,
+    "b": 0.565,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "7182952",
+    "deadline": "2027-01-31",
+    "p": 0.65,
+    "b": 0.65,
+    "method": "last_trade"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "7182953",
+    "deadline": "2027-02-28",
+    "p": 0.815,
+    "b": 0.815,
+    "method": "midpoint"
+   }
+  ]
+ }
+]

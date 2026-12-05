@@ -1,0 +1,1 @@
+{"url": "https://data-api.polymarket.com/v2/trades?condition=0xc55bf1244918dc9063cba31d4845e4ac5e9afbf6c748c48056aac986be592f80&limit=1", "body": {"data": [{"timestamp": 1795351085, "price": 0.4899999824}]}}

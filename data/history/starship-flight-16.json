@@ -1,0 +1,89 @@
+[
+ {
+  "date": "2026-12-05",
+  "venue": "kalshi",
+  "implied_date": "2027-01-04",
+  "median_date": "2026-12-30",
+  "p25_date": "2026-12-22",
+  "p75_date": "2027-01-12",
+  "p_beyond_cap": 0.015,
+  "cap_date": "2027-03-31",
+  "hazard_implied_date": "2027-01-02",
+  "n_points": 6,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-26DEC15",
+    "deadline": "2026-12-14",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.545,
+    "b": 0.545,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27JAN15",
+    "deadline": "2027-01-14",
+    "p": 0.79,
+    "b": 0.79,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.945,
+    "b": 0.945,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.985,
+    "b": 0.985,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.985,
+    "b": 0.985,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "7182938",
+    "deadline": "2026-12-15",
+    "p": 0.0015,
+    "b": 0.0015,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "7182939",
+    "deadline": "2026-12-31",
+    "p": 0.7,
+    "b": 0.7,
+    "method": "last_trade"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "7182940",
+    "deadline": "2027-01-31",
+    "p": 0.905,
+    "b": 0.905,
+    "method": "midpoint"
+   }
+  ]
+ }
+]

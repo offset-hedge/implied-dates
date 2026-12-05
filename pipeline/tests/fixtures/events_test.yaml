@@ -1,0 +1,199 @@
+# Subset of events.yaml used by the integration tests (responses recorded 2026-12-05).
+- id: openai-ipo
+  name: OpenAI IPO
+  description: 'Date OpenAI completes its IPO (Polymarket: first sale of stock to the public; Kalshi:
+    S-1 effective, IPO priced, or ticker assigned)'
+  category: ipo
+  notes: 'Venues define the event slightly differently: Kalshi resolves when the S-1 is declared effective,
+    the IPO is priced, or a ticker is assigned (typically 0-2 days before first trade); Polymarket resolves
+    on the first sale of stock to the public. Treated as the same event; expect Kalshi to lead by a day
+    or so.'
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXIPOOPENAI
+      shape: cumulative
+      markets:
+      - ticker: KXIPOOPENAI-27JAN01
+        label: Before Jan 1, 2027
+        deadline: 2026-12-31
+      - ticker: KXIPOOPENAI-27FEB01
+        label: Before Feb 1, 2027
+        deadline: 2027-01-31
+      - ticker: KXIPOOPENAI-27MAR01
+        label: Before Mar 1, 2027
+        deadline: 2027-02-28
+      - ticker: KXIPOOPENAI-27APR01
+        label: Before Apr 1, 2027
+        deadline: 2027-03-31
+      - ticker: KXIPOOPENAI-27MAY01
+        label: Before May 1, 2027
+        deadline: 2027-04-30
+      - ticker: KXIPOOPENAI-27JUN01
+        label: Before Jun 1, 2027
+        deadline: 2027-05-31
+      - ticker: KXIPOOPENAI-DATE-27JUL01
+        label: Before Jul 1, 2027
+        deadline: 2027-06-30
+      - ticker: KXIPOOPENAI-DATE-27AUG01
+        label: Before Aug 1, 2027
+        deadline: 2027-07-31
+      - ticker: KXIPOOPENAI-DATE-27SEP01
+        label: Before Sep 1, 2027
+        deadline: 2027-08-31
+      - ticker: KXIPOOPENAI-DATE-27OCT01
+        label: Before Oct 1, 2027
+        deadline: 2027-09-30
+    polymarket:
+      platform: polymarket
+      event_slug: openai-ipo-by
+      shape: cumulative
+      markets:
+      - id: '656312'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '3956999'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '3957123'
+        label: June 30, 2027
+        deadline: 2027-06-30
+  primary_venue: kalshi
+- id: next-fed-cut
+  name: Next Fed rate cut
+  description: Date the FOMC next announces a cut to the federal funds target range
+  category: fed
+  notes: FOMC decisions only happen at scheduled meetings, so the true distribution is lumpy; the linear
+    CDF between ladder points spreads mass across days with no meeting. Polymarket deadlines are the last
+    day of each scheduled FOMC meeting (from its rules text). Kalshi deadlines are calendar half-years.
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXFEDCUT-31DEC28
+      shape: cumulative
+      markets:
+      - ticker: KXFEDCUT-31DEC28-31DEC26
+        label: Before 2027
+        deadline: 2026-12-31
+      - ticker: KXFEDCUT-31DEC28-30JUN27
+        label: Before July 2027
+        deadline: 2027-06-30
+      - ticker: KXFEDCUT-31DEC28-31DEC27
+        label: Before 2028
+        deadline: 2027-12-31
+      - ticker: KXFEDCUT-31DEC28-30JUN28
+        label: Before July 2028
+        deadline: 2028-06-30
+      - ticker: KXFEDCUT-31DEC28-31DEC28
+        label: Before 2029
+        deadline: 2028-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: fed-rate-cut-by-629
+      shape: cumulative
+      markets:
+      - id: '1439555'
+        label: December 2026 Meeting
+        deadline: 2026-12-09
+      - id: '4617380'
+        label: January 2027 Meeting
+        deadline: 2027-01-27
+      - id: '4617381'
+        label: March 2027 Meeting
+        deadline: 2027-03-17
+      - id: '4617384'
+        label: April 2027 Meeting
+        deadline: 2027-04-28
+      - id: '4617383'
+        label: June 2027 Meeting
+        deadline: 2027-06-09
+      - id: '4617382'
+        label: July 2027 Meeting
+        deadline: 2027-07-28
+  primary_venue: kalshi
+- id: gta6-pc
+  name: GTA VI PC release
+  description: Date Rockstar releases the PC version of GTA VI to the public
+  category: product
+  notes: polymarket_buckets is Polymarket's exclusive 'which month' market (Before Jan / Jan / Feb / Mar
+    / After Mar 2027) - kept as a cross-check on the cumulative ladders.
+  venues:
+    kalshi:
+      platform: kalshi
+      event_ticker: KXGTAPCRELEASE-GTA6PC
+      shape: cumulative
+      markets:
+      - ticker: KXGTAPCRELEASE-GTA6PC-27FEB
+        label: Before February 2027
+        deadline: 2027-01-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27MAR
+        label: Before March 2027
+        deadline: 2027-02-28
+      - ticker: KXGTAPCRELEASE-GTA6PC-27APR
+        label: Before April 2027
+        deadline: 2027-03-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27MAY
+        label: Before May 2027
+        deadline: 2027-04-30
+      - ticker: KXGTAPCRELEASE-GTA6PC-27JUN
+        label: Before June 2027
+        deadline: 2027-05-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27JUL
+        label: Before July 2027
+        deadline: 2027-06-30
+      - ticker: KXGTAPCRELEASE-GTA6PC-27AUG
+        label: Before August 2027
+        deadline: 2027-07-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27SEP
+        label: Before September 2027
+        deadline: 2027-08-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27OCT
+        label: Before October 2027
+        deadline: 2027-09-30
+      - ticker: KXGTAPCRELEASE-GTA6PC-27NOV
+        label: Before November 2027
+        deadline: 2027-10-31
+      - ticker: KXGTAPCRELEASE-GTA6PC-27DEC
+        label: Before December 2027
+        deadline: 2027-11-30
+      - ticker: KXGTAPCRELEASE-GTA6PC-28
+        label: Before 2028
+        deadline: 2027-12-31
+    polymarket:
+      platform: polymarket
+      event_slug: rockstar-releases-pc-version-of-gta-vi-by
+      shape: cumulative
+      markets:
+      - id: '6264970'
+        label: December 31, 2026
+        deadline: 2026-12-31
+      - id: '6264969'
+        label: March 31, 2027
+        deadline: 2027-03-31
+      - id: '5144353'
+        label: June 30, 2027
+        deadline: 2027-06-30
+      - id: '5144354'
+        label: December 31, 2027
+        deadline: 2027-12-31
+    polymarket_buckets:
+      platform: polymarket
+      event_slug: gta-vi-on-pc-in-what-month-20261021185317733
+      shape: buckets
+      markets:
+      - id: '6264956'
+        label: Before January 2027
+        deadline: 2026-12-31
+      - id: '6264957'
+        label: January 2027
+        deadline: 2027-01-31
+      - id: '6264958'
+        label: February 2027
+        deadline: 2027-02-28
+      - id: '6264959'
+        label: March 2027
+        deadline: 2027-03-31
+      - id: '6264960'
+        label: After March 2027
+        beyond: true
+  primary_venue: kalshi

@@ -1,0 +1,73 @@
+[
+ {
+  "date": "2026-12-05",
+  "venue": "kalshi",
+  "implied_date": "2027-03-14",
+  "median_date": "2027-03-17",
+  "p25_date": "2027-03-06",
+  "p75_date": "2027-03-28",
+  "p_beyond_cap": 0.175,
+  "cap_date": "2027-03-31",
+  "hazard_implied_date": "2027-03-11",
+  "n_points": 4,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPHONERELEASE-IPHONE18-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.015,
+    "b": 0.015,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPHONERELEASE-IPHONE18-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.025,
+    "b": 0.025,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPHONERELEASE-IPHONE18-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.105,
+    "b": 0.105,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPHONERELEASE-IPHONE18-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.825,
+    "b": 0.825,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "4710028",
+    "deadline": "2027-02-28",
+    "p": 0.13,
+    "b": 0.13,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "4710029",
+    "deadline": "2027-03-31",
+    "p": 0.86,
+    "b": 0.86,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "4710030",
+    "deadline": "2027-04-30",
+    "p": 0.89,
+    "b": 0.89,
+    "method": "midpoint"
+   }
+  ]
+ }
+]
