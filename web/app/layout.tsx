@@ -17,7 +17,7 @@ const inter = localFont({ src: "./fonts/inter-latin.woff2", weight: "100 900", v
 const geist = localFont({ src: "./fonts/geist-latin.woff2", weight: "100 900", variable: "--font-ui", display: "swap" });
 const geistMono = localFont({ src: "./fonts/geist-mono-latin.woff2", weight: "100 900", variable: "--font-mono", display: "swap", preload: false });
 
-const DESCRIPTION = "When will it happen? Market-implied dates read from Kalshi and Polymarket timing ladders, with a backtest of how well they have called past events.";
+const DESCRIPTION = "When will it happen? Market-implied dates read from Kalshi timing ladders, with a backtest of how well they have called past events.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_URL}/`),
@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="wrap footer-grid">
             <div className="footer-brand">
               <Link href="/" className="wordmark"><BrandMark />Implied Dates</Link>
-              <p>When the market thinks it will happen, read off Kalshi and Polymarket timing ladders once a day.</p>
+              <p>When the market thinks it will happen, read off Kalshi timing ladders once a day.</p>
             </div>
             <nav className="footer-nav" aria-label="Footer">
               <span className="menu-group-title">Site</span>
@@ -57,7 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="footer-legal">
               <p><strong>Research and analysis only.</strong> Not investment advice.</p>
               <p>
-                Not affiliated with Kalshi or Polymarket. Prices are derived from their public APIs, subject to their terms,
+                Not affiliated with Kalshi. Prices are derived from its public API, subject to its terms,
                 updated once a day, and may be delayed or wrong.
               </p>
               <p className="mono-note">Data as of {fmtTimestamp(generated)}</p>

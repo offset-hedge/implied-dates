@@ -1,0 +1,2067 @@
+[
+ {
+  "date": "2026-06-09",
+  "venue": "polymarket",
+  "implied_date": "2026-11-07",
+  "median_date": null,
+  "p25_date": "2026-08-27",
+  "p75_date": null,
+  "p_beyond_cap": 0.6175,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-10",
+  "venue": "polymarket",
+  "implied_date": "2026-11-08",
+  "median_date": null,
+  "p25_date": "2026-08-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.62,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-11",
+  "venue": "polymarket",
+  "implied_date": "2026-11-21",
+  "median_date": null,
+  "p25_date": "2026-10-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.625,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-12",
+  "venue": "polymarket",
+  "implied_date": "2026-11-30",
+  "median_date": null,
+  "p25_date": "2026-11-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.635,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-13",
+  "venue": "polymarket",
+  "implied_date": "2026-12-01",
+  "median_date": null,
+  "p25_date": "2026-11-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.645,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-14",
+  "venue": "polymarket",
+  "implied_date": "2026-12-01",
+  "median_date": null,
+  "p25_date": "2026-11-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.635,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-15",
+  "venue": "polymarket",
+  "implied_date": "2026-11-26",
+  "median_date": null,
+  "p25_date": "2026-11-01",
+  "p75_date": null,
+  "p_beyond_cap": 0.64,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-16",
+  "venue": "polymarket",
+  "implied_date": "2026-11-26",
+  "median_date": null,
+  "p25_date": "2026-11-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.64,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-17",
+  "venue": "polymarket",
+  "implied_date": "2026-11-23",
+  "median_date": null,
+  "p25_date": "2026-10-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.67,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-18",
+  "venue": "polymarket",
+  "implied_date": "2026-11-24",
+  "median_date": null,
+  "p25_date": "2026-10-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.65,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-19",
+  "venue": "polymarket",
+  "implied_date": "2026-11-20",
+  "median_date": null,
+  "p25_date": "2026-09-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.63,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-20",
+  "venue": "polymarket",
+  "implied_date": "2026-11-21",
+  "median_date": null,
+  "p25_date": "2026-09-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.64,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-21",
+  "venue": "polymarket",
+  "implied_date": "2026-11-21",
+  "median_date": null,
+  "p25_date": "2026-10-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.63,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-22",
+  "venue": "polymarket",
+  "implied_date": "2026-11-22",
+  "median_date": null,
+  "p25_date": "2026-10-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.64,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-23",
+  "venue": "polymarket",
+  "implied_date": "2026-11-19",
+  "median_date": null,
+  "p25_date": "2026-09-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.605,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-24",
+  "venue": "polymarket",
+  "implied_date": "2026-11-21",
+  "median_date": null,
+  "p25_date": "2026-10-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.625,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-25",
+  "venue": "polymarket",
+  "implied_date": "2026-11-18",
+  "median_date": null,
+  "p25_date": "2026-09-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.61,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-26",
+  "venue": "polymarket",
+  "implied_date": "2026-11-18",
+  "median_date": null,
+  "p25_date": "2026-09-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.615,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-27",
+  "venue": "polymarket",
+  "implied_date": "2026-11-18",
+  "median_date": null,
+  "p25_date": "2026-09-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.615,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-28",
+  "venue": "polymarket",
+  "implied_date": "2026-11-18",
+  "median_date": null,
+  "p25_date": "2026-09-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.61,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-29",
+  "venue": "polymarket",
+  "implied_date": "2026-12-03",
+  "median_date": null,
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.665,
+  "cap_date": "2026-12-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-14",
+  "venue": "polymarket",
+  "implied_date": "2027-07-27",
+  "median_date": "2027-10-26",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.435,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-15",
+  "venue": "polymarket",
+  "implied_date": "2027-08-15",
+  "median_date": "2027-11-25",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.455,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-16",
+  "venue": "polymarket",
+  "implied_date": "2027-08-16",
+  "median_date": "2027-11-25",
+  "p25_date": "2027-04-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.455,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-17",
+  "venue": "polymarket",
+  "implied_date": "2027-08-16",
+  "median_date": "2027-11-25",
+  "p25_date": "2027-04-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.455,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-18",
+  "venue": "polymarket",
+  "implied_date": "2027-08-16",
+  "median_date": "2027-11-25",
+  "p25_date": "2027-04-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.455,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-19",
+  "venue": "polymarket",
+  "implied_date": "2027-08-15",
+  "median_date": "2027-11-24",
+  "p25_date": "2027-04-01",
+  "p75_date": null,
+  "p_beyond_cap": 0.455,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-20",
+  "venue": "polymarket",
+  "implied_date": "2027-08-15",
+  "median_date": "2027-11-24",
+  "p25_date": "2027-04-01",
+  "p75_date": null,
+  "p_beyond_cap": 0.455,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-21",
+  "venue": "polymarket",
+  "implied_date": "2027-09-05",
+  "median_date": null,
+  "p25_date": "2027-04-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.635,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-22",
+  "venue": "polymarket",
+  "implied_date": "2027-08-30",
+  "median_date": null,
+  "p25_date": "2027-04-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.605,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-23",
+  "venue": "polymarket",
+  "implied_date": "2027-09-02",
+  "median_date": null,
+  "p25_date": "2027-04-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.625,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-24",
+  "venue": "polymarket",
+  "implied_date": "2027-08-26",
+  "median_date": null,
+  "p25_date": "2027-04-01",
+  "p75_date": null,
+  "p_beyond_cap": 0.565,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-25",
+  "venue": "polymarket",
+  "implied_date": "2027-08-22",
+  "median_date": "2027-12-31",
+  "p25_date": "2027-04-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.5,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-26",
+  "venue": "polymarket",
+  "implied_date": "2027-08-27",
+  "median_date": null,
+  "p25_date": "2027-04-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.565,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-27",
+  "venue": "polymarket",
+  "implied_date": "2027-08-28",
+  "median_date": null,
+  "p25_date": "2027-04-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.555,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-28",
+  "venue": "polymarket",
+  "implied_date": "2027-08-26",
+  "median_date": null,
+  "p25_date": "2027-04-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-29",
+  "venue": "polymarket",
+  "implied_date": "2027-08-28",
+  "median_date": null,
+  "p25_date": "2027-04-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.545,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-30",
+  "venue": "polymarket",
+  "implied_date": "2027-08-27",
+  "median_date": null,
+  "p25_date": "2027-04-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-31",
+  "venue": "polymarket",
+  "implied_date": "2027-08-25",
+  "median_date": null,
+  "p25_date": "2027-04-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-01",
+  "venue": "polymarket",
+  "implied_date": "2027-08-25",
+  "median_date": null,
+  "p25_date": "2027-03-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-02",
+  "venue": "polymarket",
+  "implied_date": "2027-08-27",
+  "median_date": null,
+  "p25_date": "2027-04-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.54,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-03",
+  "venue": "polymarket",
+  "implied_date": "2027-08-27",
+  "median_date": null,
+  "p25_date": "2027-04-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-04",
+  "venue": "polymarket",
+  "implied_date": "2027-08-28",
+  "median_date": null,
+  "p25_date": "2027-04-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.54,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-05",
+  "venue": "polymarket",
+  "implied_date": "2027-08-28",
+  "median_date": null,
+  "p25_date": "2027-04-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.54,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-06",
+  "venue": "polymarket",
+  "implied_date": "2027-08-03",
+  "median_date": null,
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-07",
+  "venue": "polymarket",
+  "implied_date": "2027-08-14",
+  "median_date": null,
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.54,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-08",
+  "venue": "polymarket",
+  "implied_date": "2027-08-10",
+  "median_date": null,
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-09",
+  "venue": "polymarket",
+  "implied_date": "2027-08-09",
+  "median_date": null,
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.53,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-10",
+  "venue": "polymarket",
+  "implied_date": "2027-08-10",
+  "median_date": null,
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-11",
+  "venue": "polymarket",
+  "implied_date": "2027-08-07",
+  "median_date": "2027-12-31",
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.5,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-12",
+  "venue": "polymarket",
+  "implied_date": "2027-08-17",
+  "median_date": "2027-12-20",
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.49,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-13",
+  "venue": "polymarket",
+  "implied_date": "2027-08-16",
+  "median_date": "2027-12-16",
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.485,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-14",
+  "venue": "polymarket",
+  "implied_date": "2027-08-16",
+  "median_date": "2027-12-16",
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.485,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-15",
+  "venue": "polymarket",
+  "implied_date": "2027-07-04",
+  "median_date": "2027-06-24",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.36,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-16",
+  "venue": "polymarket",
+  "implied_date": "2027-06-27",
+  "median_date": "2027-06-08",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.34,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-17",
+  "venue": "polymarket",
+  "implied_date": "2027-06-28",
+  "median_date": "2027-06-11",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-18",
+  "venue": "polymarket",
+  "implied_date": "2027-06-28",
+  "median_date": "2027-06-11",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-19",
+  "venue": "polymarket",
+  "implied_date": "2027-06-25",
+  "median_date": "2027-06-04",
+  "p25_date": "2027-02-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-20",
+  "venue": "polymarket",
+  "implied_date": "2027-06-24",
+  "median_date": "2027-06-01",
+  "p25_date": "2027-02-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.345,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-21",
+  "venue": "polymarket",
+  "implied_date": "2027-06-27",
+  "median_date": "2027-06-09",
+  "p25_date": "2027-02-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.345,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-22",
+  "venue": "polymarket",
+  "implied_date": "2027-06-26",
+  "median_date": "2027-06-06",
+  "p25_date": "2027-02-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.345,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-23",
+  "venue": "polymarket",
+  "implied_date": "2027-06-28",
+  "median_date": "2027-06-08",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.345,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-24",
+  "venue": "polymarket",
+  "implied_date": "2027-06-29",
+  "median_date": "2027-06-13",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.345,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-25",
+  "venue": "polymarket",
+  "implied_date": "2027-06-30",
+  "median_date": "2027-06-13",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.355,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-26",
+  "venue": "polymarket",
+  "implied_date": "2027-06-29",
+  "median_date": "2027-06-08",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.355,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-27",
+  "venue": "polymarket",
+  "implied_date": "2027-06-29",
+  "median_date": "2027-06-08",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.355,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-28",
+  "venue": "polymarket",
+  "implied_date": "2027-06-29",
+  "median_date": "2027-06-08",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.355,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-29",
+  "venue": "polymarket",
+  "implied_date": "2027-06-30",
+  "median_date": "2027-06-08",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.37,
+  "cap_date": "2027-12-31",
+  "n_points": 6,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-30",
+  "venue": "polymarket",
+  "implied_date": "2027-07-21",
+  "median_date": "2027-08-25",
+  "p25_date": "2027-02-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.375,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-01",
+  "venue": "polymarket",
+  "implied_date": "2027-07-25",
+  "median_date": "2027-08-25",
+  "p25_date": "2027-03-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.375,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-02",
+  "venue": "polymarket",
+  "implied_date": "2027-07-31",
+  "median_date": "2027-09-07",
+  "p25_date": "2027-03-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.375,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-03",
+  "venue": "polymarket",
+  "implied_date": "2027-07-31",
+  "median_date": "2027-09-07",
+  "p25_date": "2027-03-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.375,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-04",
+  "venue": "polymarket",
+  "implied_date": "2027-07-29",
+  "median_date": "2027-09-07",
+  "p25_date": "2027-03-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.375,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-05",
+  "venue": "polymarket",
+  "implied_date": "2027-08-01",
+  "median_date": "2027-09-19",
+  "p25_date": "2027-03-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-06",
+  "venue": "polymarket",
+  "implied_date": "2027-08-03",
+  "median_date": "2027-10-14",
+  "p25_date": "2027-02-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.445,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-07",
+  "venue": "polymarket",
+  "implied_date": "2027-08-06",
+  "median_date": "2027-10-14",
+  "p25_date": "2027-03-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.445,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-08",
+  "venue": "polymarket",
+  "implied_date": "2027-08-03",
+  "median_date": "2027-09-30",
+  "p25_date": "2027-03-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.445,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-09",
+  "venue": "polymarket",
+  "implied_date": "2027-07-29",
+  "median_date": "2027-08-28",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-10",
+  "venue": "polymarket",
+  "implied_date": "2027-07-29",
+  "median_date": "2027-08-28",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-11",
+  "venue": "polymarket",
+  "implied_date": "2027-07-29",
+  "median_date": "2027-08-28",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-12",
+  "venue": "polymarket",
+  "implied_date": "2027-07-29",
+  "median_date": "2027-08-28",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-13",
+  "venue": "polymarket",
+  "implied_date": "2027-07-30",
+  "median_date": "2027-09-01",
+  "p25_date": "2027-03-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-14",
+  "venue": "polymarket",
+  "implied_date": "2027-07-23",
+  "median_date": "2027-09-03",
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.38,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-15",
+  "venue": "polymarket",
+  "implied_date": "2027-07-08",
+  "median_date": "2027-08-15",
+  "p25_date": "2026-12-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.32,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-16",
+  "venue": "polymarket",
+  "implied_date": "2027-06-29",
+  "median_date": "2027-06-14",
+  "p25_date": "2027-01-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.365,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-17",
+  "venue": "polymarket",
+  "implied_date": "2027-06-30",
+  "median_date": "2027-06-14",
+  "p25_date": "2027-01-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.37,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-18",
+  "venue": "polymarket",
+  "implied_date": "2027-06-26",
+  "median_date": "2027-06-11",
+  "p25_date": "2026-12-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.38,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-19",
+  "venue": "polymarket",
+  "implied_date": "2027-06-28",
+  "median_date": "2027-06-09",
+  "p25_date": "2027-01-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.355,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-20",
+  "venue": "polymarket",
+  "implied_date": "2027-06-11",
+  "median_date": "2027-05-07",
+  "p25_date": "2027-01-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-21",
+  "venue": "polymarket",
+  "implied_date": "2027-06-11",
+  "median_date": "2027-05-07",
+  "p25_date": "2027-01-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-22",
+  "venue": "polymarket",
+  "implied_date": "2027-06-18",
+  "median_date": "2027-05-15",
+  "p25_date": "2027-01-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.33,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-23",
+  "venue": "polymarket",
+  "implied_date": "2027-06-19",
+  "median_date": "2027-05-15",
+  "p25_date": "2027-01-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.345,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-24",
+  "venue": "polymarket",
+  "implied_date": "2027-06-21",
+  "median_date": "2027-05-15",
+  "p25_date": "2027-02-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.345,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-25",
+  "venue": "polymarket",
+  "implied_date": "2027-06-21",
+  "median_date": "2027-05-15",
+  "p25_date": "2027-02-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.345,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-26",
+  "venue": "polymarket",
+  "implied_date": "2027-07-12",
+  "median_date": "2027-06-20",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.37,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-27",
+  "venue": "polymarket",
+  "implied_date": "2027-07-11",
+  "median_date": "2027-06-20",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.365,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-28",
+  "venue": "polymarket",
+  "implied_date": "2027-07-11",
+  "median_date": "2027-06-20",
+  "p25_date": "2027-02-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.365,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-29",
+  "venue": "polymarket",
+  "implied_date": "2027-07-07",
+  "median_date": "2027-07-28",
+  "p25_date": "2027-02-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-30",
+  "venue": "polymarket",
+  "implied_date": "2027-06-28",
+  "median_date": "2027-06-06",
+  "p25_date": "2027-02-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-31",
+  "venue": "polymarket",
+  "implied_date": "2027-06-24",
+  "median_date": "2027-05-24",
+  "p25_date": "2027-01-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-01",
+  "venue": "polymarket",
+  "implied_date": "2027-06-26",
+  "median_date": "2027-05-27",
+  "p25_date": "2027-01-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-02",
+  "venue": "polymarket",
+  "implied_date": "2027-07-02",
+  "median_date": "2027-05-27",
+  "p25_date": "2027-02-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-03",
+  "venue": "polymarket",
+  "implied_date": "2027-06-20",
+  "median_date": "2027-05-06",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-04",
+  "venue": "polymarket",
+  "implied_date": "2027-06-28",
+  "median_date": "2027-05-27",
+  "p25_date": "2027-02-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-05",
+  "venue": "polymarket",
+  "implied_date": "2027-07-03",
+  "median_date": "2027-06-04",
+  "p25_date": "2027-02-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.315,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-06",
+  "venue": "polymarket",
+  "implied_date": "2027-07-02",
+  "median_date": "2027-05-30",
+  "p25_date": "2027-02-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.315,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-07",
+  "venue": "polymarket",
+  "implied_date": "2027-07-04",
+  "median_date": "2027-06-06",
+  "p25_date": "2027-02-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.315,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-08",
+  "venue": "polymarket",
+  "implied_date": "2027-07-07",
+  "median_date": "2027-06-09",
+  "p25_date": "2027-02-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.335,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-09",
+  "venue": "polymarket",
+  "implied_date": "2027-07-07",
+  "median_date": "2027-06-10",
+  "p25_date": "2027-02-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-10",
+  "venue": "polymarket",
+  "implied_date": "2027-07-09",
+  "median_date": "2027-06-11",
+  "p25_date": "2027-02-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-11",
+  "venue": "polymarket",
+  "implied_date": "2027-07-11",
+  "median_date": "2027-06-13",
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-12",
+  "venue": "polymarket",
+  "implied_date": "2027-05-16",
+  "median_date": "2027-04-06",
+  "p25_date": "2026-12-22",
+  "p75_date": "2027-11-24",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-13",
+  "venue": "polymarket",
+  "implied_date": "2027-04-13",
+  "median_date": "2027-02-09",
+  "p25_date": "2026-12-23",
+  "p75_date": "2027-06-20",
+  "p_beyond_cap": 0.185,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-14",
+  "venue": "polymarket",
+  "implied_date": "2027-04-14",
+  "median_date": "2027-02-09",
+  "p25_date": "2026-12-23",
+  "p75_date": "2027-06-20",
+  "p_beyond_cap": 0.185,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-15",
+  "venue": "polymarket",
+  "implied_date": "2027-04-14",
+  "median_date": "2027-02-11",
+  "p25_date": "2026-12-27",
+  "p75_date": "2027-06-23",
+  "p_beyond_cap": 0.16,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-16",
+  "venue": "polymarket",
+  "implied_date": "2027-04-10",
+  "median_date": "2027-02-06",
+  "p25_date": "2026-12-27",
+  "p75_date": "2027-06-23",
+  "p_beyond_cap": 0.13,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-17",
+  "venue": "polymarket",
+  "implied_date": "2027-04-18",
+  "median_date": "2027-02-06",
+  "p25_date": "2027-01-01",
+  "p75_date": "2027-08-13",
+  "p_beyond_cap": 0.17,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-18",
+  "venue": "polymarket",
+  "implied_date": "2027-04-21",
+  "median_date": "2027-02-10",
+  "p25_date": "2027-01-02",
+  "p75_date": "2027-08-15",
+  "p_beyond_cap": 0.175,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-19",
+  "venue": "polymarket",
+  "implied_date": "2027-04-25",
+  "median_date": "2027-02-13",
+  "p25_date": "2027-01-10",
+  "p75_date": "2027-08-13",
+  "p_beyond_cap": 0.14,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-20",
+  "venue": "polymarket",
+  "implied_date": "2027-04-25",
+  "median_date": "2027-02-06",
+  "p25_date": "2027-01-08",
+  "p75_date": "2027-08-25",
+  "p_beyond_cap": 0.135,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-21",
+  "venue": "polymarket",
+  "implied_date": "2027-04-24",
+  "median_date": "2027-02-06",
+  "p25_date": "2027-01-08",
+  "p75_date": "2027-08-24",
+  "p_beyond_cap": 0.145,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-22",
+  "venue": "polymarket",
+  "implied_date": "2027-04-21",
+  "median_date": "2027-02-05",
+  "p25_date": "2027-01-06",
+  "p75_date": "2027-08-15",
+  "p_beyond_cap": 0.145,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-23",
+  "venue": "polymarket",
+  "implied_date": "2027-04-18",
+  "median_date": "2027-02-05",
+  "p25_date": "2027-01-06",
+  "p75_date": "2027-07-29",
+  "p_beyond_cap": 0.145,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-24",
+  "venue": "polymarket",
+  "implied_date": "2027-03-24",
+  "median_date": "2027-01-16",
+  "p25_date": "2026-12-17",
+  "p75_date": "2027-05-17",
+  "p_beyond_cap": 0.135,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-25",
+  "venue": "polymarket",
+  "implied_date": "2027-03-23",
+  "median_date": "2027-01-24",
+  "p25_date": "2026-12-24",
+  "p75_date": "2027-05-09",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-26",
+  "venue": "polymarket",
+  "implied_date": "2027-03-19",
+  "median_date": "2027-01-25",
+  "p25_date": "2026-12-23",
+  "p75_date": "2027-04-19",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-27",
+  "venue": "polymarket",
+  "implied_date": "2027-03-20",
+  "median_date": "2027-01-22",
+  "p25_date": "2026-12-23",
+  "p75_date": "2027-04-24",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-28",
+  "venue": "polymarket",
+  "implied_date": "2027-03-16",
+  "median_date": "2027-01-21",
+  "p25_date": "2026-12-22",
+  "p75_date": "2027-04-19",
+  "p_beyond_cap": 0.1,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-29",
+  "venue": "polymarket",
+  "implied_date": "2027-03-16",
+  "median_date": "2027-01-21",
+  "p25_date": "2026-12-23",
+  "p75_date": "2027-04-19",
+  "p_beyond_cap": 0.1,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-30",
+  "venue": "polymarket",
+  "implied_date": "2027-02-17",
+  "median_date": "2027-01-02",
+  "p25_date": "2026-12-16",
+  "p75_date": "2027-02-13",
+  "p_beyond_cap": 0.08,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-01",
+  "venue": "polymarket",
+  "implied_date": "2027-02-22",
+  "median_date": "2027-01-09",
+  "p25_date": "2026-12-19",
+  "p75_date": "2027-02-15",
+  "p_beyond_cap": 0.085,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-02",
+  "venue": "polymarket",
+  "implied_date": "2027-02-21",
+  "median_date": "2027-01-08",
+  "p25_date": "2026-12-18",
+  "p75_date": "2027-02-15",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-03",
+  "venue": "polymarket",
+  "implied_date": "2027-02-21",
+  "median_date": "2027-01-08",
+  "p25_date": "2026-12-19",
+  "p75_date": "2027-02-15",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-04",
+  "venue": "polymarket",
+  "implied_date": "2027-02-21",
+  "median_date": "2027-01-08",
+  "p25_date": "2026-12-19",
+  "p75_date": "2027-02-15",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-05",
+  "venue": "polymarket",
+  "implied_date": "2027-02-14",
+  "median_date": "2027-01-10",
+  "p25_date": "2026-12-21",
+  "p75_date": "2027-02-11",
+  "p_beyond_cap": 0.085,
+  "cap_date": "2027-12-31",
+  "hazard_implied_date": "2027-02-13",
+  "n_points": 5,
+  "flags": [],
+  "points": [
+   {
+    "venue": "polymarket",
+    "market_id": "2252540",
+    "deadline": "2026-12-31",
+    "p": 0.41,
+    "b": 0.41,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "3585429",
+    "deadline": "2027-01-31",
+    "p": 0.69,
+    "b": 0.69,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "3585431",
+    "deadline": "2027-02-28",
+    "p": 0.845,
+    "b": 0.845,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "3585432",
+    "deadline": "2027-06-30",
+    "p": 0.915,
+    "b": 0.915,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "3585430",
+    "deadline": "2027-12-31",
+    "p": 0.915,
+    "b": 0.915,
+    "method": "midpoint"
+   }
+  ]
+ }
+]

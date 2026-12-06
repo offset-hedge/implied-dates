@@ -11,11 +11,17 @@ unpair:
   - [KXIPOSPACEX, spacex-ipo-by]
   - [KXIPOSPACEX, spacex-ipo-date-182]
   - [KXIPO, kraken-ipo-in-2025]
+  # Kalshi-only events (2026-12-06 re-selection): templated rules text made these look alike.
+  - [KXNATLEMERGENCY, KXELECTIONEMERGENCY]                         # any national emergency vs an election one
+  - [KXTVSEASONRELEASEHARRYPOTTER, KXTVSEASONRELEASETHELASTOFUS]   # two different shows
+  - [KXNVDABOARDTESTIFY, KXHUANGTESTIFY]                           # other directors vs Huang himself
+  # Two Polymarket listings of the Powell question; keep the one paired since the first draft
+  # (dropping ladders shifts the word weights, which flipped the pick).
+  - [KXLEAVEPOWELL, jerome-powell-out-as-fed-chair-by]
 
 # Same question in different words; the timing and settlement checks still apply.
 pair:
   - [KXLEAVESTARMER, starmer-out-in-2025]                           # leaves as PM / out
-  - [KXLEAVEPOWELL, jerome-powell-out-as-fed-chair-by]              # no longer Fed Chair
   - [KXLEAVEPOWELL, jerome-powell-departs-as-fed-chair-by]
   - [KXDIAZOUT, miguel-daz-canel-out-as-leader-of-cuba-by-june-30]   # leaves office / out as leader
   - [KXCOMMISHFDA, heidi-overton-confirmed-as-fda-commissioner-by]   # confirmed as FDA Commissioner
@@ -27,6 +33,16 @@ pair:
 drop:
   - {ref: what-day-will-the-ap-call-the-election, why: election}
   - {ref: bab-el-mandeb-strait-effectively-closed-by, why: war-linked (shipping attacks)}
+  - {ref: KXMAERSK, why: war-linked (Red Sea shipping attacks)}
+  - {ref: KXTAIWANLVL4, why: war-linked (a Level 4 advisory would follow a conflict)}
+  - {ref: KXXITAIWAN, why: war-linked (bound up with a possible takeover of Taiwan)}
+  - {ref: KXTRUMPOUT27, why: resolves mainly on death or incapacity}
+  - {ref: KXTRUMPREINER, why: about a death (a post on Rob Reiner's passing)}
+  - {ref: KXINXHIGH, why: price threshold (S&P 500 level)}
+  - {ref: KXMUSKTRILLION, why: wealth threshold (a stock-price path)}
+  - {ref: KXHALFTRIL, why: wealth threshold (a stock-price path)}
+  - {ref: KXFOLLOWERCOUNTISHOWSPEED, why: follower-count threshold}
+  - {ref: KXBEASTWATER, why: fundraising-total threshold}
 
 # Per event (by id): name, category, description, notes, a reviewed outcome, or drop: <why>.
 events:
@@ -61,3 +77,113 @@ events:
   when-will-stripe-ipo: {name: Stripe confirms an IPO}
   when-will-waymo-officially-announce-an-ipo: {name: Waymo confirms an IPO}
   what-day-will-the-lighter-airdrop-be-2026: {name: "Lighter airdrop date (2026 listing)"}
+  # Kalshi-only events (2026-12-06 re-selection): plainer names for long or garbled titles, and category fixes.
+  ai-regulation: {name: "A federal AI regulation bill becomes law"}
+  faa-lift-announcement-before-nov-15-12-00-am-est: {name: "FAA lifts the November 13, 2026 nationwide ground stop"}
+  filibuster-weakened: {name: "Senate filibuster weakened"}
+  musk-out-as-tesla-ceo: {category: "corporate"}
+  pandemic: {name: "WHO declares a pandemic"}
+  tim-cook-leaves-apple: {category: "corporate"}
+  what-will-be-the-nintendo-switch-s-release-date: {name: "Nintendo Switch 2 released"}
+  when-will-any-ai-solves-at-least-1-frontier-math-open-pr: {name: "An AI solves a FrontierMath open problem"}
+  when-will-beam-therapeutics-inc-submit-a-bla-for-ristogl: {name: "Beam Therapeutics submits a BLA for risto-cel"}
+  when-will-compass-pathways-plc-submit-a-nda-for-comp360: {name: "COMPASS Pathways submits an NDA for COMP360"}
+  when-will-fda-announce-reclassification-of-bpc-157-to-ca: {name: "FDA moves BPC-157 to Category 1"}
+  when-will-trump-s-nominee-for-administrator-of-nasa-be-c: {name: "Trump's NASA Administrator nominee confirmed"}
+  when-will-trump-s-nominee-for-ambassador-to-the-united-n: {name: "Trump's UN Ambassador nominee confirmed"}
+  when-will-virgin-galactic-launch-next-commercial-delta-c: {name: "Virgin Galactic's first commercial Delta-class flight"}
+  who-will-be-the-next-ceo-of-x: {name: "Elon Musk confirmed as CEO of X"}
+  will-a-bill-become-law-taxing-or-banning-hedge-funds-fro: {name: "Law taxing or banning hedge-fund home buying"}
+  will-a-bill-that-regulates-digital-assets-pegged-to-fiat: {name: "Stablecoin bill becomes law"}
+  will-a-budget-reconciliation-bill-becomes-law: {name: "A budget reconciliation bill becomes law"}
+  will-a-budget-resolution-pass-the-house: {name: "House passes a budget resolution (Feb 2025 – Mar 2025)"}
+  will-a-budget-resolution-passed-the-house: {name: "House passes a budget resolution (Jul 2026 – Dec 2026)"}
+  will-a-budget-resolution-passed-the-house-2026: {name: "House passes a budget resolution (Apr 2026 – May 2026)"}
+  will-a-confirmed-human-case-of-pneumonic-plague-be-repor: {name: "Confirmed human case of pneumonic plague in the US", category: "other"}
+  will-a-court-order-the-trump-administration-to-give-tari: {name: "A court orders tariff refunds"}
+  will-a-law-raising-the-nyc-business-or-new-york-state-co: {name: "New York corporate tax increase becomes law"}
+  will-a-millennium-prize-be-awarded-for-any-unsolved-mill: {name: "A Millennium Prize is awarded"}
+  will-a-millennium-prize-be-awarded-for-riemann-hypothesi: {name: "Millennium Prize awarded for the Riemann Hypothesis"}
+  will-a-new-episode-of-jimmy-kimmel-live-be-released-in-u: {name: "New Jimmy Kimmel Live! episode airs in the US"}
+  will-a-protest-within-the-united-states-that-draws-a-com: {name: "A US protest draws 250,000 people"}
+  will-all-nysna-represented-nurses-participating-in-the-n: {name: "NYC nurses' strike ends"}
+  will-an-anthropic-product-have-a-general-purpose-persona: {name: "Anthropic ships a general-purpose personal AI agent"}
+  will-an-openai-product-have-a-general-purpose-personal-a: {name: "OpenAI ships a general-purpose personal AI agent"}
+  will-anthropic-announces-a-complete-solution-developed-b: {name: "Anthropic announces a solution to a Millennium Prize Problem"}
+  will-anthropic-release-a-model-called-claude-5-or-greate: {name: "Anthropic releases a Claude 5 (or later) model"}
+  will-any-current-member-of-the-democratic-senate-caucus: {name: "A Senate Democrat says Schumer should step down"}
+  will-any-federal-or-state-court-rule-issues-a-preliminar: {name: "A court blocks paid early access to Trump's Truth Social posts"}
+  will-any-individual-in-connection-with-the-minnesota-day: {name: "Charges in the Minnesota daycare fraud investigations"}
+  will-any-legislation-imposing-new-or-increased-tariffs-b: {name: "Tariff legislation becomes law"}
+  will-any-member-of-the-cabinet-defined-as-the-vice-presi: {name: "A Cabinet member is impeached"}
+  will-any-nvidia-director-other-than-jensen-huang-testify: {name: "An Nvidia director other than Jensen Huang testifies before Congress"}
+  will-any-person-be-charged-with-a-crime-in-relation-to-t: {name: "Charges over the Louvre crown jewels theft"}
+  will-bill-pulte-formally-hold-the-role-of-acting-directo: {name: "Bill Pulte becomes acting DNI"}
+  will-bill-that-removes-changes-the-gambling-tax-provisio: {name: "OBBB gambling-tax change becomes law"}
+  will-don-toliver-release-nitrous-after-issuance-and: {name: "Don Toliver releases NITROUS"}
+  will-donald-trump-issue-any-executive-action-on-establis: {name: "Trump orders a federal review of AI models before release"}
+  will-donald-trump-issue-any-official-announcement-e-g-tr-2026: {name: "Trump names his DNI nominee"}
+  will-h5n1-be-named-a-public-health-emergency-of-internat: {name: "WHO declares H5N1 a public health emergency"}
+  will-it-be-reported-by-any-of-the-source-agencies-that-a: {name: "US–China AI safety agreement announced"}
+  will-it-be-reported-by-any-of-the-source-agencies-that-c: {name: "Construction begins on the Triumphal Arch in Washington"}
+  will-it-be-reported-by-any-of-the-source-agencies-that-g: {name: "Google Maps labels Lake Ontario \"Lake America\""}
+  will-it-be-reported-by-any-of-the-source-agencies-that-g-2026: {name: "General access to Fable 5 disabled for US customers"}
+  will-it-be-reported-by-any-of-the-source-agencies-that-t: {name: "Senate Judiciary Committee reports Todd Blanche's AG nomination"}
+  will-it-be-reported-by-any-of-the-source-agencies-that-t-2026: {name: "Trump's name removed from the Kennedy Center signage"}
+  will-it-be-reported-by-any-of-the-source-agencies-that-t-2027: {name: "Senate begins Pete Hegseth's impeachment trial"}
+  will-it-be-reported-by-any-of-the-source-agencies-that-t-2034: {name: "A 1 MW data center operating in Earth orbit"}
+  will-it-be-reported-by-the-u-s-house-of-representatives: {name: "House adjourns for its 2026 pre-election recess"}
+  will-it-be-reported-by-u-s-senate-that-the-u-s-senate-ad: {name: "Senate adjourns for its August 2026 recess"}
+  will-it-be-reported-that-at-least-one-million-americans: {name: "One million Americans receive $1,000 tariff checks"}
+  will-it-be-reported-that-the-united-states-department-of: {name: "Passports with Trump's image issued"}
+  will-it-be-reported-that-the-white-house-state-ballroom: {name: "White House State Ballroom completed and hosts an event"}
+  will-jay-clayton-be-confirmed-as-director-of-national-in: {name: "Jay Clayton confirmed as DNI"}
+  will-jay-clayton-formally-hold-the-role-of-director-of-n: {name: "Jay Clayton takes office as DNI"}
+  will-jeanine-pirro-announce-their-departure-as-united-st: {name: "Jeanine Pirro leaves or announces departure as DC US Attorney"}
+  will-jeanine-pirro-be-out-as-united-states-attorney-for: {name: "Jeanine Pirro out as DC US Attorney"}
+  will-jensen-huang-leave-the-nvidia-board: {category: "corporate"}
+  will-jerome-powell-be-out-as-chair-pro-tempore-of-the-bo: {name: "Jerome Powell out as Fed Chair pro tempore"}
+  will-jpm-get-a-new-ceo: {name: "JPMorgan gets a new CEO", category: "corporate"}
+  will-kristi-noem-leaves-the-trump-administration-in-afte: {name: "Kristi Noem out as Homeland Security Secretary"}
+  will-legislation-establishing-permanent-daylight-saving: {name: "Permanent Daylight Saving Time becomes law"}
+  will-legislation-extending-or-reinstating-if-expired-enh: {name: "Enhanced ACA tax credits extended by law"}
+  will-legislation-imposing-a-nationwide-moratorium-on-new: {name: "Data center construction moratorium becomes law"}
+  will-legislation-providing-full-year-fy2026-discretionar: {name: "Full-year FY2026 DHS funding becomes law"}
+  will-legislation-that-funds-ice-s-enforcement-and-remova: {name: "ICE enforcement (ERO) funding becomes law"}
+  will-legislation-that-provides-supplemental-appropriatio: {name: "House passes supplemental defense appropriations"}
+  will-legislation-that-reauthorizes-fisa-section-702-auth-2026: {name: "FISA Section 702 reauthorization becomes law (Apr 2026 – May 2026)"}
+  will-legislation-that-reauthorizes-fisa-section-702-auth-2026-2: {name: "FISA Section 702 reauthorization becomes law (Apr 2026)"}
+  will-legislation-that-requires-proof-of-u-s-citizenship: {name: "Proof of citizenship to register to vote becomes law"}
+  will-legislation-that-upon-becoming-law-completes-extend: {name: "Funding for all 12 appropriations bills becomes law"}
+  will-legislation-that-upon-becoming-law-results-in-no-la: {name: "Funding law avoids a January 31, 2026 lapse"}
+  will-lori-chavez-deremer-leaves-as-secretary-of-labor: {name: "Lori Chavez-DeRemer out as Labor Secretary"}
+  will-manon-leave-katseye: {category: "other"}
+  will-paramount-skydance-corporation-announce-acquisition: {name: "Paramount Skydance announces a Warner Bros. Discovery deal"}
+  will-president-donald-j-trump-or-the-white-house-name-an: {name: "White House names an AI czar"}
+  will-president-trump-issue-any-executive-action-on-decla: {name: "Trump orders UFO (UAP) records released"}
+  will-rock-and-roll-hall-of-fame-and-museum-inc-complete: {name: "Rock & Roll Hall of Fame museum expansion completed"}
+  will-samuel-alito-retires-the-supreme-court: {name: "Samuel Alito retires from the Supreme Court"}
+  will-the-ceo-of-nvidia-corporation-leave: {category: "corporate"}
+  will-the-democratic-national-committee-release-a-compreh: {name: "DNC releases its 2024 post-election report"}
+  will-the-fda-approve-camizestrant-for-hr-her2-advanced-b: {name: "FDA approves camizestrant"}
+  will-the-five-lirr-unions-blet-brs-iamaw-ibew-tcu-stop-s: {name: "LIRR strike ends"}
+  will-the-number-of-representatives-tony-gonzales-eric-sw: {name: "Reps. Gonzales, Swalwell, Mills and Cherfilus-McCormick all leave the House"}
+  will-the-official-trailer-for-avengers-doomsday-be-relea: {name: "Avengers: Doomsday trailer released"}
+  will-the-official-trailer-for-spider-man-beyond-the-spid: {name: "Spider-Man: Beyond the Spider-Verse trailer released"}
+  will-the-president-try-to-fire-the-chair-of-the-federal: {name: "The President tries to fire the Fed Chair"}
+  will-the-president-try-to-fire-the-lisa-cook-as-member-o: {name: "The President tries to fire Fed Governor Lisa Cook"}
+  will-the-senate-vote-on-save-america-act: {name: "Will the Senate vote on the SAVE America Act? (Mar 2026 – Apr 2026)"}
+  will-the-stranded-astronauts-come-home-beofre: {name: "Stranded Starliner astronauts return to Earth"}
+  will-the-supreme-court-release: {name: "Supreme Court releases its tariff opinion (Learning Resources)"}
+  will-the-supreme-court-release-its-opinion-for-louisiana: {name: "Supreme Court releases its Louisiana v. Callais opinion"}
+  will-the-united-states-acquire-any-territory-not-under-i: {name: "The US acquires new territory", category: "policy"}
+  will-trump-s-first-announced-attorney-general-pick-be-co: {name: "Trump's first Attorney General pick confirmed"}
+  will-trump-s-first-announced-labor-secretary-pick-be-con: {name: "Trump's first Labor Secretary pick confirmed"}
+  will-tulsi-gabbard-announce-their-departure-as-director: {name: "Tulsi Gabbard leaves or announces departure as DNI"}
+  will-tulsi-gabbard-leaves-director-of-national-intellige: {name: "Tulsi Gabbard out as DNI"}
+  will-x-get-a-new-ceo: {category: "corporate"}
+  when-will-the-first-season-of-a-harry-potter-tv-series-r: {name: "Harry Potter TV series season 1 released"}
+  when-will-the-last-of-us-season-3-be-released: {name: "The Last of Us season 3 released"}
+  will-donald-trump-issue-any-executive-action-on-declarin: {name: "Trump declares a national emergency"}
+  will-donald-trump-issue-any-executive-action-on-declarin-2026: {name: "Trump declares a national emergency over the 2026 midterms"}
+  will-jensen-huang-testify-in-front-of-congress: {name: "Jensen Huang testifies before Congress"}

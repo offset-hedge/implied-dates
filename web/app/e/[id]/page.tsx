@@ -77,7 +77,7 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
               {e.resolved_on ? <> on {fmtDate(e.resolved_on)}</> : null}. This event is no longer updated.
             </p>
           ) : (
-            <p style={{ margin: 0 }}><strong>Not enough data today.</strong> No venue had enough usable prices to compute a date.</p>
+            <p style={{ margin: 0 }}><strong>Not enough data today.</strong> No ladder had enough usable prices to compute a date.</p>
           )}
         </div>
       ) : (
@@ -155,7 +155,7 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
         <section className="panel">
           <div className="panel-title">
             <span className="eyebrow">Probability it has happened, by date</span>
-            <span className="small muted">{series.length} venue{series.length === 1 ? "" : "s"} · {nPoints} markets</span>
+            <span className="small muted">{series.length} ladder{series.length === 1 ? "" : "s"} · {nPoints} markets</span>
           </div>
           <CurveChart series={series} today={today}
             implied={h.implied_date ? toDays(h.implied_date) : null}
@@ -208,14 +208,14 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
 
           {e.cross_venue && (
             <details open>
-              <summary>Venues compared at a common cap</summary>
+              <summary>Ladders compared at a common cap</summary>
               <p className="small muted">
-                Each venue recomputed up to {fmtDate(e.cross_venue.common_cap)} (the earlier of their last dates), so the numbers are comparable.
+                Each ladder recomputed up to {fmtDate(e.cross_venue.common_cap)} (the earlier of their last dates), so the numbers are comparable.
                 Largest difference: {e.cross_venue.max_diff_days} days.
               </p>
               <div className="table-scroll panel" style={{ padding: 0 }}>
                 <table>
-                  <thead><tr><th>Venue</th><th>Implied date (common cap)</th><th>Median</th><th className="num">P(beyond {fmtDate(e.cross_venue.common_cap)})</th></tr></thead>
+                  <thead><tr><th>Ladder</th><th>Implied date (common cap)</th><th>Median</th><th className="num">P(beyond {fmtDate(e.cross_venue.common_cap)})</th></tr></thead>
                   <tbody>
                     {Object.entries(e.cross_venue.venues).map(([k, v]) => (
                       <tr key={k}>
@@ -264,7 +264,7 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
               <dl className="flags">
                 {allFlags.map((f) => (
                   <div key={f}>
-                    <dt>{f.replace(/_/g, " ")}{!flags.includes(f) && <span className="muted small"> (secondary venue only: {venues.filter((v) => v.flags.includes(f)).map((v) => venueLabel(v.key)).join(", ")})</span>}</dt>
+                    <dt>{f.replace(/_/g, " ")}{!flags.includes(f) && <span className="muted small"> (other ladder only: {venues.filter((v) => v.flags.includes(f)).map((v) => venueLabel(v.key)).join(", ")})</span>}</dt>
                     <dd>{FLAG_TEXT[f] ?? f}</dd>
                   </div>
                 ))}

@@ -68,7 +68,7 @@ export default function CurveChart({ series, today, implied, median }: Props) {
         <span className="note-key">Gray lines: implied date, median</span>
       </div>
       <svg width={W} height={H} tabIndex={0} role="img"
-           aria-label={`Probability the event has happened by each date, per venue. ${series.map((s) => `${s.label}: ${pct(s.points.at(-1)?.b)} by ${fmtShort(fromDays(s.cap), true)}`).join("; ")}.`}
+           aria-label={`Probability the event has happened by each date, per ladder. ${series.map((s) => `${s.label}: ${pct(s.points.at(-1)?.b)} by ${fmtShort(fromDays(s.cap), true)}`).join("; ")}.`}
            onPointerMove={onMove} onPointerLeave={() => setHover(null)} onKeyDown={onKey} onBlur={() => setHover(null)}>
         {[0, 0.25, 0.5, 0.75, 1].map((b) => (
           <g key={b}>

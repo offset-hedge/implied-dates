@@ -6,10 +6,11 @@
         --data-dir /tmp/data --out-dir /tmp/out    # offline replay (tests)
     python -m pipeline.build --record pipeline/tests/fixtures   # live run that saves responses
 
-Outputs
-    data/current.json                 latest snapshot for every event
-    data/history/<event_id>.json      append-only, one record per day
-    out/daily_post.md                 movers digest with draft sentences (review before posting)
+Outputs (one dataset per venue; see pipeline/platforms.py)
+    data/current.json                 Kalshi: latest snapshot for every event with a Kalshi ladder
+    data/history/<event_id>.json      Kalshi: append-only, one record per day
+    data/polymarket/...               the same for Polymarket's ladders (not shown on the site)
+    out/daily_post.md                 movers digest of the Kalshi dataset (review before posting)
 
 If a venue's API call fails, that ladder's previous data is kept and the event
 is flagged `stale` + `fetch_failed`; the run itself does not fail.
@@ -24,7 +25,7 @@ from pathlib import Path
 
 import yaml
 
-from . import fetch_kalshi, fetch_polymarket
+from . import fetch_kalshi, fetch_polymarket, platforms
 from .http import Client, FetchError
 from .implied import Implied, compute
 from .ladder import Curve, Point, Quote, build_curve
@@ -66,6 +67,9 @@ def load_config(path: Path) -> list[dict]:
             for m in ladder["markets"]:
                 if not m.get("beyond") and not isinstance(m.get("deadline"), date):
                     raise ValueError(f"{e['id']}/{key}: market {m} needs an ISO deadline")
+        for plat in e.get("text") or {}:
+            if plat not in platforms.PLATFORMS:
+                raise ValueError(f"{e['id']}: text for unknown platform {plat!r}")
     return events
 
 
@@ -236,6 +240,16 @@ def process_event(ev: dict, client: Client, today: date, now: datetime, previous
                      last_checked=fetched_at)
         return entry, None
 
+    return assemble(ev, base, venues, curves, warnings, failed, today, history, previous, fetched_at)
+
+
+def assemble(ev: dict, base: dict, venues: dict[str, dict], curves: dict[str, list[tuple[date, float]]],
+             warnings: list[str], failed: list[str], today: date, history: list[dict], previous: dict | None,
+             fetched_at: str) -> tuple[dict, dict | None]:
+    """Event-level entry and history record from its venue blocks: headline venue,
+    flags, cross-venue comparison, deltas. Kept separate from fetching so a
+    snapshot's venue blocks can be re-assembled one venue at a time (how the
+    2026-12-05 two-venue snapshot was split; see METHODOLOGY.md changelog)."""
     # Headline venue: the configured primary, unless it has no usable curve.
     primary = ev["primary_venue"]
     headline_key = primary if curves.get(primary) else next((k for k in ev["venues"] if curves.get(k)), None)
@@ -345,8 +359,19 @@ def daily_post(events: list[dict], today: date) -> str:
 
 # --- main --------------------------------------------------------------------
 
-def run(config_path: Path, data_dir: Path, out_dir: Path, client: Client, today: date, now: datetime) -> dict:
+def run(config_path: Path, data_dir: Path, out_dir: Path, client: Client, today: date, now: datetime) -> dict[str, dict]:
+    """Build each venue's dataset from the same config: {platform: current.json document}."""
     config = load_config(config_path)
+    docs = {}
+    for platform in platforms.PLATFORMS:
+        evs = [e for e in (platforms.for_platform(ev, platform) for ev in config) if e]
+        docs[platform] = run_platform(platform, evs, platforms.data_dir(data_dir, platform), client, today, now)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "daily_post.md").write_text(daily_post(docs["kalshi"]["events"], today))
+    return docs
+
+
+def run_platform(platform: str, config: list[dict], data_dir: Path, client: Client, today: date, now: datetime) -> dict:
     current_path = data_dir / "current.json"
     previous = {}
     if current_path.exists():
@@ -362,6 +387,7 @@ def run(config_path: Path, data_dir: Path, out_dir: Path, client: Client, today:
     doc = {
         "generated_at": now.isoformat(timespec="seconds"),
         "today": today.isoformat(),
+        "platform": platform,
         "methodology_version": METHODOLOGY_VERSION,
         "thresholds": {"thin_volume": THIN_VOLUME, "stale_hours": STALE_HOURS, "wide_spread": WIDE_SPREAD,
                        "disagree_days": DISAGREE_DAYS},
@@ -369,8 +395,6 @@ def run(config_path: Path, data_dir: Path, out_dir: Path, client: Client, today:
     }
     data_dir.mkdir(parents=True, exist_ok=True)
     current_path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
-    out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "daily_post.md").write_text(daily_post(events, today))
     return doc
 
 
@@ -398,13 +422,15 @@ def main(argv: list[str] | None = None) -> int:
     else:
         client = Client(cache_dir=None if args.no_cache else ROOT / ".cache" / today.isoformat())
 
-    doc = run(args.config, args.data_dir, args.out_dir, client, today, now)
-    w = max(len(e["id"]) for e in doc["events"])
-    for e in doc["events"]:
-        h = e.get("headline") or {}
-        med = "after cap" if h.get("median_after_cap") else h.get("median_date")
-        print(f"{e['id']:<{w}}  {e['status']:<17} implied={h.get('implied_date')}  median={med}  "
-              f"P(by {h.get('cap_date')})={h.get('p_by_cap')}  [{', '.join(e.get('flags', []))}]")
+    docs = run(args.config, args.data_dir, args.out_dir, client, today, now)
+    for platform, doc in docs.items():
+        print(f"== {platform}: {len(doc['events'])} events")
+        w = max((len(e["id"]) for e in doc["events"]), default=0)
+        for e in doc["events"]:
+            h = e.get("headline") or {}
+            med = "after cap" if h.get("median_after_cap") else h.get("median_date")
+            print(f"{e['id']:<{w}}  {e['status']:<17} implied={h.get('implied_date')}  median={med}  "
+                  f"P(by {h.get('cap_date')})={h.get('p_by_cap')}  [{', '.join(e.get('flags', []))}]")
     print(f"{client.requests_made} HTTP requests", file=sys.stderr)
     return 0
 

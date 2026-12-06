@@ -1,0 +1,3919 @@
+{
+ "generated_at": "2026-12-06T03:04:26+00:00",
+ "today": "2026-12-06",
+ "methodology_version": 1,
+ "start": "2024-01-01",
+ "platforms": [
+  "polymarket"
+ ],
+ "rules": {
+  "min_points": 3,
+  "min_p_by_cap": 0.1,
+  "horizons": [
+   1,
+   7,
+   14,
+   30,
+   60,
+   90,
+   180,
+   365
+  ],
+  "calibration_stride_days": 7,
+  "max_carry_days": {
+   "kalshi": 14,
+   "polymarket": 7
+  },
+  "settle_lag_days": 3
+ },
+ "counts": {
+  "events": 98,
+  "with_rows": 93,
+  "occurred": 54,
+  "not_by_cap": 9,
+  "pending": 31,
+  "conflict": 0,
+  "event_days": 5873,
+  "markets": 2059
+ },
+ "horizons": [
+  {
+   "h": 1,
+   "n": 44,
+   "mae_days": 4.5,
+   "median_ae_days": 2.5,
+   "bias_days": 4.5,
+   "within_30d": 0.977,
+   "baseline_mae_days": 37.0,
+   "in_p25_p75": 0.372,
+   "n_in_p25_p75": 43,
+   "before_median": 0.558,
+   "n_before_median": 43
+  },
+  {
+   "h": 7,
+   "n": 46,
+   "mae_days": 12.5,
+   "median_ae_days": 4.0,
+   "bias_days": 11.6,
+   "within_30d": 0.891,
+   "baseline_mae_days": 32.9,
+   "in_p25_p75": 0.535,
+   "n_in_p25_p75": 43,
+   "before_median": 0.512,
+   "n_before_median": 43
+  },
+  {
+   "h": 14,
+   "n": 48,
+   "mae_days": 16.7,
+   "median_ae_days": 6.0,
+   "bias_days": 14.1,
+   "within_30d": 0.875,
+   "baseline_mae_days": 28.9,
+   "in_p25_p75": 0.477,
+   "n_in_p25_p75": 44,
+   "before_median": 0.591,
+   "n_before_median": 44
+  },
+  {
+   "h": 30,
+   "n": 31,
+   "mae_days": 23.5,
+   "median_ae_days": 12,
+   "bias_days": 18.2,
+   "within_30d": 0.806,
+   "baseline_mae_days": 33.5,
+   "in_p25_p75": 0.552,
+   "n_in_p25_p75": 29,
+   "before_median": 0.633,
+   "n_before_median": 30
+  },
+  {
+   "h": 60,
+   "n": 21,
+   "mae_days": 21.1,
+   "median_ae_days": 13,
+   "bias_days": 5.1,
+   "within_30d": 0.762,
+   "baseline_mae_days": 27.2,
+   "in_p25_p75": 0.647,
+   "n_in_p25_p75": 17,
+   "before_median": 0.368,
+   "n_before_median": 19
+  },
+  {
+   "h": 90,
+   "n": 12,
+   "mae_days": 29.8,
+   "median_ae_days": 30.0,
+   "bias_days": 9.4,
+   "within_30d": 0.5,
+   "baseline_mae_days": 31.9,
+   "in_p25_p75": 0.7,
+   "n_in_p25_p75": 10,
+   "before_median": 0.364,
+   "n_before_median": 11
+  },
+  {
+   "h": 180,
+   "n": 6,
+   "mae_days": 44.2,
+   "median_ae_days": 43.5,
+   "bias_days": 8.5,
+   "within_30d": 0.5,
+   "baseline_mae_days": 26.8,
+   "in_p25_p75": 0.75,
+   "n_in_p25_p75": 4,
+   "before_median": 0.5,
+   "n_before_median": 4
+  }
+ ],
+ "calibration": {
+  "n": 4340,
+  "events": 83,
+  "brier": 0.1135,
+  "base_rate": 0.4751,
+  "brier_base_rate": 0.2494,
+  "bins": [
+   {
+    "lo": 0.0,
+    "hi": 0.1,
+    "n": 1049,
+    "events": 76,
+    "mean_forecast": 0.0344,
+    "observed": 0.0133
+   },
+   {
+    "lo": 0.1,
+    "hi": 0.2,
+    "n": 344,
+    "events": 59,
+    "mean_forecast": 0.1431,
+    "observed": 0.0727
+   },
+   {
+    "lo": 0.2,
+    "hi": 0.3,
+    "n": 269,
+    "events": 57,
+    "mean_forecast": 0.2483,
+    "observed": 0.223
+   },
+   {
+    "lo": 0.3,
+    "hi": 0.4,
+    "n": 223,
+    "events": 56,
+    "mean_forecast": 0.3496,
+    "observed": 0.3677
+   },
+   {
+    "lo": 0.4,
+    "hi": 0.5,
+    "n": 237,
+    "events": 56,
+    "mean_forecast": 0.4494,
+    "observed": 0.4262
+   },
+   {
+    "lo": 0.5,
+    "hi": 0.6,
+    "n": 272,
+    "events": 58,
+    "mean_forecast": 0.5498,
+    "observed": 0.5257
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.7,
+    "n": 297,
+    "events": 57,
+    "mean_forecast": 0.6509,
+    "observed": 0.6296
+   },
+   {
+    "lo": 0.7,
+    "hi": 0.8,
+    "n": 361,
+    "events": 56,
+    "mean_forecast": 0.7521,
+    "observed": 0.759
+   },
+   {
+    "lo": 0.8,
+    "hi": 0.9,
+    "n": 383,
+    "events": 59,
+    "mean_forecast": 0.8494,
+    "observed": 0.7833
+   },
+   {
+    "lo": 0.9,
+    "hi": 1.0,
+    "n": 905,
+    "events": 58,
+    "mean_forecast": 0.961,
+    "observed": 0.968
+   }
+  ],
+  "by_days_to_deadline": [
+   {
+    "from": 1,
+    "to": 7,
+    "n": 905,
+    "brier": 0.088,
+    "mean_forecast": 0.2921,
+    "observed": 0.3039
+   },
+   {
+    "from": 8,
+    "to": 30,
+    "n": 1655,
+    "brier": 0.1323,
+    "mean_forecast": 0.5159,
+    "observed": 0.4743
+   },
+   {
+    "from": 31,
+    "to": 90,
+    "n": 939,
+    "brier": 0.1125,
+    "mean_forecast": 0.4694,
+    "observed": 0.4185
+   },
+   {
+    "from": 91,
+    "to": 180,
+    "n": 465,
+    "brier": 0.1292,
+    "mean_forecast": 0.6081,
+    "observed": 0.5763
+   },
+   {
+    "from": 181,
+    "to": null,
+    "n": 376,
+    "brier": 0.0748,
+    "mean_forecast": 0.8095,
+    "observed": 0.9069
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "claude-6",
+   "name": "Claude 6 release",
+   "category": "product",
+   "live_event": "claude-6",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-09-04",
+   "last_day": "2026-12-05",
+   "n_days": 93,
+   "volume": 0,
+   "volume_usdc": 110671,
+   "first": {
+    "implied": "2027-07-16",
+    "cap": "2027-12-31",
+    "p_beyond": 0.265
+   },
+   "last": {
+    "implied": "2027-05-21",
+    "cap": "2027-12-31",
+    "p_beyond": 0.085
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "claude-opus-5-6",
+   "name": "Next Claude Opus (5.6+) release",
+   "category": "product",
+   "live_event": "claude-opus-5-6",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-12-04",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-09-29",
+   "last_day": "2026-12-05",
+   "n_days": 49,
+   "volume": 0,
+   "volume_usdc": 263255,
+   "first": {
+    "implied": "2026-11-20",
+    "cap": "2026-12-31",
+    "p_beyond": 0.225
+   },
+   "last": {
+    "implied": "2026-12-27",
+    "cap": "2027-01-31",
+    "p_beyond": 0.04
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "fl-vio-bolsonaro-returns-to-brazil",
+   "name": "Flávio Bolsonaro returns to Brazil?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-10-29",
+   "last_day": "2026-12-05",
+   "n_days": 38,
+   "volume": 0,
+   "volume_usdc": 45694,
+   "first": {
+    "implied": "2027-09-23",
+    "cap": "2027-12-31",
+    "p_beyond": 0.495
+   },
+   "last": {
+    "implied": "2027-11-09",
+    "cap": "2027-12-31",
+    "p_beyond": 0.77
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gemini-carbon-4-1",
+   "name": "Next Gemini Carbon (4.1+) release",
+   "category": "product",
+   "live_event": "gemini-carbon-4-1",
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-11-14",
+   "last_day": "2026-12-05",
+   "n_days": 22,
+   "volume": 0,
+   "volume_usdc": 71510,
+   "first": {
+    "implied": "2026-12-25",
+    "cap": "2026-12-26",
+    "p_beyond": 0.96
+   },
+   "last": {
+    "implied": "2026-12-28",
+    "cap": "2026-12-31",
+    "p_beyond": 0.828
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gta6-online",
+   "name": "GTA VI Online release",
+   "category": "product",
+   "live_event": "gta6-online",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-11-13",
+   "last_day": "2026-12-05",
+   "n_days": 23,
+   "volume": 0,
+   "volume_usdc": 211817,
+   "first": {
+    "implied": "2027-03-14",
+    "cap": "2027-06-30",
+    "p_beyond": 0.23
+   },
+   "last": {
+    "implied": "2027-05-14",
+    "cap": "2027-06-30",
+    "p_beyond": 0.505
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gta6-pc",
+   "name": "GTA VI PC release",
+   "category": "product",
+   "live_event": "gta6-pc",
+   "venues": [
+    "polymarket",
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-10-26",
+   "last_day": "2026-12-05",
+   "n_days": 41,
+   "volume": 0,
+   "volume_usdc": 331449,
+   "first": {
+    "implied": "2027-05-07",
+    "cap": "2027-12-31",
+    "p_beyond": 0.18
+   },
+   "last": {
+    "implied": "2027-05-31",
+    "cap": "2027-12-31",
+    "p_beyond": 0.17
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "hegseth-impeached",
+   "name": "House impeaches Pete Hegseth",
+   "category": "politics",
+   "live_event": "hegseth-impeached",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-06-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-10-12",
+   "last_day": "2026-12-05",
+   "n_days": 55,
+   "volume": 0,
+   "volume_usdc": 1007895,
+   "first": {
+    "implied": "2027-05-19",
+    "cap": "2027-06-30",
+    "p_beyond": 0.645
+   },
+   "last": {
+    "implied": "2027-05-04",
+    "cap": "2027-06-30",
+    "p_beyond": 0.505
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-fed-cut",
+   "name": "Next Fed rate cut",
+   "category": "fed",
+   "live_event": "next-fed-cut",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-28",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2025-12-16",
+   "last_day": "2026-12-05",
+   "n_days": 355,
+   "volume": 0,
+   "volume_usdc": 3982108,
+   "first": {
+    "implied": "2026-04-07",
+    "cap": "2026-06-17",
+    "p_beyond": 0.425
+   },
+   "last": {
+    "implied": "2027-06-16",
+    "cap": "2027-07-28",
+    "p_beyond": 0.54
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-grok-model-4-8-released",
+   "name": "Next Grok Model (4.8+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-12-02",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-10-29",
+   "last_day": "2026-12-05",
+   "n_days": 38,
+   "volume": 0,
+   "volume_usdc": 75586,
+   "first": {
+    "implied": "2026-11-17",
+    "cap": "2026-11-30",
+    "p_beyond": 0.067
+   },
+   "last": {
+    "implied": "2026-12-25",
+    "cap": "2027-01-31",
+    "p_beyond": 0.085
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "openai-ipo",
+   "name": "OpenAI IPO",
+   "category": "ipo",
+   "live_event": "openai-ipo",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2025-10-30",
+   "last_day": "2026-12-05",
+   "n_days": 262,
+   "volume": 0,
+   "volume_usdc": 3197750,
+   "first": {
+    "implied": "2026-10-27",
+    "cap": "2026-12-31",
+    "p_beyond": 0.545
+   },
+   "last": {
+    "implied": "2027-06-01",
+    "cap": "2027-06-30",
+    "p_beyond": 0.645
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "poly-time-factoring",
+   "name": "Polynomial-time classical factoring algorithm found",
+   "category": "tech",
+   "live_event": "poly-time-factoring",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-12-01",
+   "last_day": "2026-12-05",
+   "n_days": 5,
+   "volume": 0,
+   "volume_usdc": 55975,
+   "first": {
+    "implied": "2027-11-20",
+    "cap": "2027-12-31",
+    "p_beyond": 0.785
+   },
+   "last": {
+    "implied": "2027-10-21",
+    "cap": "2027-12-31",
+    "p_beyond": 0.725
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "rsa-1024-factored",
+   "name": "RSA-1024 factored",
+   "category": "tech",
+   "live_event": "rsa-1024-factored",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-11-30",
+   "last_day": "2026-12-05",
+   "n_days": 6,
+   "volume": 0,
+   "volume_usdc": 55046,
+   "first": {
+    "implied": "2027-12-03",
+    "cap": "2028-12-31",
+    "p_beyond": 0.215
+   },
+   "last": {
+    "implied": "2028-03-28",
+    "cap": "2028-12-31",
+    "p_beyond": 0.48
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "rsa-2048-factored",
+   "name": "RSA-2048 factored",
+   "category": "tech",
+   "live_event": "rsa-2048-factored",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-11-30",
+   "last_day": "2026-12-05",
+   "n_days": 6,
+   "volume": 0,
+   "volume_usdc": 1224644,
+   "first": {
+    "implied": "2028-10-01",
+    "cap": "2028-12-31",
+    "p_beyond": 0.795
+   },
+   "last": {
+    "implied": "2028-09-05",
+    "cap": "2028-12-31",
+    "p_beyond": 0.735
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "tesla-spacex-merger",
+   "name": "Tesla–SpaceX merger announced",
+   "category": "corporate",
+   "live_event": "tesla-spacex-merger",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-06-09",
+   "last_day": "2026-12-05",
+   "n_days": 135,
+   "volume": 0,
+   "volume_usdc": 2026566,
+   "first": {
+    "implied": "2026-11-07",
+    "cap": "2026-12-31",
+    "p_beyond": 0.617
+   },
+   "last": {
+    "implied": "2027-02-13",
+    "cap": "2027-12-31",
+    "p_beyond": 0.075
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "trump-impeached-house",
+   "name": "House impeaches Trump",
+   "category": "politics",
+   "live_event": "trump-impeached-house",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-09-15",
+   "last_day": "2026-12-05",
+   "n_days": 82,
+   "volume": 0,
+   "volume_usdc": 1516664,
+   "first": {
+    "implied": "2027-08-15",
+    "cap": "2027-12-31",
+    "p_beyond": 0.505
+   },
+   "last": {
+    "implied": "2027-08-30",
+    "cap": "2027-12-31",
+    "p_beyond": 0.415
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "trump-kim-meeting",
+   "name": "Trump and Kim Jong Un meet in person",
+   "category": "politics",
+   "live_event": "trump-kim-meeting",
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-11-10",
+   "last_day": "2026-12-05",
+   "n_days": 26,
+   "volume": 0,
+   "volume_usdc": 73714,
+   "first": {
+    "implied": "2027-10-31",
+    "cap": "2027-12-31",
+    "p_beyond": 0.76
+   },
+   "last": {
+    "implied": "2027-10-12",
+    "cap": "2027-12-31",
+    "p_beyond": 0.63
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-predict-fun-launch-a-token",
+   "name": "Will Predict.fun launch a token?",
+   "category": "crypto",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-03-12",
+   "last_day": "2026-12-05",
+   "n_days": 269,
+   "volume": 0,
+   "volume_usdc": 3229806,
+   "first": {
+    "implied": "2026-11-09",
+    "cap": "2027-12-31",
+    "p_beyond": 0.21
+   },
+   "last": {
+    "implied": "2027-03-02",
+    "cap": "2027-12-31",
+    "p_beyond": 0.04
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-claude-opus-5-6-released",
+   "name": "Next Claude Opus (5.6+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-11-30"
+   },
+   "first_day": "2026-10-28",
+   "last_day": "2026-11-27",
+   "n_days": 31,
+   "volume": 0,
+   "volume_usdc": 75239,
+   "first": {
+    "implied": "2026-11-24",
+    "cap": "2026-11-28",
+    "p_beyond": 0.705
+   },
+   "last": {
+    "implied": "2026-11-30",
+    "cap": "2026-11-30",
+    "p_beyond": 0.913
+   },
+   "error_30d": -12,
+   "error_7d": 0,
+   "error_90d": null,
+   "implied_30d": "2026-11-18",
+   "realized_30d": "2026-11-30"
+  },
+  {
+   "id": "next-google-gemini-flash-lite-model-3-6-released",
+   "name": "Next Google Gemini Flash-Lite Model (3.6+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-11-30"
+   },
+   "first_day": "2026-08-17",
+   "last_day": "2026-11-27",
+   "n_days": 74,
+   "volume": 0,
+   "volume_usdc": 101956,
+   "first": {
+    "implied": "2026-10-25",
+    "cap": "2026-11-30",
+    "p_beyond": 0.34
+   },
+   "last": {
+    "implied": "2026-11-30",
+    "cap": "2026-11-30",
+    "p_beyond": 0.991
+   },
+   "error_30d": -12,
+   "error_7d": null,
+   "error_90d": -31,
+   "implied_30d": "2026-11-18",
+   "realized_30d": "2026-11-30"
+  },
+  {
+   "id": "pete-hegseth-out-as-secretary-of-defense",
+   "name": "Pete Hegseth out as Secretary of Defense?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-11-30"
+   },
+   "first_day": "2026-11-08",
+   "last_day": "2026-11-13",
+   "n_days": 6,
+   "volume": 0,
+   "volume_usdc": 1667224,
+   "first": {
+    "implied": "2026-11-26",
+    "cap": "2026-11-30",
+    "p_beyond": 0.705
+   },
+   "last": {
+    "implied": "2026-11-30",
+    "cap": "2026-11-30",
+    "p_beyond": 0.947
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "grok-5-released",
+   "name": "Grok 5 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket",
+    "polymarket_2"
+   ],
+   "primary_venue": "polymarket_2",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-07-10",
+   "last_day": "2026-11-29",
+   "n_days": 132,
+   "volume": 0,
+   "volume_usdc": 210169,
+   "first": {
+    "implied": "2026-10-23",
+    "cap": "2026-12-31",
+    "p_beyond": 0.56
+   },
+   "last": {
+    "implied": "2027-03-06",
+    "cap": "2027-03-31",
+    "p_beyond": 0.515
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "howard-lutnick-out-as-secretary-of-commerce",
+   "name": "Howard Lutnick out as Secretary of Commerce?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-11-12",
+   "last_day": "2026-11-29",
+   "n_days": 12,
+   "volume": 0,
+   "volume_usdc": 1033237,
+   "first": {
+    "implied": "2026-12-16",
+    "cap": "2026-12-31",
+    "p_beyond": 0.56
+   },
+   "last": {
+    "implied": "2027-03-13",
+    "cap": "2027-03-31",
+    "p_beyond": 0.755
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-muse-spark-1-4-released",
+   "name": "Next Muse Spark (1.4+) released?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket_buckets_2",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-09-22",
+   "last_day": "2026-11-29",
+   "n_days": 66,
+   "volume": 0,
+   "volume_usdc": 240799,
+   "first": {
+    "implied": "2026-10-18",
+    "cap": "2026-10-31",
+    "p_beyond": 0.275
+   },
+   "last": {
+    "implied": "2026-12-15",
+    "cap": "2026-12-31",
+    "p_beyond": 0.145
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "anthropic-ipo",
+   "name": "Anthropic IPO?",
+   "category": "ipo",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket_buckets_2",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-18",
+    "hi": "2026-11-19",
+    "status": "occurred",
+    "date": "2026-11-19",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-06-01",
+   "last_day": "2026-11-18",
+   "n_days": 171,
+   "volume": 0,
+   "volume_usdc": 10360075,
+   "first": {
+    "implied": "2026-09-10",
+    "cap": "2026-12-31",
+    "p_beyond": 0.11
+   },
+   "last": {
+    "implied": "2026-11-19",
+    "cap": "2026-12-31",
+    "p_beyond": 0.002
+   },
+   "error_30d": 14,
+   "error_7d": 0,
+   "error_90d": -29,
+   "implied_30d": "2026-12-03",
+   "realized_30d": "2026-11-19"
+  },
+  {
+   "id": "gta-vi-released",
+   "name": "GTA VI released?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-31",
+    "hi": "2026-11-30",
+    "status": "occurred",
+    "date": "2026-11-19",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-08-21",
+   "last_day": "2026-09-29",
+   "n_days": 40,
+   "volume": 0,
+   "volume_usdc": 411249,
+   "first": {
+    "implied": "2026-11-14",
+    "cap": "2026-11-30",
+    "p_beyond": 0.07
+   },
+   "last": {
+    "implied": "2026-11-16",
+    "cap": "2026-11-30",
+    "p_beyond": 0.075
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": -5,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gpt-astra-6-1-released",
+   "name": "GPT Astra 6.1+ released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-16",
+    "hi": "2026-11-17",
+    "status": "occurred",
+    "date": "2026-11-17",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-09-23",
+   "last_day": "2026-11-16",
+   "n_days": 55,
+   "volume": 0,
+   "volume_usdc": 1616359,
+   "first": {
+    "implied": "2026-10-29",
+    "cap": "2026-12-31",
+    "p_beyond": 0.055
+   },
+   "last": {
+    "implied": "2026-11-26",
+    "cap": "2026-12-31",
+    "p_beyond": 0.028
+   },
+   "error_30d": 2,
+   "error_7d": 1,
+   "error_90d": null,
+   "implied_30d": "2026-11-19",
+   "realized_30d": "2026-11-17"
+  },
+  {
+   "id": "gemini-carbon-released",
+   "name": "Gemini Carbon released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-09",
+    "hi": "2026-11-10",
+    "status": "occurred",
+    "date": "2026-11-10",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-10-27",
+   "last_day": "2026-11-09",
+   "n_days": 14,
+   "volume": 0,
+   "volume_usdc": 597003,
+   "first": {
+    "implied": "2026-11-29",
+    "cap": "2026-12-31",
+    "p_beyond": 0.22
+   },
+   "last": {
+    "implied": "2026-11-12",
+    "cap": "2026-12-31",
+    "p_beyond": 0.013
+   },
+   "error_30d": null,
+   "error_7d": 3,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-fable-model-5-2-released",
+   "name": "Next Fable Model (5.2+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket_buckets_2",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-08",
+    "hi": "2026-11-09",
+    "status": "occurred",
+    "date": "2026-11-09",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-10-02",
+   "last_day": "2026-11-08",
+   "n_days": 38,
+   "volume": 0,
+   "volume_usdc": 2056772,
+   "first": {
+    "implied": "2026-10-16",
+    "cap": "2026-12-31",
+    "p_beyond": 0.025
+   },
+   "last": {
+    "implied": "2026-11-19",
+    "cap": "2026-12-31",
+    "p_beyond": 0.032
+   },
+   "error_30d": -7,
+   "error_7d": 7,
+   "error_90d": null,
+   "implied_30d": "2026-11-02",
+   "realized_30d": "2026-11-09"
+  },
+  {
+   "id": "heidi-overton-confirmed-as-fda-commissioner",
+   "name": "Heidi Overton confirmed as FDA Commissioner?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-08-20",
+   "last_day": "2026-10-30",
+   "n_days": 72,
+   "volume": 0,
+   "volume_usdc": 44200,
+   "first": {
+    "implied": "2026-11-04",
+    "cap": "2026-12-31",
+    "p_beyond": 0.482
+   },
+   "last": {
+    "implied": "2026-12-22",
+    "cap": "2026-12-31",
+    "p_beyond": 0.615
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "lisa-cook-out-as-fed-governor",
+   "name": "Lisa Cook out as Fed Governor?",
+   "category": "fed",
+   "live_event": null,
+   "venues": [
+    "polymarket",
+    "polymarket_2"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2025-09-29",
+   "last_day": "2026-10-30",
+   "n_days": 87,
+   "volume": 0,
+   "volume_usdc": 10213011,
+   "first": {
+    "implied": "2025-12-14",
+    "cap": "2025-12-31",
+    "p_beyond": 0.715
+   },
+   "last": {
+    "implied": "2026-12-27",
+    "cap": "2026-12-31",
+    "p_beyond": 0.833
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-google-gemini-pro-model-released",
+   "name": "Next Google Gemini Pro Model released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket_buckets_2",
+    "polymarket_buckets_3",
+    "polymarket_buckets_4",
+    "polymarket_buckets_5",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket_buckets_5",
+   "outcome": {
+    "lo": "2026-11-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-06-01",
+   "last_day": "2026-10-30",
+   "n_days": 152,
+   "volume": 0,
+   "volume_usdc": 2964328,
+   "first": {
+    "implied": "2026-06-17",
+    "cap": "2026-06-30",
+    "p_beyond": 0.033
+   },
+   "last": {
+    "implied": "2026-12-24",
+    "cap": "2026-12-31",
+    "p_beyond": 0.8
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-openai-gpt-terra-5-7-released",
+   "name": "Next OpenAI GPT Terra (5.7+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-25",
+    "hi": "2026-10-26",
+    "status": "occurred",
+    "date": "2026-10-26",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-08-17",
+   "last_day": "2026-10-25",
+   "n_days": 48,
+   "volume": 0,
+   "volume_usdc": 195779,
+   "first": {
+    "implied": "2026-10-21",
+    "cap": "2026-11-30",
+    "p_beyond": 0.4
+   },
+   "last": {
+    "implied": "2026-11-08",
+    "cap": "2026-11-30",
+    "p_beyond": 0.203
+   },
+   "error_30d": 22,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": "2026-11-17",
+   "realized_30d": "2026-10-26"
+  },
+  {
+   "id": "mar-a-corina-machado-enters-venezuela",
+   "name": "María Corina Machado enters Venezuela?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-15",
+    "hi": "2026-10-31",
+    "status": "occurred",
+    "date": "2026-10-25",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-01-04",
+   "last_day": "2026-10-14",
+   "n_days": 65,
+   "volume": 0,
+   "volume_usdc": 6868091,
+   "first": {
+    "implied": "2026-02-27",
+    "cap": "2026-03-31",
+    "p_beyond": 0.365
+   },
+   "last": {
+    "implied": "2026-12-21",
+    "cap": "2026-12-31",
+    "p_beyond": 0.745
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "openai-resumes-training",
+   "name": "OpenAI resumes training?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2026-10-15",
+    "hi": "2026-10-31",
+    "status": "occurred",
+    "date": "2026-10-23",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-09-27",
+   "last_day": "2026-10-17",
+   "n_days": 21,
+   "volume": 0,
+   "volume_usdc": 61923,
+   "first": {
+    "implied": "2026-10-10",
+    "cap": "2026-10-20",
+    "p_beyond": 0.0
+   },
+   "last": {
+    "implied": "2026-10-20",
+    "cap": "2026-10-20",
+    "p_beyond": 0.848
+   },
+   "error_30d": null,
+   "error_7d": 0,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "katie-zacharia-out-as-press-secretary",
+   "name": "Katie Zacharia out as Press Secretary?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": null,
+    "hi": "2026-10-19",
+    "status": "occurred",
+    "date": "2026-10-16",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": null,
+   "last_day": null,
+   "n_days": 0,
+   "volume": 0,
+   "volume_usdc": 913944,
+   "first": null,
+   "last": null,
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-gpt-luna-model-5-7-released",
+   "name": "Next GPT Luna Model (5.7+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-10-15"
+   },
+   "first_day": "2026-09-21",
+   "last_day": "2026-09-28",
+   "n_days": 8,
+   "volume": 0,
+   "volume_usdc": 26895,
+   "first": {
+    "implied": "2026-10-04",
+    "cap": "2026-10-15",
+    "p_beyond": 0.044
+   },
+   "last": {
+    "implied": "2026-10-07",
+    "cap": "2026-10-15",
+    "p_beyond": 0.057
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gemini-4-0-released",
+   "name": "Gemini 4.0 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-12",
+    "hi": "2026-10-13",
+    "status": "occurred",
+    "date": "2026-10-13",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-07-29",
+   "last_day": "2026-10-12",
+   "n_days": 62,
+   "volume": 0,
+   "volume_usdc": 1774668,
+   "first": {
+    "implied": "2026-09-05",
+    "cap": "2026-09-30",
+    "p_beyond": 0.34
+   },
+   "last": {
+    "implied": "2026-10-16",
+    "cap": "2026-11-30",
+    "p_beyond": 0.023
+   },
+   "error_30d": 8,
+   "error_7d": 3,
+   "error_90d": null,
+   "implied_30d": "2026-10-21",
+   "realized_30d": "2026-10-13"
+  },
+  {
+   "id": "gemini-argon-released",
+   "name": "Gemini Argon released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2026-10-12",
+    "hi": "2026-10-13",
+    "status": "occurred",
+    "date": "2026-10-13",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-10-07",
+   "last_day": "2026-10-12",
+   "n_days": 6,
+   "volume": 0,
+   "volume_usdc": 174349,
+   "first": {
+    "implied": "2026-10-22",
+    "cap": "2026-10-31",
+    "p_beyond": 0.179
+   },
+   "last": {
+    "implied": "2026-10-17",
+    "cap": "2026-10-31",
+    "p_beyond": 0.062
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "meta-s-watermelon-model-released",
+   "name": "Meta's \"Watermelon\" model released?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-11",
+    "hi": "2026-10-12",
+    "status": "occurred",
+    "date": "2026-10-12",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-09-04",
+   "last_day": "2026-10-11",
+   "n_days": 38,
+   "volume": 0,
+   "volume_usdc": 192641,
+   "first": {
+    "implied": "2026-10-27",
+    "cap": "2026-11-30",
+    "p_beyond": 0.255
+   },
+   "last": {
+    "implied": "2026-10-26",
+    "cap": "2026-11-30",
+    "p_beyond": 0.055
+   },
+   "error_30d": 11,
+   "error_7d": 16,
+   "error_90d": null,
+   "implied_30d": "2026-10-23",
+   "realized_30d": "2026-10-12"
+  },
+  {
+   "id": "next-claude-haiku-4-6-released",
+   "name": "Next Claude Haiku (4.6+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-06",
+    "hi": "2026-10-07",
+    "status": "occurred",
+    "date": "2026-10-07",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-07-01",
+   "last_day": "2026-10-06",
+   "n_days": 95,
+   "volume": 0,
+   "volume_usdc": 66574,
+   "first": {
+    "implied": "2026-10-13",
+    "cap": "2026-12-31",
+    "p_beyond": 0.482
+   },
+   "last": {
+    "implied": "2026-10-21",
+    "cap": "2026-12-31",
+    "p_beyond": 0.02
+   },
+   "error_30d": 33,
+   "error_7d": 6,
+   "error_90d": -10,
+   "implied_30d": "2026-11-09",
+   "realized_30d": "2026-10-07"
+  },
+  {
+   "id": "next-gpt-sol-model-5-7-released",
+   "name": "Next GPT Sol Model (5.7+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-10-05"
+   },
+   "first_day": "2026-09-21",
+   "last_day": "2026-09-28",
+   "n_days": 8,
+   "volume": 0,
+   "volume_usdc": 35893,
+   "first": {
+    "implied": "2026-09-28",
+    "cap": "2026-10-05",
+    "p_beyond": 0.062
+   },
+   "last": {
+    "implied": "2026-10-02",
+    "cap": "2026-10-05",
+    "p_beyond": 0.126
+   },
+   "error_30d": null,
+   "error_7d": -3,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "another-gta-vi-trailer-released",
+   "name": "Another GTA VI trailer released?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-30",
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-09-30"
+   },
+   "first_day": "2026-06-19",
+   "last_day": "2026-06-29",
+   "n_days": 4,
+   "volume": 0,
+   "volume_usdc": 992711,
+   "first": {
+    "implied": "2026-06-26",
+    "cap": "2026-06-30",
+    "p_beyond": 0.355
+   },
+   "last": {
+    "implied": "2026-07-25",
+    "cap": "2026-08-31",
+    "p_beyond": 0.105
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": -37,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-clarence-thomas-announce-his-retirement",
+   "name": "Will Clarence Thomas announce his retirement?",
+   "category": "policy",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-07-01",
+   "last_day": "2026-09-29",
+   "n_days": 91,
+   "volume": 0,
+   "volume_usdc": 25619,
+   "first": {
+    "implied": "2027-02-01",
+    "cap": "2027-06-30",
+    "p_beyond": 0.525
+   },
+   "last": {
+    "implied": "2027-06-03",
+    "cap": "2027-06-30",
+    "p_beyond": 0.87
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-samuel-alito-announce-his-retirement",
+   "name": "Will Samuel Alito announce his retirement?",
+   "category": "policy",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-02-19",
+   "last_day": "2026-09-29",
+   "n_days": 101,
+   "volume": 0,
+   "volume_usdc": 5102394,
+   "first": {
+    "implied": "2026-10-09",
+    "cap": "2026-12-31",
+    "p_beyond": 0.565
+   },
+   "last": {
+    "implied": "2027-05-15",
+    "cap": "2027-06-30",
+    "p_beyond": 0.595
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-claude-sonnet-released",
+   "name": "Next Claude Sonnet released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-27",
+    "hi": "2026-09-28",
+    "status": "occurred",
+    "date": "2026-09-28",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-07-01",
+   "last_day": "2026-09-27",
+   "n_days": 86,
+   "volume": 0,
+   "volume_usdc": 146406,
+   "first": {
+    "implied": "2026-10-08",
+    "cap": "2026-12-31",
+    "p_beyond": 0.448
+   },
+   "last": {
+    "implied": "2026-10-01",
+    "cap": "2026-12-31",
+    "p_beyond": 0.001
+   },
+   "error_30d": 18,
+   "error_7d": 7,
+   "error_90d": null,
+   "implied_30d": "2026-10-16",
+   "realized_30d": "2026-09-28"
+  },
+  {
+   "id": "next-claude-opus-released-2026",
+   "name": "Next Claude Opus released? (Aug 2026 – Dec 2026)",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-21",
+    "hi": "2026-09-22",
+    "status": "occurred",
+    "date": "2026-09-22",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-07-29",
+   "last_day": "2026-09-21",
+   "n_days": 55,
+   "volume": 0,
+   "volume_usdc": 853555,
+   "first": {
+    "implied": "2026-10-17",
+    "cap": "2026-12-31",
+    "p_beyond": 0.095
+   },
+   "last": {
+    "implied": "2026-09-24",
+    "cap": "2026-12-31",
+    "p_beyond": 0.015
+   },
+   "error_30d": 20,
+   "error_7d": 5,
+   "error_90d": null,
+   "implied_30d": "2026-10-12",
+   "realized_30d": "2026-09-22"
+  },
+  {
+   "id": "next-grok-model-4-7-released",
+   "name": "Next Grok Model (4.7+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2026-09-20",
+    "hi": "2026-09-21",
+    "status": "occurred",
+    "date": "2026-09-21",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-09-04",
+   "last_day": "2026-09-20",
+   "n_days": 17,
+   "volume": 0,
+   "volume_usdc": 94610,
+   "first": {
+    "implied": "2026-09-19",
+    "cap": "2026-09-30",
+    "p_beyond": 0.029
+   },
+   "last": {
+    "implied": "2026-09-26",
+    "cap": "2026-09-30",
+    "p_beyond": 0.137
+   },
+   "error_30d": null,
+   "error_7d": -3,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gpt-6-released",
+   "name": "GPT-6 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-08-31",
+    "hi": "2026-09-15",
+    "status": "occurred",
+    "date": "2026-09-04",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-11-12",
+   "last_day": "2026-09-03",
+   "n_days": 291,
+   "volume": 0,
+   "volume_usdc": 2439584,
+   "first": {
+    "implied": "2026-08-07",
+    "cap": "2026-12-31",
+    "p_beyond": 0.49
+   },
+   "last": {
+    "implied": "2026-09-10",
+    "cap": "2026-12-31",
+    "p_beyond": 0.003
+   },
+   "error_30d": 33,
+   "error_7d": 64,
+   "error_90d": 32,
+   "implied_30d": "2026-10-07",
+   "realized_30d": "2026-09-04"
+  },
+  {
+   "id": "openai-s-astra-released",
+   "name": "OpenAI’s Astra released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-03",
+    "hi": "2026-09-04",
+    "status": "occurred",
+    "date": "2026-09-04",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-08-01",
+   "last_day": "2026-09-03",
+   "n_days": 34,
+   "volume": 0,
+   "volume_usdc": 2566233,
+   "first": {
+    "implied": "2026-09-26",
+    "cap": "2026-10-31",
+    "p_beyond": 0.395
+   },
+   "last": {
+    "implied": "2026-09-06",
+    "cap": "2026-10-31",
+    "p_beyond": 0.008
+   },
+   "error_30d": 13,
+   "error_7d": 16,
+   "error_90d": null,
+   "implied_30d": "2026-09-17",
+   "realized_30d": "2026-09-04"
+  },
+  {
+   "id": "next-google-gemini-flash-model-3-8-released",
+   "name": "Next Google Gemini Flash Model (3.8+) released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-09-01",
+    "hi": "2026-09-02",
+    "status": "occurred",
+    "date": "2026-09-02",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-08-17",
+   "last_day": "2026-09-01",
+   "n_days": 16,
+   "volume": 0,
+   "volume_usdc": 264178,
+   "first": {
+    "implied": "2026-09-27",
+    "cap": "2026-10-31",
+    "p_beyond": 0.245
+   },
+   "last": {
+    "implied": "2026-09-03",
+    "cap": "2026-10-31",
+    "p_beyond": 0.011
+   },
+   "error_30d": null,
+   "error_7d": 32,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-mythos-class-model-released",
+   "name": "Next Mythos-Class Model released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-08-31",
+    "hi": "2026-09-01",
+    "status": "occurred",
+    "date": "2026-09-01",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-06-10",
+   "last_day": "2026-08-31",
+   "n_days": 77,
+   "volume": 0,
+   "volume_usdc": 1663437,
+   "first": {
+    "implied": "2026-08-11",
+    "cap": "2026-09-30",
+    "p_beyond": 0.19
+   },
+   "last": {
+    "implied": "2026-09-07",
+    "cap": "2026-10-31",
+    "p_beyond": 0.04
+   },
+   "error_30d": 7,
+   "error_7d": 11,
+   "error_90d": null,
+   "implied_30d": "2026-09-08",
+   "realized_30d": "2026-09-01"
+  },
+  {
+   "id": "kash-patel-out",
+   "name": "Kash Patel out?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-31",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-03-30",
+   "last_day": "2026-08-30",
+   "n_days": 93,
+   "volume": 0,
+   "volume_usdc": 1885366,
+   "first": {
+    "implied": "2026-09-16",
+    "cap": "2026-12-31",
+    "p_beyond": 0.5
+   },
+   "last": {
+    "implied": "2026-12-18",
+    "cap": "2026-12-31",
+    "p_beyond": 0.77
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "grok-4-6-released",
+   "name": "Grok 4.6 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-08-11",
+    "hi": "2026-08-12",
+    "status": "occurred",
+    "date": "2026-08-12",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-08-10",
+   "last_day": "2026-08-11",
+   "n_days": 2,
+   "volume": 0,
+   "volume_usdc": 263092,
+   "first": {
+    "implied": "2026-08-13",
+    "cap": "2026-08-21",
+    "p_beyond": 0.125
+   },
+   "last": {
+    "implied": "2026-08-14",
+    "cap": "2026-08-21",
+    "p_beyond": 0.085
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "mike-johnson-out-as-speaker",
+   "name": "Mike Johnson out as Speaker?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-31",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2025-12-04",
+   "last_day": "2026-07-30",
+   "n_days": 122,
+   "volume": 0,
+   "volume_usdc": 124394,
+   "first": {
+    "implied": "2026-07-13",
+    "cap": "2026-12-31",
+    "p_beyond": 0.3
+   },
+   "last": {
+    "implied": "2026-11-24",
+    "cap": "2026-12-31",
+    "p_beyond": 0.7
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "new-stranger-things-episode-released",
+   "name": "New \"Stranger Things\" episode released?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-07-31",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-01-06",
+   "last_day": "2026-07-30",
+   "n_days": 91,
+   "volume": 0,
+   "volume_usdc": 31156468,
+   "first": {
+    "implied": "2026-12-10",
+    "cap": "2026-12-31",
+    "p_beyond": 0.925
+   },
+   "last": {
+    "implied": "2027-03-21",
+    "cap": "2027-03-31",
+    "p_beyond": 0.895
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "next-claude-opus-released",
+   "name": "Next Claude Opus released? (Jul 2026 – Dec 2026)",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-07-23",
+    "hi": "2026-07-24",
+    "status": "occurred",
+    "date": "2026-07-24",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-07-01",
+   "last_day": "2026-07-23",
+   "n_days": 23,
+   "volume": 0,
+   "volume_usdc": 1869741,
+   "first": {
+    "implied": "2026-10-05",
+    "cap": "2026-12-31",
+    "p_beyond": 0.427
+   },
+   "last": {
+    "implied": "2026-08-03",
+    "cap": "2026-12-31",
+    "p_beyond": 0.005
+   },
+   "error_30d": null,
+   "error_7d": 4,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gpt-5-6-released",
+   "name": "GPT-5.6 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-07-08",
+    "hi": "2026-07-09",
+    "status": "occurred",
+    "date": "2026-07-09",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-04-30",
+   "last_day": "2026-07-08",
+   "n_days": 70,
+   "volume": 0,
+   "volume_usdc": 5258605,
+   "first": {
+    "implied": "2026-06-11",
+    "cap": "2026-07-31",
+    "p_beyond": 0.175
+   },
+   "last": {
+    "implied": "2026-07-09",
+    "cap": "2026-07-31",
+    "p_beyond": 0.002
+   },
+   "error_30d": -17,
+   "error_7d": -1,
+   "error_90d": null,
+   "implied_30d": "2026-06-22",
+   "realized_30d": "2026-07-09"
+  },
+  {
+   "id": "claude-fable-5-restored-for-us-customers",
+   "name": "Claude Fable 5 restored for US customers?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-06-30",
+    "hi": "2026-07-01",
+    "status": "occurred",
+    "date": "2026-07-01",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-06-13",
+   "last_day": "2026-06-30",
+   "n_days": 17,
+   "volume": 0,
+   "volume_usdc": 5429927,
+   "first": {
+    "implied": "2026-06-22",
+    "cap": "2026-07-01",
+    "p_beyond": 0.275
+   },
+   "last": {
+    "implied": "2026-07-02",
+    "cap": "2026-12-31",
+    "p_beyond": 0.003
+   },
+   "error_30d": null,
+   "error_7d": 13,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-anthropic-release-mythos",
+   "name": "Will Anthropic release Mythos?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-06-30"
+   },
+   "first_day": null,
+   "last_day": null,
+   "n_days": 0,
+   "volume": 0,
+   "volume_usdc": 66700,
+   "first": null,
+   "last": null,
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-the-us-confirm-that-aliens-exist",
+   "name": "Will the US confirm that aliens exist?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-31",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-04-21",
+   "last_day": "2026-06-29",
+   "n_days": 70,
+   "volume": 0,
+   "volume_usdc": 81201265,
+   "first": {
+    "implied": "2026-12-02",
+    "cap": "2026-12-31",
+    "p_beyond": 0.795
+   },
+   "last": {
+    "implied": "2026-12-24",
+    "cap": "2026-12-31",
+    "p_beyond": 0.915
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "starmer-out",
+   "name": "Keir Starmer out as Prime Minister",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-06-21",
+    "hi": "2026-06-22",
+    "status": "occurred",
+    "date": "2026-06-22",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-11-05",
+   "last_day": "2026-06-21",
+   "n_days": 188,
+   "volume": 0,
+   "volume_usdc": 38226202,
+   "first": {
+    "implied": "2026-09-07",
+    "cap": "2026-12-31",
+    "p_beyond": 0.5
+   },
+   "last": {
+    "implied": "2026-06-27",
+    "cap": "2026-12-31",
+    "p_beyond": 0.011
+   },
+   "error_30d": 100,
+   "error_7d": 82,
+   "error_90d": 72,
+   "implied_30d": "2026-09-30",
+   "realized_30d": "2026-06-22"
+  },
+  {
+   "id": "spacex-ipo",
+   "name": "SpaceX IPO?",
+   "category": "ipo",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-06-11",
+    "hi": "2026-06-12",
+    "status": "occurred",
+    "date": "2026-06-12",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-01-23",
+   "last_day": "2026-06-11",
+   "n_days": 139,
+   "volume": 0,
+   "volume_usdc": 4873410,
+   "first": {
+    "implied": "2026-08-17",
+    "cap": "2026-12-31",
+    "p_beyond": 0.185
+   },
+   "last": {
+    "implied": "2026-06-13",
+    "cap": "2026-12-31",
+    "p_beyond": 0.0
+   },
+   "error_30d": 29,
+   "error_7d": 1,
+   "error_90d": 33,
+   "implied_30d": "2026-07-11",
+   "realized_30d": "2026-06-12"
+  },
+  {
+   "id": "will-the-house-pass-a-reconciliation-bill",
+   "name": "Will the House pass a reconciliation bill? (Apr 2026 – Dec 2026)",
+   "category": "policy",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-05-31",
+    "hi": "2026-06-15",
+    "status": "occurred",
+    "date": "2026-06-10",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-05-21",
+   "last_day": "2026-06-09",
+   "n_days": 20,
+   "volume": 0,
+   "volume_usdc": 64330,
+   "first": {
+    "implied": "2026-08-04",
+    "cap": "2026-09-30",
+    "p_beyond": 0.512
+   },
+   "last": {
+    "implied": "2026-06-15",
+    "cap": "2026-09-30",
+    "p_beyond": 0.017
+   },
+   "error_30d": null,
+   "error_7d": 25,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "claude-5-released",
+   "name": "Claude 5 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-05-31",
+    "hi": "2026-06-12",
+    "status": "occurred",
+    "date": "2026-06-09",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-02-04",
+   "last_day": "2026-05-30",
+   "n_days": 95,
+   "volume": 0,
+   "volume_usdc": 5150002,
+   "first": {
+    "implied": "2026-02-16",
+    "cap": "2026-03-31",
+    "p_beyond": 0.07
+   },
+   "last": {
+    "implied": "2026-08-11",
+    "cap": "2026-09-30",
+    "p_beyond": 0.31
+   },
+   "error_30d": 61,
+   "error_7d": 63,
+   "error_90d": -6,
+   "implied_30d": "2026-08-09",
+   "realized_30d": "2026-06-09"
+  },
+  {
+   "id": "will-the-senate-pass-a-reconciliation-bill-2026",
+   "name": "Will the Senate pass a reconciliation bill? (May 2026 – Jun 2026)",
+   "category": "policy",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-06-02",
+    "hi": "2026-06-05",
+    "status": "occurred",
+    "date": "2026-06-05",
+    "precision_days": 3,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-05-05",
+   "last_day": "2026-06-04",
+   "n_days": 25,
+   "volume": 0,
+   "volume_usdc": 265442,
+   "first": {
+    "implied": "2026-05-23",
+    "cap": "2026-05-31",
+    "p_beyond": 0.245
+   },
+   "last": {
+    "implied": "2026-06-10",
+    "cap": "2026-06-30",
+    "p_beyond": 0.09
+   },
+   "error_30d": -9,
+   "error_7d": 11,
+   "error_90d": null,
+   "implied_30d": "2026-05-22",
+   "realized_30d": "2026-05-31"
+  },
+  {
+   "id": "jerome-powell-departs-as-fed-chair",
+   "name": "Jerome Powell departs as Fed Chair?",
+   "category": "fed",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-05-16",
+    "hi": "2026-05-31",
+    "status": "occurred",
+    "date": "2026-05-22",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-04-21",
+   "last_day": "2026-05-15",
+   "n_days": 25,
+   "volume": 0,
+   "volume_usdc": 355576,
+   "first": {
+    "implied": "2026-05-25",
+    "cap": "2026-06-30",
+    "p_beyond": 0.135
+   },
+   "last": {
+    "implied": "2026-05-28",
+    "cap": "2026-06-30",
+    "p_beyond": 0.134
+   },
+   "error_30d": 17,
+   "error_7d": 6,
+   "error_90d": null,
+   "implied_30d": "2026-06-08",
+   "realized_30d": "2026-05-22"
+  },
+  {
+   "id": "spacex-starship-flight-test-12",
+   "name": "SpaceX Starship Flight Test 12?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-05-21",
+    "hi": "2026-05-22",
+    "status": "occurred",
+    "date": "2026-05-22",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-10-17",
+   "last_day": "2026-05-21",
+   "n_days": 123,
+   "volume": 0,
+   "volume_usdc": 1354588,
+   "first": {
+    "implied": "2025-12-29",
+    "cap": "2026-01-31",
+    "p_beyond": 0.5
+   },
+   "last": {
+    "implied": "2026-05-25",
+    "cap": "2026-06-30",
+    "p_beyond": 0.014
+   },
+   "error_30d": null,
+   "error_7d": 4,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gemini-3-2-released",
+   "name": "Gemini 3.2 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-05-18",
+    "hi": "2026-05-19",
+    "status": "occurred",
+    "date": "2026-05-19",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-04-30",
+   "last_day": "2026-05-18",
+   "n_days": 19,
+   "volume": 0,
+   "volume_usdc": 1221799,
+   "first": {
+    "implied": "2026-06-03",
+    "cap": "2026-06-30",
+    "p_beyond": 0.225
+   },
+   "last": {
+    "implied": "2026-05-19",
+    "cap": "2026-06-30",
+    "p_beyond": 0.003
+   },
+   "error_30d": null,
+   "error_7d": 1,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-drake-release-iceman",
+   "name": "Will Drake release Iceman?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-05-08",
+    "hi": "2026-05-15",
+    "status": "occurred",
+    "date": "2026-05-15",
+    "precision_days": 7,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-02-16",
+   "last_day": "2026-05-14",
+   "n_days": 44,
+   "volume": 0,
+   "volume_usdc": 748248,
+   "first": {
+    "implied": "2026-03-23",
+    "cap": "2026-04-30",
+    "p_beyond": 0.31
+   },
+   "last": {
+    "implied": "2026-05-15",
+    "cap": "2026-06-30",
+    "p_beyond": 0.002
+   },
+   "error_30d": 17,
+   "error_7d": -2,
+   "error_90d": null,
+   "implied_30d": "2026-06-01",
+   "realized_30d": "2026-05-15"
+  },
+  {
+   "id": "kevin-warsh-confirmed-as-fed-chair",
+   "name": "Kevin Warsh confirmed as Fed Chair?",
+   "category": "fed",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-05-01",
+    "hi": "2026-05-15",
+    "status": "occurred",
+    "date": "2026-05-13",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-04-21",
+   "last_day": "2026-04-30",
+   "n_days": 10,
+   "volume": 0,
+   "volume_usdc": 1358538,
+   "first": {
+    "implied": "2026-06-01",
+    "cap": "2026-06-30",
+    "p_beyond": 0.17
+   },
+   "last": {
+    "implied": "2026-05-11",
+    "cap": "2026-06-30",
+    "p_beyond": 0.016
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-trump-visit-china",
+   "name": "Will Trump visit China?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-05-12",
+    "hi": "2026-05-13",
+    "status": "occurred",
+    "date": "2026-05-13",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-03-16",
+   "last_day": "2026-05-12",
+   "n_days": 57,
+   "volume": 0,
+   "volume_usdc": 55284208,
+   "first": {
+    "implied": "2026-05-15",
+    "cap": "2026-06-30",
+    "p_beyond": 0.275
+   },
+   "last": {
+    "implied": "2026-05-14",
+    "cap": "2026-06-30",
+    "p_beyond": 0.0
+   },
+   "error_30d": 12,
+   "error_7d": 1,
+   "error_90d": null,
+   "implied_30d": "2026-05-25",
+   "realized_30d": "2026-05-13"
+  },
+  {
+   "id": "claude-4-7-released",
+   "name": "Claude 4.7 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-04-30"
+   },
+   "first_day": null,
+   "last_day": null,
+   "n_days": 0,
+   "volume": 0,
+   "volume_usdc": 103787,
+   "first": null,
+   "last": null,
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "deepseek-v4-released",
+   "name": "DeepSeek V4 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-04-15",
+    "hi": "2026-04-24",
+    "status": "occurred",
+    "date": "2026-04-24",
+    "precision_days": 9,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-02-10",
+   "last_day": "2026-04-23",
+   "n_days": 43,
+   "volume": 0,
+   "volume_usdc": 2381609,
+   "first": {
+    "implied": "2026-03-13",
+    "cap": "2026-03-31",
+    "p_beyond": 0.285
+   },
+   "last": {
+    "implied": "2026-04-29",
+    "cap": "2026-05-15",
+    "p_beyond": 0.105
+   },
+   "error_30d": null,
+   "error_7d": 4,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gpt-5-5-released",
+   "name": "GPT-5.5 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2026-04-22",
+    "hi": "2026-04-23",
+    "status": "occurred",
+    "date": "2026-04-23",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-04-09",
+   "last_day": "2026-04-22",
+   "n_days": 14,
+   "volume": 0,
+   "volume_usdc": 1554656,
+   "first": {
+    "implied": "2026-04-18",
+    "cap": "2026-04-30",
+    "p_beyond": 0.0
+   },
+   "last": {
+    "implied": "2026-04-23",
+    "cap": "2026-04-30",
+    "p_beyond": 0.043
+   },
+   "error_30d": null,
+   "error_7d": -1,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-usd-ai-launch-a-token",
+   "name": "Will USD.AI launch a token?",
+   "category": "crypto",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-04-20",
+    "hi": "2026-04-21",
+    "status": "occurred",
+    "date": "2026-04-21",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-04-04",
+   "last_day": "2026-04-20",
+   "n_days": 17,
+   "volume": 0,
+   "volume_usdc": 999925,
+   "first": {
+    "implied": "2026-04-15",
+    "cap": "2026-04-25",
+    "p_beyond": 0.022
+   },
+   "last": {
+    "implied": "2026-04-21",
+    "cap": "2026-04-30",
+    "p_beyond": 0.005
+   },
+   "error_30d": null,
+   "error_7d": 1,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "when-will-the-first-eaglet-hatch",
+   "name": "When will the first eaglet hatch?",
+   "category": "other",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2026-04-10",
+    "hi": "2026-04-11",
+    "status": "occurred",
+    "date": "2026-04-11",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-04-04",
+   "last_day": "2026-04-10",
+   "n_days": 7,
+   "volume": 0,
+   "volume_usdc": 290327,
+   "first": {
+    "implied": "2026-04-09",
+    "cap": "2026-04-16",
+    "p_beyond": 0.107
+   },
+   "last": {
+    "implied": "2026-04-12",
+    "cap": "2026-04-16",
+    "p_beyond": 0.053
+   },
+   "error_30d": null,
+   "error_7d": -2,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "nasa-artemis-ii",
+   "name": "NASA Artemis II?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-03-31",
+    "hi": "2026-04-30",
+    "status": "occurred",
+    "date": "2026-04-02",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-01-20",
+   "last_day": "2026-02-27",
+   "n_days": 39,
+   "volume": 0,
+   "volume_usdc": 933031,
+   "first": {
+    "implied": "2026-03-01",
+    "cap": "2026-03-31",
+    "p_beyond": 0.29
+   },
+   "last": {
+    "implied": "2026-04-24",
+    "cap": "2026-04-30",
+    "p_beyond": 0.65
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "pam-bondi-out-as-attorney-general",
+   "name": "Pam Bondi out as Attorney General?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-03-31",
+    "hi": "2026-04-15",
+    "status": "occurred",
+    "date": "2026-04-02",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": null,
+   "last_day": null,
+   "n_days": 0,
+   "volume": 0,
+   "volume_usdc": 394368,
+   "first": null,
+   "last": null,
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "miguel-d-az-canel-out-as-leader-of-cuba",
+   "name": "Miguel Díaz-Canel out as leader of Cuba?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-06-30",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": "2026-02-26",
+   "last_day": "2026-03-30",
+   "n_days": 33,
+   "volume": 0,
+   "volume_usdc": 2377649,
+   "first": {
+    "implied": "2026-09-21",
+    "cap": "2026-12-31",
+    "p_beyond": 0.44
+   },
+   "last": {
+    "implied": "2026-09-13",
+    "cap": "2026-12-31",
+    "p_beyond": 0.375
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-opinion-launch-a-token",
+   "name": "Will Opinion launch a token?",
+   "category": "crypto",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-03-04",
+    "hi": "2026-03-05",
+    "status": "occurred",
+    "date": "2026-03-05",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2026-01-26",
+   "last_day": "2026-03-04",
+   "n_days": 38,
+   "volume": 0,
+   "volume_usdc": 1732153,
+   "first": {
+    "implied": "2026-03-06",
+    "cap": "2026-12-31",
+    "p_beyond": 0.011
+   },
+   "last": {
+    "implied": "2026-03-18",
+    "cap": "2026-12-31",
+    "p_beyond": 0.0
+   },
+   "error_30d": 9,
+   "error_7d": 16,
+   "error_90d": null,
+   "implied_30d": "2026-03-14",
+   "realized_30d": "2026-03-05"
+  },
+  {
+   "id": "when-will-the-next-episode-of-the-uponly-podcast-be-rele",
+   "name": "When will the next episode of the UpOnly podcast be released?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-02-28",
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-02-28"
+   },
+   "first_day": "2025-10-22",
+   "last_day": "2025-12-30",
+   "n_days": 13,
+   "volume": 0,
+   "volume_usdc": 710976,
+   "first": {
+    "implied": "2025-11-24",
+    "cap": "2025-12-31",
+    "p_beyond": 0.268
+   },
+   "last": {
+    "implied": "2026-02-08",
+    "cap": "2026-02-28",
+    "p_beyond": 0.465
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "grok-4-20-released",
+   "name": "Grok 4.20 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket_buckets_2",
+    "polymarket_buckets_3"
+   ],
+   "primary_venue": "polymarket_buckets_2",
+   "outcome": {
+    "lo": "2026-02-16",
+    "hi": "2026-02-17",
+    "status": "occurred",
+    "date": "2026-02-17",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-12-29",
+   "last_day": "2026-02-16",
+   "n_days": 50,
+   "volume": 0,
+   "volume_usdc": 1652642,
+   "first": {
+    "implied": "2026-01-15",
+    "cap": "2026-01-31",
+    "p_beyond": 0.034
+   },
+   "last": {
+    "implied": "2026-02-24",
+    "cap": "2026-03-31",
+    "p_beyond": 0.027
+   },
+   "error_30d": -2,
+   "error_7d": 21,
+   "error_90d": null,
+   "implied_30d": "2026-01-29",
+   "realized_30d": "2026-01-31"
+  },
+  {
+   "id": "trump-cabinet-member-out",
+   "name": "Trump cabinet member out?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2025-12-31",
+    "hi": "2026-03-31",
+    "status": "occurred",
+    "date": "2026-02-04",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-12-09",
+   "last_day": "2026-02-03",
+   "n_days": 57,
+   "volume": 0,
+   "volume_usdc": 182953,
+   "first": {
+    "implied": "2026-05-30",
+    "cap": "2026-12-31",
+    "p_beyond": 0.33
+   },
+   "last": {
+    "implied": "2026-03-07",
+    "cap": "2026-12-31",
+    "p_beyond": 0.011
+   },
+   "error_30d": 132,
+   "error_7d": 114,
+   "error_90d": null,
+   "implied_30d": "2026-06-16",
+   "realized_30d": "2026-02-04"
+  },
+  {
+   "id": "when-will-congress-pass-the-next-funding-bill",
+   "name": "When will Congress pass the next funding bill?",
+   "category": "policy",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2026-01-31",
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-01-31"
+   },
+   "first_day": "2026-01-21",
+   "last_day": "2026-01-28",
+   "n_days": 8,
+   "volume": 0,
+   "volume_usdc": 626926,
+   "first": {
+    "implied": "2026-01-26",
+    "cap": "2026-01-31",
+    "p_beyond": 0.071
+   },
+   "last": {
+    "implied": "2026-01-31",
+    "cap": "2026-01-31",
+    "p_beyond": 0.74
+   },
+   "error_30d": null,
+   "error_7d": 0,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "trump-announces-fed-chair-nominee",
+   "name": "Trump announces Fed Chair nominee?",
+   "category": "fed",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2026-01-29",
+    "hi": "2026-01-30",
+    "status": "occurred",
+    "date": "2026-01-30",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-12-08",
+   "last_day": "2026-01-29",
+   "n_days": 53,
+   "volume": 0,
+   "volume_usdc": 2546014,
+   "first": {
+    "implied": "2026-02-21",
+    "cap": "2026-06-30",
+    "p_beyond": 0.205
+   },
+   "last": {
+    "implied": "2026-02-08",
+    "cap": "2026-06-30",
+    "p_beyond": 0.009
+   },
+   "error_30d": -6,
+   "error_7d": -1,
+   "error_90d": null,
+   "implied_30d": "2026-01-24",
+   "realized_30d": "2026-01-30"
+  },
+  {
+   "id": "tesla-launches-unsupervised-full-self-driving-fsd",
+   "name": "Tesla launches unsupervised full self driving (FSD)?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2025-12-31",
+    "hi": "2026-03-31",
+    "status": "occurred",
+    "date": "2026-01-29",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-07-21",
+   "last_day": "2025-12-30",
+   "n_days": 118,
+   "volume": 0,
+   "volume_usdc": 14992478,
+   "first": {
+    "implied": "2026-03-10",
+    "cap": "2026-06-30",
+    "p_beyond": 0.35
+   },
+   "last": {
+    "implied": "2026-04-15",
+    "cap": "2026-06-30",
+    "p_beyond": 0.355
+   },
+   "error_30d": 76,
+   "error_7d": null,
+   "error_90d": 90,
+   "implied_30d": "2026-04-15",
+   "realized_30d": "2026-01-29"
+  },
+  {
+   "id": "what-day-will-the-lighter-airdrop-be-2026",
+   "name": "Lighter airdrop date (2026 listing)",
+   "category": "crypto",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": null,
+    "hi": null,
+    "status": "not_by_cap",
+    "date": null,
+    "cap": "2026-01-10"
+   },
+   "first_day": "2025-12-29",
+   "last_day": "2026-01-05",
+   "n_days": 8,
+   "volume": 0,
+   "volume_usdc": 879722,
+   "first": {
+    "implied": "2026-01-05",
+    "cap": "2026-01-10",
+    "p_beyond": 0.098
+   },
+   "last": {
+    "implied": "2026-01-07",
+    "cap": "2026-01-10",
+    "p_beyond": 0.178
+   },
+   "error_30d": null,
+   "error_7d": -4,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "what-day-will-the-lighter-airdrop-be",
+   "name": "What day will the Lighter airdrop be?",
+   "category": "crypto",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2025-12-29",
+    "hi": "2025-12-30",
+    "status": "occurred",
+    "date": "2025-12-30",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-12-13",
+   "last_day": "2025-12-28",
+   "n_days": 16,
+   "volume": 0,
+   "volume_usdc": 26972211,
+   "first": {
+    "implied": "2025-12-25",
+    "cap": "2025-12-31",
+    "p_beyond": 0.143
+   },
+   "last": {
+    "implied": "2025-12-29",
+    "cap": "2025-12-31",
+    "p_beyond": 0.155
+   },
+   "error_30d": null,
+   "error_7d": -1,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-samsung-release-a-trifold-phone",
+   "name": "Will Samsung release a trifold phone?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2025-11-30",
+    "hi": "2025-12-31",
+    "status": "occurred",
+    "date": "2025-12-12",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-11-11",
+   "last_day": "2025-11-29",
+   "n_days": 19,
+   "volume": 0,
+   "volume_usdc": 109081,
+   "first": {
+    "implied": "2025-12-22",
+    "cap": "2026-01-31",
+    "p_beyond": 0.255
+   },
+   "last": {
+    "implied": "2025-12-24",
+    "cap": "2026-01-31",
+    "p_beyond": 0.188
+   },
+   "error_30d": 10,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": "2025-12-22",
+   "realized_30d": "2025-12-12"
+  },
+  {
+   "id": "will-openai-release-a-new-frontier-model",
+   "name": "Will OpenAI release a new frontier model?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2025-12-10",
+    "hi": "2025-12-11",
+    "status": "occurred",
+    "date": "2025-12-11",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-12-05",
+   "last_day": "2025-12-10",
+   "n_days": 6,
+   "volume": 0,
+   "volume_usdc": 12245836,
+   "first": {
+    "implied": "2025-12-10",
+    "cap": "2025-12-31",
+    "p_beyond": 0.04
+   },
+   "last": {
+    "implied": "2025-12-11",
+    "cap": "2025-12-30",
+    "p_beyond": 0.0
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "monad-airdrop",
+   "name": "Monad airdrop?",
+   "category": "crypto",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2025-11-20",
+    "hi": "2025-11-25",
+    "status": "occurred",
+    "date": "2025-11-24",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-06-26",
+   "last_day": "2025-11-23",
+   "n_days": 151,
+   "volume": 0,
+   "volume_usdc": 23963209,
+   "first": {
+    "implied": "2025-11-09",
+    "cap": "2026-06-30",
+    "p_beyond": 0.21
+   },
+   "last": {
+    "implied": "2025-11-25",
+    "cap": "2026-06-30",
+    "p_beyond": 0.001
+   },
+   "error_30d": 2,
+   "error_7d": -1,
+   "error_90d": -4,
+   "implied_30d": "2025-11-26",
+   "realized_30d": "2025-11-24"
+  },
+  {
+   "id": "when-will-trump-sign-the-epstein-disclosure-bill-into-la",
+   "name": "When will Trump sign the Epstein Disclosure Bill into Law?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2025-11-18",
+    "hi": "2025-11-19",
+    "status": "occurred",
+    "date": "2025-11-19",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-11-18",
+   "last_day": "2025-11-18",
+   "n_days": 1,
+   "volume": 0,
+   "volume_usdc": 2505841,
+   "first": {
+    "implied": "2025-11-22",
+    "cap": "2025-11-29",
+    "p_beyond": 0.09
+   },
+   "last": {
+    "implied": "2025-11-22",
+    "cap": "2025-11-29",
+    "p_beyond": 0.09
+   },
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "gemini-3-0-released",
+   "name": "Gemini 3.0 released?",
+   "category": "ai",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket_buckets",
+   "outcome": {
+    "lo": "2025-11-17",
+    "hi": "2025-11-18",
+    "status": "occurred",
+    "date": "2025-11-18",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-08-25",
+   "last_day": "2025-11-17",
+   "n_days": 37,
+   "volume": 0,
+   "volume_usdc": 29552180,
+   "first": {
+    "implied": "2025-10-09",
+    "cap": "2025-10-31",
+    "p_beyond": 0.44
+   },
+   "last": {
+    "implied": "2025-11-19",
+    "cap": "2025-11-29",
+    "p_beyond": 0.049
+   },
+   "error_30d": null,
+   "error_7d": 9,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "will-the-government-shutdown-end",
+   "name": "Will the Government shutdown end?",
+   "category": "politics",
+   "live_event": null,
+   "venues": [
+    "polymarket_buckets",
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2025-11-12",
+    "hi": "2025-11-13",
+    "status": "occurred",
+    "date": "2025-11-13",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-10-17",
+   "last_day": "2025-11-12",
+   "n_days": 27,
+   "volume": 0,
+   "volume_usdc": 42482808,
+   "first": {
+    "implied": "2025-11-19",
+    "cap": "2025-12-31",
+    "p_beyond": 0.145
+   },
+   "last": {
+    "implied": "2025-11-14",
+    "cap": "2026-01-31",
+    "p_beyond": 0.001
+   },
+   "error_30d": null,
+   "error_7d": 6,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "spacex-starship-flight-test-10",
+   "name": "SpaceX Starship Flight Test 10?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2025-08-25",
+    "hi": "2025-08-26",
+    "status": "occurred",
+    "date": "2025-08-26",
+    "precision_days": 1,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-06-26",
+   "last_day": "2025-08-14",
+   "n_days": 37,
+   "volume": 0,
+   "volume_usdc": 283318,
+   "first": {
+    "implied": "2025-08-09",
+    "cap": "2025-08-31",
+    "p_beyond": 0.49
+   },
+   "last": {
+    "implied": "2025-08-24",
+    "cap": "2025-08-31",
+    "p_beyond": 0.395
+   },
+   "error_30d": -7,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": "2025-08-19",
+   "realized_30d": "2025-08-26"
+  },
+  {
+   "id": "new-pope-announced",
+   "name": "New Pope announced?",
+   "category": "other",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2025-04-30",
+    "hi": "2025-05-09",
+    "status": "occurred",
+    "date": "2025-05-08",
+    "precision_days": 0,
+    "method": "first YES market's close"
+   },
+   "first_day": "2025-04-21",
+   "last_day": "2025-04-29",
+   "n_days": 9,
+   "volume": 0,
+   "volume_usdc": 890891,
+   "first": {
+    "implied": "2025-05-10",
+    "cap": "2025-05-31",
+    "p_beyond": 0.03
+   },
+   "last": {
+    "implied": "2025-05-09",
+    "cap": "2025-05-31",
+    "p_beyond": 0.011
+   },
+   "error_30d": null,
+   "error_7d": 1,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  },
+  {
+   "id": "fed-rate-cut",
+   "name": "Fed rate cut?",
+   "category": "fed",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2024-07-31",
+    "hi": "2024-09-18",
+    "status": "occurred",
+    "date": "2024-09-18",
+    "precision_days": 49,
+    "method": "first YES market's close"
+   },
+   "first_day": "2024-01-01",
+   "last_day": "2024-09-17",
+   "n_days": 261,
+   "volume": 0,
+   "volume_usdc": 31547316,
+   "first": {
+    "implied": "2024-03-17",
+    "cap": "2024-05-01",
+    "p_beyond": 0.165
+   },
+   "last": {
+    "implied": "2024-09-18",
+    "cap": "2024-12-18",
+    "p_beyond": 0.007
+   },
+   "error_30d": -11,
+   "error_7d": -3,
+   "error_90d": 8,
+   "implied_30d": "2024-09-07",
+   "realized_30d": "2024-09-18"
+  },
+  {
+   "id": "will-drake-release-a-new-album",
+   "name": "Will Drake release a new album?",
+   "category": "product",
+   "live_event": null,
+   "venues": [
+    "polymarket"
+   ],
+   "primary_venue": "polymarket",
+   "outcome": {
+    "lo": "2026-10-31",
+    "hi": null,
+    "status": "pending",
+    "date": null
+   },
+   "first_day": null,
+   "last_day": null,
+   "n_days": 0,
+   "volume": 0,
+   "volume_usdc": 95402,
+   "first": null,
+   "last": null,
+   "error_30d": null,
+   "error_7d": null,
+   "error_90d": null,
+   "implied_30d": null,
+   "realized_30d": null
+  }
+ ]
+}

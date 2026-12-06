@@ -20,7 +20,6 @@ export default function Home() {
   const bt = loadBacktest();
   const bt30 = bt?.horizons.find((h) => h.h === 30);
   const today = toDays(doc.today);
-  const venues = new Set(doc.events.flatMap((e) => (e.venues ?? []).map((v) => v.platform)));
 
   const rows: Row[] = doc.events.map((e) => {
     const h = e.headline ?? null;
@@ -73,11 +72,11 @@ export default function Home() {
           <h1>When will it happen?</h1>
           <p className="lede">
             Prediction markets list the same question at several deadlines: will it happen by March, by June, by December?
-            Read together, those prices give a date. Each event here shows when Kalshi and Polymarket traders expect it,
+            Read together, those prices give a date. Each event here shows when Kalshi traders expect it,
             how sure they are, and how that has moved.
           </p>
           <p className="hero-meta">
-            {doc.events.length} events · {venues.size} venues · as of {fmtDate(doc.today)} · <Link href="/methodology/">How it works</Link>
+            {doc.events.length} events · Kalshi · as of {fmtDate(doc.today)} · <Link href="/methodology/">How it works</Link>
           </p>
           {bt && bt30 && (
             <p className="hero-meta">

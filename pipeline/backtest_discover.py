@@ -15,8 +15,10 @@ pipeline/config/backtest.yaml (exclusions and the venue pairing need a human).
     from the rules text (so one-deadline-per-event series still form a ladder).
   - A Polymarket ladder is one event with >= 3 date-labelled markets
     (negRisk events are exclusive date buckets; the rest are cumulative "by" ladders).
-  - Inclusion is the live rule: on both venues with a matching definition, or
-    one ladder with more than 10 points; >= 3 points; volume >= 25,000.
+  - Inclusion is per venue. Kalshi: every Kalshi ladder (>= 3 dated markets,
+    volume >= 25,000), whether or not Polymarket lists it. Polymarket: the live
+    rule, on both venues with a matching definition or one ladder with more than
+    10 points; >= 3 points; volume >= 25,000.
   - Excluded: elections, sports, mentions, weather (by category/tag), and by
     keyword: deaths, assassinations, war/terrorism/ceasefires (and subjects bound
     up with an ongoing war), prices and financial thresholds, posts/mentions, and
@@ -646,9 +648,12 @@ def draft(kl: list[dict], pl: list[dict], live: list[dict], rv: dict | None = No
         else:
             nodes.append(l)
 
-    # 2) Everything else: cluster into events, then apply the inclusion rule.
+    # 2) Everything else: cluster into events, then apply the inclusion rule, which is per venue.
+    #    Kalshi: every Kalshi ladder (each already has >= 3 dated markets and volume >= 25k).
+    #    Polymarket: listed on both venues, or a ladder with more than 10 points (unchanged).
+    #    Kalshi-only events go after the rest, so existing ids never shift.
     clusters, used = cluster(nodes, rv["unpair"], rv["pair"])
-    dropped, edge_rows = [], []
+    dropped, edge_rows, kalshi_only = [], [], {}
     for c in clusters:
         lads = [nodes[i] for i in c]
         by_series = defaultdict(list)
@@ -657,14 +662,18 @@ def draft(kl: list[dict], pl: list[dict], live: list[dict], rv: dict | None = No
                 by_series[l["series"]].append(l)
         lads = [l for l in lads if l["platform"] == "polymarket"] + \
                [combine_kalshi(v) if len(v) > 1 else v[0] for v in by_series.values()]
+        target = groups
         if len({l["platform"] for l in lads}) < 2 and not any(len(l["markets"]) > 10 for l in lads):
-            dropped += lads
-            continue
+            if lads[0]["platform"] != "kalshi":
+                dropped += lads
+                continue
+            target = kalshi_only
         members = []
         for l in sorted(lads, key=lambda l: (l["platform"] != "kalshi", l["shape"], -len(l["markets"]))):
             members.append(("kalshi" if l["platform"] == "kalshi" else
                             "polymarket_buckets" if l["shape"] == "buckets" else "polymarket", l))
-        groups[f"cluster:{c[0]}"] = members
+        target[f"cluster:{c[0]}"] = members
+    groups.update(kalshi_only)
     for score, i, j in used:
         a, b = nodes[i], nodes[j]
         if a["platform"] != b["platform"]:
@@ -701,6 +710,8 @@ def draft(kl: list[dict], pl: list[dict], live: list[dict], rv: dict | None = No
             lv = live_by_id[gk[5:]]
             ev = {"id": lv["id"], "name": lv["name"], "category": lv.get("category"), "description": lv.get("description"),
                   "live_event": lv["id"], "primary_venue": lv["primary_venue"] if lv["primary_venue"] in venues else next(iter(venues))}
+            if lv.get("text"):  # per-venue wording, applied when the dataset is split by venue
+                ev["text"] = lv["text"]
         else:
             lads = [l for _, l in members]
             # Name from a Polymarket "by" ladder if there is one (the plainest titles), else Kalshi.
@@ -759,8 +770,9 @@ def draft(kl: list[dict], pl: list[dict], live: list[dict], rv: dict | None = No
                f"- Kalshi ladders: {len(kl)}; Polymarket ladders: {len(pl)}",
                f"- Excluded (keyword or review): {len(excluded_rows)}",
                f"- Live-board events: {sum(1 for g in groups if g.startswith('live:'))}",
-               f"- Other events (both venues, or a ladder with more than 10 points): {sum(1 for g in groups if g.startswith('cluster:'))}",
-               f"- Dropped (one venue, 10 points or fewer): {len(dropped)}",
+               f"- Other events (both venues, or a ladder with more than 10 points): {sum(1 for g in groups if g.startswith('cluster:')) - len(kalshi_only)}",
+               f"- Kalshi only, 10 points or fewer (Kalshi-only rule): {len(kalshi_only)}",
+               f"- Dropped (Polymarket only, 10 points or fewer): {len(dropped)}",
                f"- Events written: {len(events)}", "",
                "## Events", "",
                "`*` = on both venues but no ladder has more than 10 points (the match decides inclusion).", ""]
@@ -777,7 +789,7 @@ def draft(kl: list[dict], pl: list[dict], live: list[dict], rv: dict | None = No
     review += ["", "## Excluded", ""]
     review += [f"- [{why}] {l['platform']} `{l.get('series') or l.get('slug')}` {l['title']} ({l['volume']:,.0f})"
                for why, l in sorted(excluded_rows, key=lambda r: -r[1]["volume"])]
-    review += ["", "## Dropped: one venue, 10 points or fewer", ""]
+    review += ["", "## Dropped: Polymarket only, 10 points or fewer", ""]
     review += [f"- {lab(l)} {l['title']} ({l['volume']:,.0f})" for l in sorted(dropped, key=lambda l: -l["volume"])]
     return events, review
 

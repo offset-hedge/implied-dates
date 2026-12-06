@@ -5,7 +5,7 @@ import Miss from "@/components/Miss";
 import HistoryChart, { type HistPoint } from "@/components/HistoryChart";
 import { horizonLabel, outcomeText } from "@/lib/backtest";
 import { CATEGORY_LABEL } from "@/lib/categories";
-import { loadBacktest, loadBacktestEvent } from "@/lib/data";
+import { loadBacktest, loadBacktestEvent, loadCurrent } from "@/lib/data";
 import { fmtDate, fmtVolume, pct, quantileText, toDays, venueColor, venueLabel } from "@/lib/format";
 import type { BacktestRow } from "@/lib/types";
 
@@ -59,7 +59,7 @@ export default async function BacktestEventPage({ params }: { params: Promise<{ 
           <div className="hero">{o.status === "occurred" ? fmtDate(o.date) : o.status === "not_by_cap" ? fmtDate(o.cap) : o.status === "pending" ? "Still open" : "Venues disagree"}</div>
           <div className="hero-sub">
             {o.status === "occurred" && (
-              <>Between {o.lo ? fmtDate(addDay(o.lo)) : "the start"} and {fmtDate(o.hi)} by the venues&apos; settlements
+              <>Between {o.lo ? fmtDate(addDay(o.lo)) : "the start"} and {fmtDate(o.hi)} by Kalshi&apos;s settlements
                 {o.method ? <> · dated by the {o.method}</> : null}{o.reviewed ? " (reviewed)" : ""}.</>
             )}
             {o.status === "not_by_cap" && <>Every market in the ladder settled NO.</>}
@@ -73,7 +73,7 @@ export default async function BacktestEventPage({ params }: { params: Promise<{ 
             <div><dt>Miss, 30 days out</dt><dd><Miss days={summary.error_30d} /></dd></div>
           </dl>
         </div>
-        {e.live_event && (
+        {e.live_event && loadCurrent().events.some((x) => x.id === e.live_event) && (
           <p className="note">This event is on the live board: <Link href={`/e/${e.live_event}/`}>see today&apos;s date</Link>.</p>
         )}
       </div>

@@ -1,6 +1,7 @@
 """Integration tests: replay recorded API responses (2026-12-05) through the
 whole pipeline. Offline client -> any unrecorded request raises, so these
-tests can never touch the network."""
+tests can never touch the network. `run` returns the Kalshi dataset;
+`run_all` returns {platform: dataset}."""
 import json
 import shutil
 from datetime import date, datetime, timezone
@@ -8,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from pipeline import build
+from pipeline import build, platforms
 from pipeline.http import Client, FetchError
 
 FIX = Path(__file__).parent / "fixtures"
@@ -17,9 +18,13 @@ TODAY = date(2026, 12, 5)
 NOW = datetime(2026, 12, 5, 23, 0, tzinfo=timezone.utc)
 
 
-def run(tmp_path, fixtures=FIX / "recorded", today=TODAY, now=NOW):
+def run_all(tmp_path, fixtures=FIX / "recorded", today=TODAY, now=NOW):
     client = Client(cache_dir=fixtures, offline=True)
     return build.run(CONFIG, tmp_path / "data", tmp_path / "out", client, today, now)
+
+
+def run(tmp_path, **kw):
+    return run_all(tmp_path, **kw)["kalshi"]
 
 
 def by_id(doc):
@@ -44,18 +49,45 @@ def test_full_build_from_fixtures(tmp_path):
     assert h["implied_date"] == "2027-07-31"
     assert h["median_date"] == "2027-09-27"
     assert h["p_beyond_cap"] == pytest.approx(0.495)
-    # every ladder point carries provenance
+    # every ladder point carries provenance, and the Kalshi dataset holds Kalshi only
     for p in oa["ladder_points"]:
-        assert p["source_url"].startswith(("https://kalshi.com/", "https://polymarket.com/"))
+        assert p["source_url"].startswith("https://kalshi.com/")
         assert p["price_method"] in ("midpoint", "last_trade")
         assert p["deadline"] > TODAY.isoformat()
-    # cross-venue comparison uses the earlier cap (Polymarket's 2027-06-30)
-    assert oa["cross_venue"]["common_cap"] == "2027-06-30"
-    assert set(oa["cross_venue"]["venues"]) == {"kalshi", "polymarket"}
+    assert [v["key"] for v in oa["venues"]] == ["kalshi"] and oa["cross_venue"] is None
+
+
+def test_each_venue_gets_its_own_dataset(tmp_path):
+    docs = run_all(tmp_path)
+    assert set(docs) == {"kalshi", "polymarket"}
+    for plat, doc in docs.items():
+        assert doc["platform"] == plat
+        for e in doc["events"]:
+            assert {v["platform"] for v in e["venues"]} == {plat}, (plat, e["id"])
+            assert e["headline"]["platform"] == plat
+    # the same event, read from Polymarket's ladder alone (its cap is 2027-06-30)
+    pm = by_id(docs["polymarket"])["openai-ipo"]
+    assert pm["headline_venue"] == "polymarket" and pm["headline"]["cap_date"] == "2027-06-30"
+    assert pm["cross_venue"] is None  # venues are never compared with each other
+    assert (tmp_path / "data" / "polymarket" / "current.json").exists()
+    hist = json.loads((tmp_path / "data" / "polymarket" / "history" / "openai-ipo.json").read_text())
+    assert hist[0]["venue"] == "polymarket" and all(p["venue"] == "polymarket" for p in hist[0]["points"])
+    k = json.loads((tmp_path / "data" / "history" / "openai-ipo.json").read_text())
+    assert all(p["venue"] == "kalshi" for p in k[0]["points"])
+
+
+def test_per_venue_text_overrides(tmp_path):
+    ev = {"id": "x", "description": "both", "notes": "Kalshi and Polymarket differ", "primary_venue": "polymarket",
+          "text": {"kalshi": {"notes": None}}, "venues": {"polymarket": {"platform": "polymarket"}, "kalshi": {"platform": "kalshi"}}}
+    k = platforms.for_platform(ev, "kalshi")
+    assert k["primary_venue"] == "kalshi" and list(k["venues"]) == ["kalshi"] and k["notes"] is None and "text" not in k
+    p = platforms.for_platform(ev, "polymarket")
+    assert p["notes"] == "Kalshi and Polymarket differ" and list(p["venues"]) == ["polymarket"]
+    assert platforms.for_platform({**ev, "venues": {"kalshi": {"platform": "kalshi"}}}, "polymarket") is None
 
 
 def test_bucket_ladder_from_fixtures(tmp_path):
-    pc = by_id(run(tmp_path))["gta6-pc"]
+    pc = by_id(run_all(tmp_path)["polymarket"])["gta6-pc"]
     buckets = next(v for v in pc["venues"] if v["key"] == "polymarket_buckets")
     assert buckets["shape"] == "buckets"
     curve = [b for _, b in buckets["curve"]]

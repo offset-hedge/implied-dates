@@ -262,6 +262,19 @@ def test_cluster_matches_same_question_and_keeps_different_ones_apart():
     assert groups == {("KXA",), ("kash-out",)}
 
 
+def test_inclusion_is_per_venue():
+    """Kalshi: every Kalshi ladder, listed elsewhere or not. Polymarket: on both venues, or > 10 points."""
+    ds = [D(2026, 3, 31), D(2026, 6, 30), D(2026, 9, 30)]
+    k = _lad("kalshi", "KXA", "Will Kash Patel be out as FBI Director before Oct 1, 2026?", ds, ["no", "no", None])
+    p = _lad("polymarket", "kash-out", "Kash Patel out by...?", ds, ["no", "no", None])
+    k_only = _lad("kalshi", "KXSOLO", "Will Pluto be reclassified as a planet before Oct 1, 2026?", ds, ["no", None, None])
+    p_only = _lad("polymarket", "pm-solo", "Will Ceres be reclassified as a planet by...?", ds, ["no", None, None])
+    fillers = [_lad("polymarket", f"x{i}", f"Filler question number {i} by...?", ds, [None] * 3) for i in range(40)]
+    events, _ = bd.draft([k, k_only], [p, p_only] + fillers, [])
+    venues = {tuple(sorted(v.get("series") or v.get("event_slug") for v in e["venues"].values())) for e in events}
+    assert venues == {("KXA", "kash-out"), ("KXSOLO",)}
+
+
 def test_bucket_brackets():
     ds = [D(2026, 6, 30), D(2026, 7, 31), D(2026, 8, 31)]
     b = _lad("polymarket", "b", "X released in what month?", ds, ["no", "yes", "no"], shape="buckets")

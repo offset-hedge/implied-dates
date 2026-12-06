@@ -1,16 +1,20 @@
 # implied-dates
 
 The **market-implied date** of upcoming events (an IPO, a product release, the
-next Fed cut), computed once a day from Kalshi and Polymarket *timing ladders*,
-the sets of "X by date?" markets that together say when something happens, plus a
-**backtest** of how well those dates called past events since 2024. A research and
-analysis site: no trading, accounts or money.
+next Fed cut), computed once a day from Kalshi *timing ladders*, the sets of
+"X by date?" markets that together say when something happens, plus a **backtest**
+of how well those dates called past events since 2024. A research and analysis
+site: no trading, accounts or money.
+
+The data is split by venue. `data/` is Kalshi only, and it is all the site reads.
+Polymarket's ladders for the same events are still collected daily, but into a
+separate dataset, `data/polymarket/`, which nothing on the site uses.
 
 **Site:** https://offset-hedge.github.io/implied-dates/ · **How it works:** [METHODOLOGY.md](METHODOLOGY.md)
 
 > Not investment advice. Not affiliated with Kalshi or Polymarket. Data may be
 > delayed or wrong. Prices come from each venue's public API and remain subject
-> to their terms.
+> to its terms.
 
 ## Layout
 
@@ -31,14 +35,16 @@ pipeline/                 Python 3.11+ (stdlib HTTP + PyYAML)
   backtest_discover.py    sweep both venues for past ladders, write backtest.yaml (by hand)
   history.py              daily price history (Kalshi candles, Polymarket prices-history)
   backtest.py             rebuild each day's implied date, score it, backfill live history
+  platforms.py            the split by venue: which ladders and text go into which dataset
   tests/                  pytest; recorded fixtures, never touches the network
-data/
-  current.json            latest snapshot, every event
+data/                     Kalshi only (the site reads this)
+  current.json            latest snapshot, every event with a Kalshi ladder
   history/<event_id>.json append-only, one record per day
   backtest/index.json     backtest summary: scores by horizon, calibration, every event
   backtest/events/<id>.json  one event's rebuilt daily series, outcome and scores
+  polymarket/             Polymarket only, same layout (current.json, history/, backtest/); not shown
 out/
-  daily_post.md           movers digest with draft sentences (review before posting)
+  daily_post.md           movers digest of the Kalshi dataset (review before posting)
   checkpoint1_ladders.md  event review document (2026-12-05)
 web/                      Next.js static site (GitHub Pages)
 scripts/daily.sh          local daily runner (pipeline -> tests -> local commit)
@@ -68,8 +74,9 @@ cd web && npm install
 ```
 
 This fetches every ladder in `pipeline/config/events.yaml` (about 350 GET requests,
-throttled), then writes `data/current.json`, appends today's record to
-`data/history/`, and writes `out/daily_post.md`. Today's responses are cached in
+throttled). It writes each venue's dataset from its own ladders: Kalshi to
+`data/current.json` and `data/history/`, Polymarket to the same files under
+`data/polymarket/`. Then it writes `out/daily_post.md` from the Kalshi dataset. Today's responses are cached in
 `.cache/<date>/`, so a same-day rerun makes no new requests and replaces only
 today's history record. If a venue can't be reached, that ladder keeps the previous
 data and the event is flagged `stale` and `fetch_failed`. The run still succeeds.
@@ -79,15 +86,19 @@ Useful flags: `--today YYYY-MM-DD`, `--now <ISO time>`, `--no-cache`,
 
 ## Backtest
 
-Run by hand, not by the daily job (one-time sweeps, all cached under `.cache/backtest/`):
+Run by hand, not by the daily job (one-time sweeps, all cached under `.cache/backtest/`). Discovery
+sweeps both venues. Inclusion is per venue: Kalshi's backtest takes every Kalshi ladder (≥ 3 dated
+markets, volume ≥ 25,000) whether or not Polymarket lists it; Polymarket's keeps the live rule
+below. `build` and `backfill` then run once per venue, each on its own ladders and settlements
+(`--platform kalshi` for one):
 
 ```bash
 .venv/bin/python -m pipeline.backtest_discover sweep     # ~6-8k throttled requests the first time
 .venv/bin/python -m pipeline.backtest_discover draft     # -> config/backtest.yaml + out/backtest/review.md
 # read out/backtest/review.md; fix anything in config/backtest_review.yaml and re-run draft
 .venv/bin/python -m pipeline.backtest fetch              # one history request per market (cached)
-.venv/bin/python -m pipeline.backtest build              # -> data/backtest/
-.venv/bin/python -m pipeline.backtest backfill           # rebuilt days before the first live run -> data/history/
+.venv/bin/python -m pipeline.backtest build              # -> data/backtest/ and data/polymarket/backtest/
+.venv/bin/python -m pipeline.backtest backfill           # rebuilt days before the first live run -> each history/
 ```
 
 See METHODOLOGY.md §10.
@@ -153,8 +164,10 @@ machine (it never pushes), if you ever want to run without GitHub.
    end-of-day dates: "Before Jan 1, 2027" is 2026-12-31. If a venue later edits its rules,
    the daily build flags `deadline_mismatch`.
 
-Current inclusion rule: listed on both venues with a matching definition, or one ladder
-with more than 10 future points. On top of that: at least 3 usable future points,
+Current inclusion rule for the live list: listed on both venues with a matching definition, or one ladder
+with more than 10 future points (the Kalshi backtest is wider; see above). An event appears in each venue's dataset that has a ladder
+for it (19 in Kalshi's, 17 in Polymarket's). Per-venue wording goes under `text:` in
+`events.yaml`, so neither dataset's descriptions or notes mention the other venue. On top of that: at least 3 usable future points,
 headline-ladder volume of at least 25,000, and B(cap) ≥ 0.10. See METHODOLOGY.md.
 
 ## Requests, privacy, secrets

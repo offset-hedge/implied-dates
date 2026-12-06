@@ -3,8 +3,12 @@ price history, with the same math as the daily build, and score it against
 what actually happened.
 
   python -m pipeline.backtest fetch      download daily price histories (cached under .cache/backtest/hist)
-  python -m pipeline.backtest build      reconstruct, score, write data/backtest/
-  python -m pipeline.backtest backfill   add reconstructed days before the first live run to data/history/<id>.json
+  python -m pipeline.backtest build      reconstruct, score, write each venue's backtest/
+  python -m pipeline.backtest backfill   add reconstructed days before the first live run to each venue's history/
+
+Each venue is backtested on its own ladders only, outcomes included (see
+pipeline/platforms.py): Kalshi to data/backtest/, Polymarket to
+data/polymarket/backtest/. `--platform` limits a run to one venue.
 
 The event list is pipeline/config/backtest.yaml (drafted by
 `python -m pipeline.backtest_discover`, then reviewed by hand). Each market
@@ -33,7 +37,7 @@ from pathlib import Path
 
 import yaml
 
-from . import history as H
+from . import history as H, platforms
 from .http import Client, FetchError
 from .implied import compute
 from .ladder import Quote, build_curve
@@ -491,6 +495,7 @@ def build(events: list[dict], client: Client, today: date, out_dir: Path, cutoff
     summary = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "today": today.isoformat(), "methodology_version": METHODOLOGY_VERSION, "start": START.isoformat(),
+        "platforms": sorted({lad["platform"] for ev in events for lad in ev["venues"].values()}),
         "rules": {"min_points": MIN_POINTS, "min_p_by_cap": MIN_P_BY_CAP, "horizons": HORIZONS,
                   "calibration_stride_days": CAL_STRIDE, "max_carry_days": MAX_CARRY, "settle_lag_days": SETTLE_LAG_DAYS},
         "counts": {
@@ -512,14 +517,15 @@ def build(events: list[dict], client: Client, today: date, out_dir: Path, cutoff
 
 # --- backfill the live events' history ----------------------------------------
 
-def backfill(events: list[dict], data_dir: Path, bt_dir: Path) -> list[str]:
-    """Prepend reconstructed headline days to data/history/<live id>.json for
+def backfill(events: list[dict], data_dir: Path, bt_dir: Path, live_ids: set[str] | None = None) -> list[str]:
+    """Prepend reconstructed headline days to <data_dir>/history/<live id>.json for
     days before its first live run. Rows are marked `backfill: true`, carry
-    no per-point detail, and never overwrite a live row."""
+    no per-point detail, and never overwrite a live row. `live_ids`: the live
+    events in this venue's dataset (others are skipped)."""
     done = []
     for ev in events:
         live = ev.get("live_event")
-        if not live:
+        if not live or (live_ids is not None and live not in live_ids):
             continue
         doc = json.loads((bt_dir / "events" / f"{ev['id']}.json").read_text())
         hpath = data_dir / "history" / f"{live}.json"
@@ -535,6 +541,7 @@ def backfill(events: list[dict], data_dir: Path, bt_dir: Path) -> list[str]:
                         "median_date": r["median_date"], "p25_date": r["p25_date"], "p75_date": r["p75_date"],
                         "p_beyond_cap": r["p_beyond_cap"], "cap_date": r["cap_date"], "n_points": r["n_points"],
                         "flags": ["backfill"], "backfill": True})
+        hpath.parent.mkdir(parents=True, exist_ok=True)
         hpath.write_text(json.dumps(new + live_rows, indent=1, ensure_ascii=False) + "\n")
         done.append(f"{live}: {len(new)} backfilled days before {first_live}")
     return done
@@ -550,15 +557,21 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--data-dir", type=Path, default=ROOT / "data")
     ap.add_argument("--offline", action="store_true", help="use cached histories only")
     ap.add_argument("--only", nargs="*", help="event ids")
+    ap.add_argument("--platform", choices=platforms.PLATFORMS, help="one venue only (default: each in turn)")
     args = ap.parse_args(argv)
     today = args.today or datetime.now(timezone.utc).date()
     events = load_config(args.config)
     if args.only:
         events = [e for e in events if e["id"] in set(args.only)]
-    bt_dir = args.data_dir / "backtest"
+    plats = [args.platform] if args.platform else list(platforms.PLATFORMS)
     if args.cmd == "backfill":
-        for line in backfill(events, args.data_dir, bt_dir):
-            print(line)
+        live = yaml.safe_load((ROOT / "pipeline" / "config" / "events.yaml").read_text())
+        for plat in plats:
+            evs = [e for e in (platforms.for_platform(ev, plat) for ev in events) if e]
+            ids = {e["id"] for e in (platforms.for_platform(ev, plat) for ev in live) if e}
+            d = platforms.data_dir(args.data_dir, plat)
+            for line in backfill(evs, d, d / "backtest", ids):
+                print(f"{plat}: {line}")
         return 0
     client = Client(cache_dir=CACHE, min_interval=0.4, offline=args.offline)
     open_client = Client(cache_dir=CACHE.parent / "hist-open" / today.isoformat(), min_interval=0.4, offline=args.offline)
@@ -577,7 +590,15 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"{i}/{len(events)} events, {client.requests_made + open_client.requests_made} requests", file=sys.stderr, flush=True)
         print(f"fetched {len(events)} events, {client.requests_made + open_client.requests_made} requests, {n_bad} problems")
         return 0
-    res = build(events, client, today, bt_dir, cutoff, open_client)
+    for plat in plats:
+        evs = [e for e in (platforms.for_platform(ev, plat) for ev in events) if e]
+        print(f"== {plat}: {len(evs)} events")
+        report(build(evs, client, today, platforms.data_dir(args.data_dir, plat) / "backtest", cutoff, open_client))
+    print(f"{client.requests_made + open_client.requests_made} HTTP requests", file=sys.stderr)
+    return 0
+
+
+def report(res: dict) -> None:
     s = res["summary"]
     print(json.dumps(s["counts"]))
     for h in s["horizons"]:
@@ -590,8 +611,6 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  {b['lo']:.1f}-{b['hi']:.1f}: n={b['n']:>5} forecast={b['mean_forecast']:.3f} observed={b['observed']:.3f}")
     for p in res["problems"]:
         print("WARN", p, file=sys.stderr)
-    print(f"{client.requests_made + open_client.requests_made} HTTP requests", file=sys.stderr)
-    return 0
 
 
 if __name__ == "__main__":

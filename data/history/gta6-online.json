@@ -1221,30 +1221,6 @@
     "p": 0.825,
     "b": 0.825,
     "method": "midpoint"
-   },
-   {
-    "venue": "polymarket",
-    "market_id": "6919933",
-    "deadline": "2026-12-31",
-    "p": 0.0365,
-    "b": 0.0365,
-    "method": "midpoint"
-   },
-   {
-    "venue": "polymarket",
-    "market_id": "7003889",
-    "deadline": "2027-03-31",
-    "p": 0.245,
-    "b": 0.245,
-    "method": "midpoint"
-   },
-   {
-    "venue": "polymarket",
-    "market_id": "6919935",
-    "deadline": "2027-06-30",
-    "p": 0.5,
-    "b": 0.5,
-    "method": "midpoint"
    }
   ]
  }

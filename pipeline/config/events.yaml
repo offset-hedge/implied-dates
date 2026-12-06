@@ -18,6 +18,10 @@
 # future points. Then, as before: >= 3 usable future points, headline ladder
 # volume >= 25,000 (contracts or USDC), and B(cap) >= 0.10.
 #
+# The site shows Kalshi only; Polymarket ladders feed a separate dataset
+# (data/polymarket/; see pipeline/platforms.py). `text: {kalshi: ..., polymarket: ...}`
+# overrides description/notes in that venue's dataset, so neither mentions the other.
+#
 # `primary_venue` supplies the headline number. Default rule used when
 # drafting: the venue with the most usable future points, ties -> volume.
 
@@ -29,6 +33,14 @@
   notes: 'Venues define the event slightly differently: Kalshi resolves when the S-1 is declared effective, the
     IPO is priced, or a ticker is assigned (typically 0-2 days before first trade); Polymarket resolves on the first
     sale of stock to the public. Treated as the same event; expect Kalshi to lead by a day or so.'
+  text:
+    kalshi:
+      description: Date OpenAI completes its IPO (S-1 declared effective, IPO priced, or ticker assigned)
+      notes: Kalshi resolves when the S-1 is declared effective, the IPO is priced, or a ticker is assigned, typically
+        0-2 days before the first trade.
+    polymarket:
+      description: Date OpenAI completes its IPO (first sale of stock to the public)
+      notes: Polymarket resolves on the first sale of stock to the public.
   venues:
     kalshi:
       platform: kalshi
@@ -137,6 +149,14 @@
   notes: FOMC decisions only happen at scheduled meetings, so the true distribution is lumpy; the linear CDF between
     ladder points spreads mass across days with no meeting. Polymarket deadlines are the last day of each scheduled
     FOMC meeting (from its rules text). Kalshi deadlines are calendar half-years.
+  text:
+    kalshi:
+      notes: FOMC decisions only happen at scheduled meetings, so the true distribution is lumpy; the linear CDF between
+        ladder points spreads mass across days with no meeting. Kalshi's deadlines are calendar half-years.
+    polymarket:
+      notes: FOMC decisions only happen at scheduled meetings, so the true distribution is lumpy; the linear CDF between
+        ladder points spreads mass across days with no meeting. Polymarket deadlines are the last day of each scheduled
+        FOMC meeting (from its rules text).
   venues:
     kalshi:
       platform: kalshi
@@ -228,6 +248,12 @@
   category: product
   notes: polymarket_buckets is Polymarket's exclusive 'which month' market (Before Jan / Jan / Feb / Mar / After
     Mar 2027) - kept as a cross-check on the cumulative ladders.
+  text:
+    kalshi:
+      notes: null
+    polymarket:
+      notes: polymarket_buckets is Polymarket's exclusive 'which month' market (Before Jan / Jan / Feb / Mar / After
+        Mar 2027) - kept as a cross-check on the cumulative ladder.
   venues:
     kalshi:
       platform: kalshi
@@ -316,6 +342,13 @@
     No after the Sept 2026 iPhone 18 Pro launch. Polymarket''s ''Base iPhone 18'' ladder states the same scope explicitly
     (excludes Pro, Pro Max, 18e, Air, foldable). Release = available for purchase and delivery/pickup in the US.
     Polymarket ladder is thin (~$6k).'
+  text:
+    kalshi:
+      notes: 'Kalshi''s ''iPhone 18'' ladder is in practice the base model: its ''Before Oct 1, 2026'' market settled
+        No after the Sept 2026 iPhone 18 Pro launch. Release = available for purchase and delivery/pickup in the US.'
+    polymarket:
+      notes: Polymarket's 'Base iPhone 18' ladder states its scope explicitly (excludes Pro, Pro Max, 18e, Air, foldable).
+        Release = available for purchase and delivery/pickup in the US. The ladder is thin (~$6k).
   venues:
     kalshi:
       platform: kalshi
@@ -355,6 +388,11 @@
   category: product
   notes: Kalshi markets are 'before Dec 31' style, so their deadlines fall one day before Polymarket's 'by Dec 31'
     deadlines.
+  text:
+    kalshi:
+      notes: 'Kalshi markets are ''before Dec 31'' style: each deadline is the end of the day before the date named.'
+    polymarket:
+      notes: 'Polymarket markets are ''by Dec 31'' style: each deadline is the date named.'
   venues:
     kalshi:
       platform: kalshi
@@ -509,6 +547,13 @@
   notes: Liftoff of Starship flight test 16. Kalshi uses the launch site's local date and 'before X' deadlines (one
     day earlier than Polymarket's 'by X'). Polymarket's event also lists outcome markets (booster explodes, splashdown,
     chopsticks catches); those are not timing markets and are excluded.
+  text:
+    kalshi:
+      notes: Liftoff of Starship flight test 16. Kalshi uses the launch site's local date and 'before X' deadlines
+        (each ends the day before X).
+    polymarket:
+      notes: Liftoff of Starship flight test 16. Polymarket's event also lists outcome markets (booster explodes,
+        splashdown, chopsticks catches); those are not timing markets and are excluded.
   venues:
     kalshi:
       platform: kalshi
@@ -554,6 +599,12 @@
   category: product
   notes: Both venues require a model named Claude Opus with version 5.6 or higher to be publicly available. Polymarket
     is primary (12 points vs Kalshi's 4); Kalshi's ladder is thin (~20k contracts) and uses 'before X' deadlines.
+  text:
+    kalshi:
+      notes: Requires a model named Claude Opus with version 5.6 or higher to be publicly available. The ladder is
+        thin (~20k contracts, 4 points) and uses 'before X' deadlines.
+    polymarket:
+      notes: Requires a model named Claude Opus with version 5.6 or higher to be publicly available (12 points).
   venues:
     polymarket:
       platform: polymarket
@@ -620,6 +671,12 @@
   category: product
   notes: Both venues require a GPT Astra model versioned 6.3 or higher to be publicly available. Kalshi's ladder
     is not monotone as quoted (the isotonic fix applies); Polymarket's is thin (~$15k).
+  text:
+    kalshi:
+      notes: Requires a GPT Astra model versioned 6.3 or higher to be publicly available. The ladder is not monotone
+        as quoted (the isotonic fix applies).
+    polymarket:
+      notes: Requires a GPT Astra model versioned 6.3 or higher to be publicly available. The ladder is thin (~$15k).
   venues:
     kalshi:
       platform: kalshi
@@ -804,6 +861,11 @@
   notes: 'Both venues: verifiable prime factors of the RSA-2048 challenge number publicly released. Polymarket is
     primary (6 points, ~$1.2M); Kalshi''s ladder runs to 2034, so the cross-venue comparison uses Polymarket''s
     2028-12-31 cap.'
+  text:
+    kalshi:
+      notes: Verifiable prime factors of the RSA-2048 challenge number publicly released. The ladder runs to 2034.
+    polymarket:
+      notes: Verifiable prime factors of the RSA-2048 challenge number publicly released (6 points, ~$1.2M, to 2028-12-31).
   venues:
     polymarket:
       platform: polymarket
@@ -855,6 +917,12 @@
   category: tech
   notes: 'Both venues: a polynomial-time classical (non-quantum) factoring algorithm is publicly found. Kalshi is
     primary (5 points); its ladder runs to 2034.'
+  text:
+    kalshi:
+      notes: A polynomial-time classical (non-quantum) factoring algorithm is publicly found. The ladder has 5 points
+        and runs to 2034.
+    polymarket:
+      notes: A polynomial-time classical (non-quantum) factoring algorithm is publicly found.
   venues:
     kalshi:
       platform: kalshi
@@ -897,6 +965,12 @@
   category: tech
   notes: 'Both venues: verifiable prime factors of the RSA-1024 challenge number publicly released. Polymarket is
     primary (Kalshi''s ladder has ~6k contracts, two points with zero volume, and runs to 2031).'
+  text:
+    kalshi:
+      notes: Verifiable prime factors of the RSA-1024 challenge number publicly released. The ladder is thin (~6k
+        contracts, two points with zero volume) and runs to 2031.
+    polymarket:
+      notes: Verifiable prime factors of the RSA-1024 challenge number publicly released.
   venues:
     polymarket:
       platform: polymarket
@@ -944,6 +1018,14 @@
   notes: 'Both venues: the House passes at least one article of impeachment against President Trump; Senate trial,
     conviction or removal not needed. Kalshi also requires that he still holds office when it passes. Kalshi is
     primary (10 points). Both ladders jump in early 2027, when the new Congress is seated.'
+  text:
+    kalshi:
+      notes: The House passes at least one article of impeachment against President Trump, and he still holds office
+        when it passes; Senate trial, conviction or removal not needed. The ladder (10 points) jumps in early 2027,
+        when the new Congress is seated.
+    polymarket:
+      notes: The House passes at least one article of impeachment against President Trump; Senate trial, conviction
+        or removal not needed. The ladder jumps in early 2027, when the new Congress is seated.
   venues:
     kalshi:
       platform: kalshi
@@ -1002,6 +1084,13 @@
   notes: 'Both venues: the House adopts at least one article of impeachment against Pete Hegseth. Difference: Polymarket
     resolves No at once if he permanently leaves office first; Kalshi''s rules don''t say. Kalshi is primary (5
     points).'
+  text:
+    kalshi:
+      notes: The House adopts at least one article of impeachment against Pete Hegseth. Kalshi's rules don't say what
+        happens if he leaves office first.
+    polymarket:
+      notes: The House adopts at least one article of impeachment against Pete Hegseth. Polymarket resolves No at
+        once if he permanently leaves office first.
   venues:
     kalshi:
       platform: kalshi
@@ -1045,6 +1134,13 @@
   notes: 'Both venues: Trump and Kim Jong Un are physically together and directly interact (handshake, conversation);
     calls, letters, intermediaries or mere co-attendance don''t count. Kalshi is primary (4 points); its later points
     are thin (under 4k contracts).'
+  text:
+    kalshi:
+      notes: Trump and Kim Jong Un are physically together and directly interact (handshake, conversation); calls,
+        letters, intermediaries or mere co-attendance don't count. The later points are thin (under 4k contracts).
+    polymarket:
+      notes: Trump and Kim Jong Un are physically together and directly interact (handshake, conversation); calls,
+        letters, intermediaries or mere co-attendance don't count.
   venues:
     kalshi:
       platform: kalshi

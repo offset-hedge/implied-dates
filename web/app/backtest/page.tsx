@@ -9,7 +9,7 @@ import { fmtDate, pct } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Backtest",
-  description: "How well did Kalshi and Polymarket timing ladders predict when things happened? Every relevant event since 2024, rebuilt day by day.",
+  description: "How well did Kalshi timing ladders predict when things happened? Every relevant event since 2024, rebuilt day by day.",
 };
 
 const MIN_CHART_N = 5; // a horizon with fewer scored events is too noisy to draw as part of the line
@@ -39,7 +39,7 @@ export default function BacktestPage() {
         <h1>How good were the dates?</h1>
         <p className="lede">
           Every timing ladder since {fmtDate(bt.start).replace(/^Jan 1, /, "")} that meets this site&apos;s rules, rebuilt one day at a time
-          from Kalshi and Polymarket price history with the same math as the live page, then checked against what actually happened.
+          from Kalshi price history with the same math as the live page, then checked against what actually happened.
         </p>
       </header>
 
@@ -128,22 +128,21 @@ export default function BacktestPage() {
         <h2 id="how">How the backtest works</h2>
         <ul>
           <li>
-            <strong>Events.</strong> Kalshi series and Polymarket events since {fmtDate(bt.start)} with at least {bt.rules.min_points} dated markets,
-            volume of at least 25,000, and either both venues listing the same event or one ladder with more than 10 dates. Elections, sports,
+            <strong>Events.</strong> Every Kalshi ladder since {fmtDate(bt.start)} with at least {bt.rules.min_points} dated markets and volume of at
+            least 25,000. Only Kalshi&apos;s ladders, prices and settlements are used. Elections, sports,
             mentions, weather, reality-show eliminations, prices and thresholds, deaths, and war-related events are left out (the same rules as the live list).
           </li>
           <li>
             <strong>Daily prices.</strong> Kalshi&apos;s daily candles give the closing bid, ask and last trade, so each day uses the live rule (midpoint if
-            the spread is $0.10 or less, else the last trade). Polymarket&apos;s history has one price per day and is used as a last trade. A missing day
-            carries the last price for up to {bt.rules.max_carry_days.kalshi} (Kalshi) or {bt.rules.max_carry_days.polymarket} (Polymarket) days.
+            the spread is $0.10 or less, else the last trade). A missing day carries the last price for up to {bt.rules.max_carry_days.kalshi} days.
           </li>
           <li>
             <strong>Same math.</strong> Each day&apos;s prices go through the live pipeline: expired deadlines dropped, buckets normalized, the monotonicity
             fix, then the capped implied date, median and quartiles.
           </li>
           <li>
-            <strong>Outcomes come from the venues.</strong> The event happened between the last deadline that settled NO and the first that settled YES.
-            The date is the day the first YES market closed (venues close a market when it happens), moved to the day it was first quoted at
+            <strong>Outcomes come from Kalshi&apos;s settlements.</strong> The event happened between the last deadline that settled NO and the first that settled YES.
+            The date is the day the first YES market closed (Kalshi closes a market when it happens), moved to the day it was first quoted at
             99¢ or more if that was at most {bt.rules.settle_lag_days ?? 3} days earlier (settlement lagged). A YES priced at 99¢ weeks ahead, as for a
             scheduled release, only means the date was known. If every market settled NO, the event didn&apos;t happen before the cap.
           </li>
@@ -154,7 +153,7 @@ export default function BacktestPage() {
           </li>
         </ul>
         <p className="small muted">
-          Built {fmtDate(bt.today)} from the venues&apos; public price history. Raw responses aren&apos;t published; only the derived daily figures are.
+          Built {fmtDate(bt.today)} from Kalshi&apos;s public price history. Raw responses aren&apos;t published; only the derived daily figures are.
           See also <Link href="/methodology/">How it works</Link>.
         </p>
       </section>

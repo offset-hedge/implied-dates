@@ -4,6 +4,12 @@ Everything here is computed per event, per venue, once a day. The code is in
 `pipeline/ladder.py` (cleaning) and `pipeline/implied.py` (the math). The tests in
 `pipeline/tests/test_math.py` pin every rule below.
 
+**One dataset per venue.** Kalshi and Polymarket are never mixed. Each venue's dataset
+is built from its own ladders, prices and settlements only: Kalshi in `data/` (what the
+site shows), Polymarket in `data/polymarket/` (collected, not shown). An event that has
+ladders on both venues appears in both datasets, with its headline taken from that
+venue's own primary ladder. The rules below apply to each dataset separately.
+
 ## 1. Timing ladders
 
 A **timing ladder** is a set of markets that together describe *when* one event
@@ -113,17 +119,18 @@ today = 2026-12-05, cumulative ladder:
 - Hazard method: ≈ 350.47 days → **2027-11-20**
 - p_beyond_cap = **0.15**
 
-## 5. Cross-venue comparison
+## 5. More than one ladder
 
-Each venue's ladder is computed on its own. The headline uses the event's
-`primary_venue`, which is the venue with the most usable future points (ties go to
-volume), provided it clears the volume floor. If the primary venue has no usable curve
-that day, the next venue is used and the event is flagged `primary_unavailable`.
+Each ladder is computed on its own. The headline uses the event's `primary_venue`
+ladder; in a venue's dataset, that is the configured primary if it is on that venue,
+otherwise the venue's first listed ladder. If the primary ladder has no usable curve that
+day, the next is used and the event is flagged `primary_unavailable`.
 
-Venues usually have different caps, so their raw implied dates aren't comparable. For
-the comparison, every venue is recomputed at a **common cap**: the earliest of their
-last deadlines. If the implied dates then differ by more than 30 days, the event is
-flagged `venues_disagree`.
+Comparisons happen only between ladders in the same dataset (for example, a Polymarket
+"by" ladder and its date buckets). Ladders usually have different caps, so their raw
+implied dates aren't comparable: each is recomputed at a **common cap**, the earliest of
+their last deadlines. If the implied dates then differ by more than 30 days, the event is
+flagged `venues_disagree`. Kalshi and Polymarket are not compared with each other.
 
 ## 6. Quality flags
 
@@ -187,8 +194,10 @@ rejections is in `out/checkpoint1_ladders.md`.
 
 How well did the ladders predict? `pipeline/backtest.py` rebuilds the headline numbers for
 every relevant ladder since 2024-01-01, one day at a time, from the venues' public daily
-price history, and scores them against what happened. Results: `data/backtest/` and the
-site's Backtest page.
+price history, and scores them against what happened. Discovery sweeps both venues, but
+inclusion is decided per venue and the build runs once per venue on that venue's ladders
+and settlements only: Kalshi to `data/backtest/` (the site's Backtest page), Polymarket to
+`data/polymarket/backtest/`.
 
 - **Events.** `pipeline/backtest_discover.py` sweeps every Kalshi series (outside Elections,
   Sports, Mentions and Weather, not daily/weekly/monthly/quarterly, volume ≥ 25k, and not
@@ -217,13 +226,17 @@ site's Backtest page.
   drop for that review. Several ladders of one Kalshi series in one event become one ladder
   (one market per deadline). The headline each day is the ladder listed earliest, falling back
   to the others on days it has no reading.
-- **Same inclusion rule as the live list:** on both venues with a matching definition, or one
-  ladder with more than 10 points; ≥ 3 points; volume ≥ 25k. Excluded by
+- **Inclusion, per venue.** Kalshi: every Kalshi ladder (≥ 3 dated markets, volume ≥ 25k),
+  whether or not Polymarket lists the event, so nothing in Kalshi's backtest depends on the
+  other venue. Polymarket: the live list's rule, on both venues with a matching definition or
+  one ladder with more than 10 points; ≥ 3 points; volume ≥ 25k. Both: excluded by
   keyword: deaths and assassinations; war, terrorism, ceasefires and military action, plus
   subjects bound up with an ongoing war (Russia/Ukraine, Israel/Gaza, Iran, Venezuela's
   Maduro); price and level thresholds; elections; mentions; reality-show
-  eliminations. The live board's events
-  are always included.
+  eliminations. The hand review also drops what the keywords miss: war-linked questions
+  (Red Sea shipping, a Taiwan travel advisory, Xi in Taiwan), a "leaves office" market that
+  resolves mainly on death, a post about a death, and wealth, follower-count and fundraising
+  thresholds. The live board's events are always included.
 - **Daily prices.** Kalshi daily candles (closing best bid, best ask, last trade, volume) →
   the §2 rule. Polymarket's `prices-history` has one price per day and no book, so it is used
   as a last trade, and its points are weighted equally in the isotonic fix (no volume
@@ -240,7 +253,7 @@ site's Backtest page.
   the date. Quoted at 99¢ earlier than that, the outcome was merely certain in advance (a
   scheduled release): the close date stands and those days are still read and scored. If every
   market settled NO and the last deadline has passed, the event did not happen by the cap.
-  Contradicting venues are not scored. A reviewed `outcome:` block (via
+  Contradicting ladders are not scored. A reviewed `outcome:` block (via
   `backtest_review.yaml`) overrides all of this.
 - **Scores.** Horizons h = 1, 7, 14, 30, 60, 90, 180, 365 days before the outcome was known
   (the event date, or the last deadline if it never happened); the latest row up to 3 days
@@ -252,8 +265,8 @@ site's Backtest page.
   point's cleaned B against that market's own settlement (bucket ladders: whether τ came by
   that bucket's end). Brier score, against the base-rate Brier.
 - **Live history.** `python -m pipeline.backtest backfill` adds the rebuilt headline days
-  before the first live run to `data/history/<id>.json`, marked `backfill: true` and without
-  per-point detail. Live records are never changed.
+  before the first live run to each venue's `history/<id>.json`, marked `backfill: true` and
+  without per-point detail. Live records are never changed.
 - **Limits.** Daily closes, not intraday. Polymarket history has no spread, so its prices
   are last trades. Outcome dates from settlement can lag the event by a day or two. Events
   still open are shown but not scored, which leaves out slow events: read the scores as
@@ -264,3 +277,20 @@ site's Backtest page.
 - **v1 (2026-12-05)**: first version. Same day: added the backtest (§10). A paper exchange
   was added and then removed the same day; the site is research only. The implied-date math
   is unchanged.
+- **2026-12-06**: data split by venue. `data/` is Kalshi only and the site shows only Kalshi;
+  Polymarket moved to `data/polymarket/` and is still collected daily. The 2026-12-05
+  snapshot was split, not re-fetched: each event was re-assembled from its venue blocks
+  exactly as fetched (`build.assemble`). Three events now take their headline from their
+  Kalshi ladder (Claude Opus 5.6, RSA-2048, RSA-1024), and Gemini Carbon 4.1 (Polymarket
+  only) left the Kalshi dataset. The backtest was rebuilt per venue from the cached price
+  history: 96 Kalshi events, 98 Polymarket. Its 38 Kalshi-only events came out identical.
+  History was rebuilt from each venue's backtest.
+- **2026-12-06 (later)**: the Kalshi backtest no longer depends on Polymarket. It now takes
+  every Kalshi ladder (≥ 3 dated markets, volume ≥ 25k) instead of those Polymarket also
+  listed or with more than 10 points: 340 events (was 96), 2,344 markets, 156 that happened.
+  The hand review split 3 Kalshi ladders that had been wrongly merged and dropped 10 more
+  (war-linked, death-linked, and wealth, follower and fundraising thresholds). The 96 earlier
+  events came out identical (one renamed with its date range, as a second run of the same
+  question is now listed). The Polymarket backtest and the live board are unchanged. Errors
+  are larger on the wider set, which has more sudden events that the ladders priced far out:
+  at 30 days before, mean error 66.7 days against 80.2 for the baseline (was 23.7 against 42.1).

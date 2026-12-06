@@ -70,37 +70,37 @@ export default function Methodology() {
       <span className="formula">{"Δt · (S_i − S_{i+1}) / ln(S_i / S_{i+1})     (or Δt · S_i when S_i = S_{i+1}; 0 when S_{i+1} = 0)"}</span>
       <p>It is shown on each event page as the “hazard-method check”. Large gaps between the two mean the answer depends on how you interpolate.</p>
 
-      <h2>7. Comparing venues</h2>
+      <h2>7. More than one ladder</h2>
       <p>
-        Each venue is computed on its own, and the headline uses the event’s primary venue. To compare venues fairly, both are
-        recomputed up to a <strong>common cap</strong>, the earlier of their last deadlines.
+        When an event has more than one Kalshi ladder, each is computed on its own and the headline uses the event’s primary
+        ladder. To compare them fairly, both are recomputed up to a <strong>common cap</strong>, the earlier of their last deadlines.
       </p>
 
       <h2>Quality flags</h2>
       <dl className="flags">
         {Object.entries(FLAG_TEXT).map(([k, v]) => (<div key={k}><dt>{k.replace(/_/g, " ")}</dt><dd>{v}</dd></div>))}
       </dl>
-      <p className="small muted">Thresholds: thin below {t.thin_volume.toLocaleString("en-US")} (contracts or USDC); stale after {t.stale_hours}h; wide above ${t.wide_spread.toFixed(2)}; venues disagree beyond {t.disagree_days} days.</p>
+      <p className="small muted">Thresholds: thin below {t.thin_volume.toLocaleString("en-US")} contracts; stale after {t.stale_hours}h; wide above ${t.wide_spread.toFixed(2)}; ladders disagree beyond {t.disagree_days} days.</p>
 
       <h2>Which events are tracked</h2>
       <ul>
-        <li>Listed on both Kalshi and Polymarket with a matching definition, or one ladder with more than 10 future dates.</li>
+        <li>Chosen when the list was drafted (Dec 5, 2026): Polymarket listed the same event with a matching definition, or the ladder had more than 10 future dates. Only Kalshi&apos;s ladders and prices are used.</li>
         <li>At least 3 future dates with usable prices, headline-ladder volume of at least 25,000, and at least 10% of the probability inside the ladder.</li>
         <li>No deaths, assassinations, war or terrorism outcomes, and nothing that needs a model to infer timing (for example, no first-cut dates derived from per-meeting Fed markets).</li>
+        <li>The <Link href="/backtest/">backtest</Link>&apos;s rule is wider and depends on Kalshi alone: every Kalshi ladder since 2024 with at least 3 dated markets and volume of at least 25,000.</li>
       </ul>
 
       <h2>Data sources and updates</h2>
       <ul>
         <li>Kalshi public market-data API (events, markets, trades). Volume is in contracts.</li>
-        <li>Polymarket Gamma API (market metadata, last trade), CLOB API (order book) and Data API (last trade time). Volume is in USDC.</li>
-        <li>Updated once a day (scheduled for 13:00 UTC). If a venue can’t be reached, the previous day’s data is kept and flagged stale.</li>
+        <li>Updated once a day (scheduled for 13:00 UTC). If Kalshi can’t be reached, the previous day’s data is kept and flagged stale.</li>
         <li>No API keys and no logged-in endpoints; responses are cached and requests kept to one run per day.</li>
       </ul>
 
       <h2>Track record</h2>
       <p>
         The <Link href="/backtest/">backtest</Link> rebuilds the same reading for every qualifying ladder since 2024, one day at a time
-        from the venues&apos; price history, and compares it with when each event actually happened.
+        from Kalshi&apos;s price history, and compares it with when each event actually happened.
       </p>
 
       <h2>Limitations</h2>
@@ -108,14 +108,14 @@ export default function Methodology() {
         <li>Prices are not pure probabilities: they include fees, risk premia and the cost of locking up money until settlement, which matters for long-dated markets.</li>
         <li>Thin markets can be moved by small trades; wide spreads make the midpoint uncertain.</li>
         <li>Straight lines between deadlines are an assumption. Some events are lumpy (the Fed only moves at meetings).</li>
-        <li>Venues sometimes define “the event” slightly differently; event notes say where.</li>
+        <li>A market’s rules can define “the event” more narrowly than its title; event notes say where.</li>
         <li>The implied date is capped and so biased early whenever there’s meaningful probability past the cap.</li>
       </ul>
 
       <h2>Terms</h2>
       <p>
-        Prices come from the public APIs of Kalshi and Polymarket and remain subject to their terms. This site is an
-        independent research project: not investment advice, and not affiliated with either venue.
+        Prices come from Kalshi&apos;s public API and remain subject to its terms. This site is an independent research
+        project: not investment advice, and not affiliated with Kalshi.
       </p>
     </div>
   );
