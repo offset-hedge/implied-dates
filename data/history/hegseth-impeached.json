@@ -76,6 +76,13 @@
     "b": 0.51,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "HEGSETH-IMPEACHED-27JUN30",
+   "cap": "2027-06-30",
+   "mark": "2027-05-03",
+   "buy": "2027-05-05",
+   "sell": "2027-05-02"
+  }
  }
 ]

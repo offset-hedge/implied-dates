@@ -71,6 +71,26 @@ export type CrossVenue = {
   max_diff_days: number;
 };
 
+/** A paper timing future (data/contracts.json; pipeline/contracts.py). Dates are ISO. */
+export type Contract = {
+  symbol: string;
+  event_id: string;
+  cap: string;
+  listed_on: string;
+  status: "open" | "settled";
+  tradeable: boolean;
+  marked_on: string | null;
+  mark: string | null;
+  buy: string | null; // bet later at this date
+  sell: string | null; // bet earlier at this date
+  spread_days: number | null;
+  flags: string[];
+  settled_on: string | null;
+  settlement_date: string | null;
+  settlement_reason: "cap_reached" | "event_resolved" | "event_date_reviewed" | null;
+  dollars_per_day?: number;
+};
+
 export type EventEntry = {
   id: string;
   name: string;
@@ -92,6 +112,7 @@ export type EventEntry = {
   resolved_on?: string | null;
   resolved_by_market?: string;
   resolved_by_deadline?: string | null;
+  contract?: Contract | null;
 };
 
 export type Current = {
@@ -99,6 +120,7 @@ export type Current = {
   today: string;
   methodology_version: number;
   thresholds: { thin_volume: number; stale_hours: number; wide_spread: number; disagree_days: number };
+  paper_dollars_per_day?: number;
   events: EventEntry[];
 };
 

@@ -100,6 +100,13 @@
     "b": 0.81,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "AGI-ANNOUNCED-30DEC31",
+   "cap": "2030-12-31",
+   "mark": "2028-08-13",
+   "buy": "2028-08-22",
+   "sell": "2028-08-05"
+  }
  }
 ]

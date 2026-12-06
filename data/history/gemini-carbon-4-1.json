@@ -232,6 +232,13 @@
     "b": null,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "GEMINI-CARBON-4-1-26DEC31",
+   "cap": "2026-12-31",
+   "mark": "2026-12-29",
+   "buy": "2026-12-29",
+   "sell": "2026-12-28"
+  }
  }
 ]

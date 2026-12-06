@@ -84,6 +84,13 @@
     "b": 0.905,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "STARSHIP-FLIGHT-16-27MAR31",
+   "cap": "2027-03-31",
+   "mark": "2027-01-03",
+   "buy": "2027-01-05",
+   "sell": "2027-01-02"
+  }
  }
 ]

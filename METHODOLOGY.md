@@ -183,6 +183,50 @@ rejections is in `out/checkpoint1_ladders.md`.
   than Polymarket's "by X". Event notes in `events.yaml` record each case.
 - The cap biases the implied date early. Always read it alongside P(by cap) and the median.
 
+## 10. The paper exchange
+
+Simulated trading with paper money: each account starts with $10,000, and there are no
+deposits, withdrawals or prizes. Contracts: `pipeline/contracts.py` and `data/contracts.json`.
+Exchange: `supabase/migrations/` (Postgres on Supabase).
+
+- **Contract.** One open contract per active event, symbol `<EVENT-ID>-<YYMONDD>` (e.g.
+  `OPENAI-IPO-27SEP30`). Its cap U is the headline ladder's last date on the listing day L
+  and never changes. It settles at **S = min(event date, U)**, clamped to [L, U].
+- **Payoff and collateral.** $1 per contract per day, fully collateralized like a scalar
+  contract: a buy at date P puts up (P − L) and receives (S − L); a sell puts up (U − P) and
+  receives (U − S). Buying back a short returns (U − X) and selling a long returns (X − L), so
+  nobody can lose more than they put up. Only the part of an order that opens or adds to a
+  position needs cash, and it is held while the order rests.
+- **Order book.** Limit orders (good until cancelled) and market orders (immediate or
+  cancel), matched by best price then time, at the resting order's price. No self-trades.
+  At most 1,000 contracts per order and 50 open orders per account.
+- **Mark.** today + E[min(τ, U) − today] from the headline curve, the same trapezoid as §4.
+  On listing day the mark equals the headline implied date. If the curve later ends before U
+  (a market delisted, or the headline moved to a shorter ladder), B is held flat from the
+  last point to U (no extra chance in the gap, the latest the data allows) and the contract
+  is flagged `extrapolated`.
+- **House quotes.** Each day the house offers 50 contracts at the buy price and bids 50 at
+  the sell price. Those come from the headline curve rebuilt with executable prices: buying
+  (betting later) is like selling each "by date" YES at its **bid** and buying any "beyond"
+  bucket at its **ask**; selling is the reverse. Normalization, isotonic cleaning and the
+  expected-date formula are unchanged. A quote with no two-sided market, or a spread above
+  $0.10, keeps the same last-trade fallback as the mark. Dates are rounded as in §4, then
+  buy ≥ mark ≥ sell is enforced. If the headline venue's fetch failed, both sides equal the
+  (stale) mark. New house orders match like any other, so resting user orders that cross
+  them fill at the user's price.
+- **P&L and leaderboard.** Equity = cash + cash held for open orders + positions at the mark
+  (long q·(M − L), short |q|·(U − M)). P&L = equity − $10,000. Marks, not last trades, so a few
+  self-serving fills can't move the leaderboard. Equity is snapshotted after each daily sync.
+- **Settlement.** (1) A date reviewed by hand in `events.yaml` (`resolved: YYYY-MM-DD`)
+  settles at min(that date, U) and overrides anything automatic; a change after settlement
+  pays the difference. (2) A ladder market resolving YES settles at min(first daily run that
+  saw it, that market's deadline, U). (3) If U arrives with no YES, it settles at U, because
+  min(τ, U) = U whether or not the event happens on U itself. Open orders are cancelled at
+  settlement, and the next contract lists if the event is still active.
+- **Limits.** Marks and house quotes change once a day. Between updates, news can make the
+  house quote stale; its size is capped at 50 a side per day for that reason.
+
 ## Changelog
 
-- **v1 (2026-12-05)**: first version.
+- **v1 (2026-12-05)**: first version. Same day: added the paper exchange (§10); the
+  implied-date math is unchanged.

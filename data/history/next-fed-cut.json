@@ -102,6 +102,13 @@
     "b": 0.3092,
     "method": "last_trade"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "NEXT-FED-CUT-28DEC31",
+   "cap": "2028-12-31",
+   "mark": "2027-10-24",
+   "buy": "2027-11-06",
+   "sell": "2027-10-12"
+  }
  }
 ]

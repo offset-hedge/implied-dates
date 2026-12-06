@@ -86,6 +86,13 @@
     "b": 0.785,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "RSA-1024-FACTORED-28DEC31",
+   "cap": "2028-12-31",
+   "mark": "2028-03-27",
+   "buy": "2028-04-07",
+   "sell": "2028-03-16"
+  }
  }
 ]

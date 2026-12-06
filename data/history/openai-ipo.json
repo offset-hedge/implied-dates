@@ -116,6 +116,13 @@
     "b": 0.355,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "OPENAI-IPO-27SEP30",
+   "cap": "2027-09-30",
+   "mark": "2027-07-29",
+   "buy": "2027-08-04",
+   "sell": "2027-07-22"
+  }
  }
 ]

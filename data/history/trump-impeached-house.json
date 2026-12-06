@@ -116,6 +116,13 @@
     "b": 0.585,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "TRUMP-IMPEACHED-HOUSE-27DEC31",
+   "cap": "2027-12-31",
+   "mark": "2027-09-01",
+   "buy": "2027-09-03",
+   "sell": "2027-08-31"
+  }
  }
 ]

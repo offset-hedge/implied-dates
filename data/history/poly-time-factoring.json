@@ -78,6 +78,13 @@
     "b": 0.245,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "POLY-TIME-FACTORING-34DEC31",
+   "cap": "2034-12-31",
+   "mark": "2031-07-12",
+   "buy": "2031-08-22",
+   "sell": "2031-06-02"
+  }
  }
 ]

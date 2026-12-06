@@ -2,7 +2,9 @@
 
 The **market-implied date** of upcoming events (an IPO, a product release, the
 next Fed cut), computed once a day from Kalshi and Polymarket *timing ladders*,
-the sets of "X by date?" markets that together say when something happens.
+the sets of "X by date?" markets that together say when something happens, and a
+**paper exchange** where signed-in users trade timing futures on those dates
+(paper money only: no deposits, withdrawals or prizes).
 
 **Site:** https://offset-hedge.github.io/implied-dates/ · **How it works:** [METHODOLOGY.md](METHODOLOGY.md)
 
@@ -22,19 +24,24 @@ pipeline/                 Python 3.11+ (stdlib HTTP + PyYAML)
   fetch_polymarket.py     Polymarket Gamma + CLOB + Data APIs
   ladder.py               prices, bucket -> cumulative, isotonic fix
   implied.py              implied date, median, P25/P75, hazard check
+  contracts.py            paper timing futures: listing, marks, bid/ask, settlement
   build.py                fetch -> compute -> write JSON (the daily job)
+  exchange_sync.py        push marks, house quotes and settlements to the exchange
   discover.py             event discovery helpers (run by hand)
   tests/                  pytest; recorded fixtures, never touches the network
 data/
   current.json            latest snapshot, every event
   history/<event_id>.json append-only, one record per day
+  contracts.json          paper contracts, open and settled (marks update daily)
 out/
   daily_post.md           movers digest with draft sentences (review before posting)
   checkpoint1_ladders.md  event review document (2026-12-05)
-web/                      Next.js static site (GitHub Pages)
+web/                      Next.js static site (GitHub Pages) + exchange client
+  tests/                  exchange tests: the migration on PGlite (npm test)
+supabase/                 the paper exchange (Postgres migration); setup in supabase/README.md
 scripts/daily.sh          local daily runner (pipeline -> tests -> local commit)
 .github/workflows/
-  daily.yml               13:00 UTC: pipeline -> tests -> commit data -> deploy site
+  daily.yml               13:00 UTC: pipeline -> tests -> commit data -> deploy site + sync exchange
   pages.yml               build web/ and publish to GitHub Pages
 ```
 
@@ -77,6 +84,11 @@ Useful flags: `--today YYYY-MM-DD`, `--now <ISO time>`, `--no-cache`,
 - `test_math.py`: the worked example (359.05 days → 2027-11-29, median 2027-09-30,
   hazard ≈ 350.47 days → 2027-11-20, p_beyond 0.15) plus the edge cases.
 - `test_deadlines.py`: deadline parsing.
+- `test_contracts.py`: paper contracts (listing, bid/ask sides, flat extension, settlement).
+- `test_exchange_sync.py`: the exchange sync payload, and that it skips when unconfigured.
+- `web/tests/exchange.test.mjs` (`cd web && npm test`): the exchange migration on PGlite:
+  matching, collateral, settlement, re-settlement, row-level security, no personal data in
+  public views. The Pages workflow runs these before every deploy.
 - `test_integration.py`: full pipeline replayed from `pipeline/tests/fixtures/recorded`
   (offline client; any unrecorded request raises).
 - `test_data.py`: sanity checks on the real `data/` output (monotone curves, dates
@@ -104,8 +116,23 @@ Or `npm run dev` for a live-reloading dev server. Build the same way Pages does
 PAGES_BASE_PATH=/implied-dates SITE_URL=https://offset-hedge.github.io/implied-dates npm run build
 ```
 
-Every event page carries Open Graph tags (title plus the headline date) so links
-preview well. Generated OG images are not done yet.
+Every event page has Open Graph tags and a generated 1200×630 preview image
+(`web/app/e/[id]/og.png/route.tsx`, rendered at build time to `out/e/<id>/og.png`), so
+shared links show the event, its headline date and the curve.
+
+### The paper exchange
+
+Every event has one timing future, quoted as a date, that settles at min(event date, cap)
+and pays $1 per contract per day. Signed-in users (email magic link) start with $10,000 of
+paper money and trade on a real order book: limit and market orders, price-time matching,
+full collateral, plus a house that quotes 50 contracts a side at the venue-derived bid/ask
+each day. Positions are marked to the daily implied date; the public leaderboard ranks by
+P&L. Rules: METHODOLOGY.md §10. Setup: [supabase/README.md](supabase/README.md).
+
+The exchange runs on Supabase (Postgres + auth); the site itself stays static. Until the
+project's URL and keys are set in GitHub, the site shows the quotes and "the exchange isn't
+open yet". For development, `NEXT_PUBLIC_EXCHANGE=local npm run build` runs the same
+migration in the browser (PGlite) with instant local sign-in.
 
 ## Daily updates
 
@@ -142,6 +169,10 @@ headline-ladder volume of at least 25,000, and B(cap) ≥ 0.10. See METHODOLOGY.
   contain wallet addresses and pseudonyms; only timestamp and price are kept, and
   creator wallets are stripped.
 - No secrets, credentials or personal data in the repo; `test_data.py` checks the outputs.
+- The exchange's service-role key lives only in GitHub Actions secrets. The Supabase URL and
+  public key are repository variables (public by design; row-level security protects data).
+- Exchange accounts store an email for sign-in only. It is never shown or sent anywhere else;
+  the leaderboard shows a chosen display name. Users can delete their account.
 
 ## Data terms
 

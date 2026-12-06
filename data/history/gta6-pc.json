@@ -183,6 +183,13 @@
     "b": null,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "GTA6-PC-27DEC31",
+   "cap": "2027-12-31",
+   "mark": "2027-05-05",
+   "buy": "2027-05-11",
+   "sell": "2027-04-28"
+  }
  }
 ]

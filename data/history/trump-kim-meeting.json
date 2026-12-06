@@ -71,6 +71,13 @@
     "b": 0.375,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "TRUMP-KIM-MEETING-28DEC31",
+   "cap": "2028-12-31",
+   "mark": "2028-05-15",
+   "buy": "2028-06-01",
+   "sell": "2028-04-28"
+  }
  }
 ]

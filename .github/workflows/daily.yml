@@ -1,6 +1,6 @@
-# Daily data refresh, then a site deploy (pages.yml).
+# Daily data refresh, then a site deploy (pages.yml) and the paper exchange sync.
 #
-# Order: pipeline -> tests -> commit -> publish. API failures don't fail the run
+# Order: pipeline -> tests -> commit -> publish + exchange. API failures don't fail the run
 # (affected events keep yesterday's data and are flagged stale); a failing test
 # stops the commit and the deploy, so bad data never lands or goes live.
 name: daily
@@ -55,3 +55,25 @@ jobs:
   publish:
     needs: refresh
     uses: ./.github/workflows/pages.yml
+
+  exchange:
+    # Push today's marks, house quotes and settlements to the paper exchange.
+    # Skips itself until the SUPABASE_URL variable and the SUPABASE_SERVICE_ROLE_KEY
+    # secret are set (Settings -> Secrets and variables -> Actions).
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main # the data commit the refresh job just pushed
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Sync exchange
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python -m pipeline.exchange_sync

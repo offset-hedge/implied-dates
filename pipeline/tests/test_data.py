@@ -54,3 +54,24 @@ def test_no_personal_data_in_outputs():
     for key in ("proxy_wallet", "pseudonym", "submitted_by", "transaction_hash"):
         assert key not in blob, key
     assert not re.search(r"[\w.+-]+@[\w-]+\.[a-z]{2,}", blob), "email-like string in outputs"
+
+
+def test_paper_contracts_are_consistent():
+    path = DATA / "contracts.json"
+    if not path.exists():
+        pytest.skip("no data/contracts.json yet")
+    reg = json.loads(path.read_text())
+    doc = load()
+    syms = [c["symbol"] for c in reg]
+    assert len(syms) == len(set(syms)), "duplicate contract symbols"
+    for e in doc["events"]:
+        mine = [c for c in reg if c["event_id"] == e["id"]]
+        assert sum(c["status"] == "open" for c in mine) <= 1, e["id"]
+        if e["status"] == "active":
+            assert e["contract"] and e["contract"]["status"] == "open", f"{e['id']}: active event without an open contract"
+    for c in reg:
+        if c["status"] == "open" and c["mark"]:
+            assert c["listed_on"] <= c["marked_on"] <= doc["today"], c["symbol"]
+            assert c["sell"] <= c["mark"] <= c["buy"] <= c["cap"], c["symbol"]
+        if c["status"] == "settled":
+            assert c["settlement_date"] <= c["cap"] and not c["tradeable"], c["symbol"]

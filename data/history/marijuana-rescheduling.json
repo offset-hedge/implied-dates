@@ -108,6 +108,13 @@
     "b": 0.805,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "MARIJUANA-RESCHEDULING-29JAN19",
+   "cap": "2029-01-19",
+   "mark": "2027-10-12",
+   "buy": "2027-10-29",
+   "sell": "2027-09-24"
+  }
  }
 ]

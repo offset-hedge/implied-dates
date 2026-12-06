@@ -76,6 +76,13 @@
     "b": 0.5,
     "method": "midpoint"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "GTA6-ONLINE-27DEC31",
+   "cap": "2027-12-31",
+   "mark": "2027-07-22",
+   "buy": "2027-07-24",
+   "sell": "2027-07-20"
+  }
  }
 ]

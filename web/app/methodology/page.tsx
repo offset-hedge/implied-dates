@@ -102,6 +102,33 @@ export default function Methodology() {
         <li>The implied date is capped and so biased early whenever there’s meaningful probability past the cap.</li>
       </ul>
 
+      <h2 id="exchange">The paper exchange</h2>
+      <p>
+        Each active event has one listed <strong>timing future</strong>. It is quoted as a date and settles at
+        <span className="formula" style={{ display: "inline", padding: "1px 6px" }}>S = min(event date, cap)</span>.
+        Paper money only: every account starts with $10,000, and there are no deposits, withdrawals or prizes.
+      </p>
+      <ul>
+        <li><strong>Payoff:</strong> $1 per contract per day. Buying at date P (betting later) gains $1 for each day S lands
+          after P; selling (betting earlier) gains for each day before. Contracts are fully collateralized over the range from
+          the listing date L to the cap U: a buy puts up (P − L), a sell (U − P). Closing a position returns cash, so nobody can
+          lose more than they put up.</li>
+        <li><strong>Order book:</strong> limit orders (good until cancelled) and market orders (fill what&apos;s there now, cancel the rest),
+          matched by best price and then time, at the resting order&apos;s price. No self-trades. Up to 1,000 contracts per order
+          and 50 open orders per account.</li>
+        <li><strong>House quotes:</strong> each day the house posts 50 contracts on each side at the venue-derived bid and ask:
+          the implied date recomputed with “by date” markets at their bid (for the buy price) or ask (for the sell price).
+          Buy is never earlier than the mark, sell never later. Resting orders that cross the new quote fill at their own price.</li>
+        <li><strong>Mark and P&amp;L:</strong> open positions are valued at the daily mark, the headline implied date at the
+          contract&apos;s cap (equal to the headline on listing day; if the curve later stops short of the cap, B is held flat to it).
+          The leaderboard uses marks, not last trades, so a few self-serving fills can&apos;t move it.</li>
+        <li><strong>Settlement:</strong> when a ladder market resolves Yes, at the earlier of the first daily run that saw it and
+          that market&apos;s deadline (capped); when the cap passes with no Yes, at the cap. A date reviewed by hand overrides both,
+          and any difference is paid. Open orders are cancelled at settlement, and the next contract lists if the event is still open.</li>
+        <li><strong>Accounts and privacy:</strong> sign-in is by an emailed one-time link. Your email is used only to sign in and is
+          never shown; the leaderboard shows the display name you choose. You can delete your account at any time.</li>
+      </ul>
+
       <h2>Terms</h2>
       <p>
         Prices come from the public APIs of Kalshi and Polymarket and remain subject to their terms. This site is an

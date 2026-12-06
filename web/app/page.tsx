@@ -1,11 +1,13 @@
 import Link from "next/link";
-import EventTable, { type Row } from "@/components/EventTable";
-import { Delta } from "@/components/Badges";
-import { loadCurrent, loadHistory } from "@/lib/data";
-import { fmtDate, medianText, toDays, venueLabel } from "@/lib/format";
+import type { Row } from "@/components/EventTable";
+import MarketGrid, { type Card } from "@/components/MarketGrid";
+import { loadCurrent } from "@/lib/data";
+import { fmtDate, fmtVolume, medianText, pct, toDays, venueColor, venueLabel } from "@/lib/format";
 
 export default function Home() {
   const doc = loadCurrent();
+  const today = toDays(doc.today);
+
   const rows: Row[] = doc.events.map((e) => {
     const h = e.headline ?? null;
     return {
@@ -24,47 +26,44 @@ export default function Home() {
     };
   });
 
-  // Biggest movers: largest |Δ7d| (falls back to Δ1d while history is shorter than a week).
-  const movers = doc.events
-    .map((e) => ({ e, d: e.delta_7d_days ?? e.delta_1d_days ?? null, week: e.delta_7d_days != null }))
-    .filter((m) => m.d !== null && m.d !== 0)
-    .sort((a, b) => Math.abs(b.d!) - Math.abs(a.d!))
-    .slice(0, 5);
-  const firstDay = doc.events
-    .map((e) => loadHistory(e.id)[0]?.date)
-    .filter(Boolean)
-    .sort()[0];
+  const cards: Card[] = doc.events.map((e) => {
+    const h = e.headline ?? null;
+    const mostly = (e.flags ?? []).includes("mostly_capped");
+    const v = (e.venues ?? []).find((x) => x.key === e.headline_venue);
+    const pts = (v?.curve ?? []).map(([d, b]) => [toDays(d), b] as [number, number]).filter(([d]) => d > today);
+    const end = pts.at(-1)?.[0] ?? today + 1;
+    const curve: [number, number][] = [[0, 0], ...pts.map(([d, b]) => [(d - today) / (end - today), b] as [number, number])];
+    return {
+      id: e.id,
+      name: e.name,
+      category: e.category ?? "other",
+      big: !h ? (e.status === "resolved" ? "Resolved" : "No data") : mostly ? medianText(h).replace(/^after/, "After") : fmtDate(h.implied_date),
+      bigLabel: !h ? "" : mostly ? "Median" : "Expected",
+      sub: !h ? "" : mostly ? `${pct(h.p_by_cap)} chance by then` : `${pct(h.p_by_cap)} by ${fmtDate(h.cap_date)} · median ${medianText(h)}`,
+      delta7: e.delta_7d_days ?? e.delta_1d_days ?? null,
+      curve,
+      color: venueColor(e.headline_venue ?? "kalshi"),
+      buy: e.contract?.status === "open" ? e.contract.buy : null,
+      sell: e.contract?.status === "open" ? e.contract.sell : null,
+      venueLine: h ? `${venueLabel(h.venue)} · ${fmtVolume(h.total_volume, h.volume_unit)}` : "",
+      flags: e.flags ?? [],
+      active: e.status === "active" && !!e.contract?.tradeable,
+    };
+  });
 
   return (
     <>
-      <h1>Market-implied event dates</h1>
-      <p className="muted" style={{ marginTop: 0 }}>
-        When do prediction markets expect each event? Computed daily from Kalshi and Polymarket timing ladders.
-        {" "}<Link href="/methodology/">How it works</Link>.
-      </p>
-
-      <h2>Biggest movers this week</h2>
-      {movers.length ? (
-        <div className="movers">
-          {movers.map(({ e, d, week }) => (
-            <Link key={e.id} href={`/e/${e.id}/`} className="card mover" style={{ color: "inherit", textDecoration: "none" }}>
-              <div className="name">{e.name}</div>
-              <div><Delta days={d} /> <span className="muted small">{week ? "in 7 days" : "since yesterday"}</span></div>
-              <div className="small muted">now {fmtDate(e.headline?.implied_date)}</div>
-            </Link>
-          ))}
-        </div>
-      ) : (
-        <p className="note">
-          No moves yet. History starts {fmtDate(firstDay)}; movers appear once there are two or more daily runs.
+      <section className="intro">
+        <h1>When will it happen?</h1>
+        <p className="muted lede">
+          Each market is priced as a date: the market-implied date of the event, from Kalshi and Polymarket timing ladders.
+          Buy if you think it&apos;s later, sell if earlier. Paper money, $10,000 to start. <Link href="/methodology/">How it works</Link>
         </p>
-      )}
-
-      <h2>All events ({doc.events.length})</h2>
-      <EventTable rows={rows} />
-      <p className="small muted">
-        Implied date = expected date capped at the last date each ladder covers (see methodology). Δ 7d: change in the
-        implied date over 7 days; ▲ later, ▼ earlier. Click a column to sort.
+      </section>
+      <MarketGrid cards={cards} rows={rows} />
+      <p className="small muted" style={{ marginTop: 18 }}>
+        “Expected” is the market-implied date, capped at the last date each ladder covers; when most of the probability is
+        past that cap the card shows the median instead. Later / Earlier are today&apos;s house prices. Updated once a day.
       </p>
     </>
   );

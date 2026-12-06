@@ -102,6 +102,13 @@
     "b": 0.7,
     "method": "last_trade"
    }
-  ]
+  ],
+  "contract": {
+   "symbol": "RSA-2048-FACTORED-28DEC31",
+   "cap": "2028-12-31",
+   "mark": "2028-09-02",
+   "buy": "2028-09-05",
+   "sell": "2028-08-30"
+  }
  }
 ]

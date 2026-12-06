@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["web/**", "data/**", ".github/workflows/pages.yml"]
+    paths: ["web/**", "data/**", "supabase/**", ".github/workflows/pages.yml"]
 
 permissions:
   contents: read
@@ -38,14 +38,23 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
 
+      - name: Install
+        working-directory: web
+        run: npm ci
+
+      - name: Test exchange (migration on PGlite)
+        working-directory: web
+        run: npm test
+
       - name: Build site
         working-directory: web
         env:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: |
-          npm ci
-          npm run build
+          # Public by design (row-level security protects the data). Unset = exchange shows as not open yet.
+          NEXT_PUBLIC_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+        run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
         with:
