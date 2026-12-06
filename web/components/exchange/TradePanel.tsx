@@ -7,6 +7,7 @@ import type { BookLevel, LiveContract, PositionRow, Side } from "@/lib/exchange/
 import { fmtDate, fromDays, toDays } from "@/lib/format";
 import { avgEntry, fmtPnl, fmtQty, fmtUsd, positionValue, unitCost } from "@/lib/money";
 import type { Contract } from "@/lib/types";
+import Roll from "@/components/ui/Roll";
 import { useExchange, useLive } from "./ExchangeProvider";
 
 export const SETTLE_TEXT: Record<string, string> = {
@@ -104,7 +105,7 @@ export default function TradePanel({ contract: sc, eventName }: { contract: Cont
   return (
     <section className="panel trade" aria-labelledby="trade-h">
       <div className="panel-head">
-        <h2 id="trade-h">Trade</h2>
+        <h2 id="trade-h">Trade.</h2>
         <code className="symbol">{sc.symbol}</code>
       </div>
 
@@ -116,16 +117,16 @@ export default function TradePanel({ contract: sc, eventName }: { contract: Cont
       ) : (
         <>
           <div className="seg" role="tablist" aria-label="Side">
-            <button role="tab" aria-selected={side === "buy"} className={side === "buy" ? "on" : ""} onClick={() => setSide("buy")}>
-              <span className="tri later" aria-hidden>▲</span> Later
+            <button role="tab" aria-selected={side === "buy"} className={`later${side === "buy" ? " on" : ""}`} onClick={() => setSide("buy")}>
+              <span className="tri later" aria-hidden>▲</span> Buy Later
               <span className="seg-px">{fmtDate(bestAsk)}</span>
             </button>
-            <button role="tab" aria-selected={side === "sell"} className={side === "sell" ? "on" : ""} onClick={() => setSide("sell")}>
-              <span className="tri earlier" aria-hidden>▼</span> Earlier
+            <button role="tab" aria-selected={side === "sell"} className={`earlier${side === "sell" ? " on" : ""}`} onClick={() => setSide("sell")}>
+              <span className="tri earlier" aria-hidden>▼</span> Sell Earlier
               <span className="seg-px">{fmtDate(bestBid)}</span>
             </button>
           </div>
-          <p className="small muted hint">
+          <p className="hint">
             {side === "buy"
               ? <>Buy if you think {eventName} happens <strong>after</strong> the price date (or not by {fmtDate(cap)}).</>
               : <>Sell if you think {eventName} happens <strong>before</strong> the price date.</>}
@@ -173,14 +174,14 @@ export default function TradePanel({ contract: sc, eventName }: { contract: Cont
               ) : error ? (
                 <p className="error">Exchange unavailable: {error}</p>
               ) : !user ? (
-                <Link className="btn primary block" href="/account/">Sign in to trade</Link>
+                <Link className="btn primary block" href="/account/"><Roll>Sign In to Trade</Roll></Link>
               ) : (
                 <button className="btn primary block" disabled={busy || !tradeable || (type === "limit" && !limit)} onClick={submit}>
-                  {!tradeable ? "Trading paused today" : busy ? "Placing…" : `${side === "buy" ? "Buy" : "Sell"} ${qty} · ${side === "buy" ? "later" : "earlier"}`}
+                  {!tradeable ? "Trading Paused Today" : busy ? "Placing…" : <Roll>{`${side === "buy" ? "Buy" : "Sell"} ${qty} · ${side === "buy" ? "Later" : "Earlier"}`}</Roll>}
                 </button>
               )}
               {msg && <p className={msg.ok ? "ok" : "error"} role="status">{msg.text}</p>}
-              {user && summary && <p className="small muted" style={{ margin: "8px 0 0" }}>Cash available {fmtUsd(summary.cash)}</p>}
+              {user && summary && <p className="cash-line">Cash available {fmtUsd(summary.cash)}</p>}
             </>
           )}
         </>
@@ -189,7 +190,7 @@ export default function TradePanel({ contract: sc, eventName }: { contract: Cont
       {p && (p.qty !== 0 || p.realized !== 0) && (
         <div className="position">
           <div><span className="k">Your position</span><strong>{fmtQty(p.qty)}</strong>{avg !== null && <> at {fmtDate(fromDays(Math.round(avg)))}</>}</div>
-          <div><span className="k">P&amp;L</span><strong>{fmtPnl(unreal + p.realized)}</strong></div>
+          <div><span className="k">P&amp;L</span><strong className={unreal + p.realized > 0 ? "pnl-up" : unreal + p.realized < 0 ? "pnl-down" : undefined}>{fmtPnl(unreal + p.realized)}</strong></div>
           <Link href="/portfolio/" className="small">Portfolio →</Link>
         </div>
       )}

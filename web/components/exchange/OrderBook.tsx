@@ -25,15 +25,15 @@ export default function OrderBook({ symbol }: { symbol: string }) {
         <span className="lvl">{fmtDate(l.price)}</span>
       </td>
       <td className="num">{l.qty}</td>
-      <td className="muted small">{l.house ? "incl. house" : ""}</td>
+      <td className="small">{l.house ? <span className="tag">House</span> : ""}</td>
     </tr>
   );
 
   return (
     <div className="grid-2">
       <div>
-        <h3>Order book</h3>
-        <div className="panel" style={{ padding: 0 }}>
+        <div className="panel">
+          <div className="panel-title"><span className="eyebrow">Order book</span><span className="small muted">price is a date</span></div>
           <table className="book">
             <thead><tr><th>Price (date)</th><th className="num">Contracts</th><th /></tr></thead>
             <tbody>
@@ -43,14 +43,14 @@ export default function OrderBook({ symbol }: { symbol: string }) {
             </tbody>
           </table>
         </div>
-        <p className="small muted">
+        <p className="book-note">
           Top: offers (you buy, betting later, at these dates). Bottom: bids (you sell, betting earlier).
           The house quotes 50 a side at the venue-derived prices, refreshed daily.
         </p>
       </div>
       <div>
-        <h3>Recent trades</h3>
-        <div className="panel" style={{ padding: 0 }}>
+        <div className="panel">
+          <div className="panel-title"><span className="eyebrow">Recent trades</span></div>
           <table className="book">
             <thead><tr><th>Price</th><th className="num">Contracts</th><th>Time</th></tr></thead>
             <tbody>

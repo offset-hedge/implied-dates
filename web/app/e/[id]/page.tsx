@@ -7,6 +7,7 @@ import { CATEGORY_LABEL } from "@/lib/categories";
 import OrderBook from "@/components/exchange/OrderBook";
 import TradePanel from "@/components/exchange/TradePanel";
 import { Delta, QualityBadge } from "@/components/Badges";
+import CountUp from "@/components/ui/CountUp";
 import { loadCurrent, loadHistory } from "@/lib/data";
 import { FLAG_TEXT } from "@/lib/flags";
 import {
@@ -64,11 +65,12 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
 
   const head = (
     <div className="ev-head">
-      <nav className="crumbs small" aria-label="Breadcrumb">
-        <Link href="/">Markets</Link> <span aria-hidden>/</span> {CATEGORY_LABEL[e.category ?? ""] ?? e.category}
+      <nav className="crumbs" aria-label="Breadcrumb">
+        <Link href="/" className="back">← Markets</Link>
+        <span className="eyebrow">{CATEGORY_LABEL[e.category ?? ""] ?? e.category}{e.contract && <><span className="sep">·</span>{e.contract.symbol}</>}</span>
       </nav>
       <h1>{e.name}</h1>
-      <p className="muted" style={{ margin: 0 }}>{e.description}</p>
+      <p className="ev-desc">{e.description}</p>
       {!h ? (
         <div className="panel" style={{ marginTop: 16 }}>
           {e.status === "resolved" ? (
@@ -83,28 +85,32 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
         </div>
       ) : (
         <>
-          <div className="hero-row">
-            <div>
-              <div className="hero-label">{mostly ? "Market median" : "Market expects"}</div>
-              <div className="hero">{mostly ? medianText(h).replace(/^after/, "After") : fmtDate(h.implied_date)}</div>
+          <div className={`ev-hero${mostly ? " capped" : ""}`}>
+            <div className="hero-row">
+              <div>
+                <div className="hero-label">{mostly ? "Market median" : "Market expects"}</div>
+                <div className="hero">
+                  {mostly || !h.implied_date ? medianText(h).replace(/^after/, "After") : <CountUp as="date" from={today} to={toDays(h.implied_date)} duration={1100} />}
+                </div>
+              </div>
+              {(e.delta_7d_days ?? e.delta_1d_days) != null && (
+                <div className="hero-delta"><Delta days={e.delta_7d_days ?? e.delta_1d_days} /><span className="small muted">{e.delta_7d_days != null ? "7 days" : "1 day"}</span></div>
+              )}
             </div>
-            {(e.delta_7d_days ?? e.delta_1d_days) != null && (
-              <div className="hero-delta"><Delta days={e.delta_7d_days ?? e.delta_1d_days} /><span className="small muted">{e.delta_7d_days != null ? "7 days" : "1 day"}</span></div>
-            )}
-          </div>
-          <div className="hero-sub">
-            {mostly ? (
-              <>Only {pct(h.p_by_cap)} chance by {fmtDate(h.cap_date)}, the last date these markets cover. The capped implied
-                date ({fmtDate(h.implied_date)}) counts every later outcome as {fmtDate(h.cap_date)}.</>
-            ) : (
-              <>Median <strong>{medianText(h)}</strong> · middle 50%: {quantileText(h.p25_date, h.cap_date)} – {quantileText(h.p75_date, h.cap_date)}</>
-            )}
-          </div>
-          <div className="stats">
-            <div><span className="k">By {fmtDate(h.cap_date)}</span>{pct(h.p_by_cap)}</div>
-            <div><span className="k">Source</span>{venueLabel(h.venue)}{e.primary_venue && h.venue !== e.primary_venue ? " (fallback)" : ""}</div>
-            <div><span className="k">Volume</span>{fmtVolume(h.total_volume, h.volume_unit)}</div>
-            <div><span className="k">Quality</span><QualityBadge flags={flags} /></div>
+            <div className="hero-sub">
+              {mostly ? (
+                <>Only {pct(h.p_by_cap)} chance by {fmtDate(h.cap_date)}, the last date these markets cover. The capped implied
+                  date ({fmtDate(h.implied_date)}) counts every later outcome as {fmtDate(h.cap_date)}.</>
+              ) : (
+                <>Median <strong>{medianText(h)}</strong> · middle 50%: {quantileText(h.p25_date, h.cap_date)} – {quantileText(h.p75_date, h.cap_date)}</>
+              )}
+            </div>
+            <dl className="stats">
+              <div><dt>By {fmtDate(h.cap_date)}</dt><dd>{pct(h.p_by_cap)}</dd></div>
+              <div><dt>Source</dt><dd>{venueLabel(h.venue)}{e.primary_venue && h.venue !== e.primary_venue ? " (fallback)" : ""}</dd></div>
+              <div><dt>Volume</dt><dd>{fmtVolume(h.total_volume, h.volume_unit)}</dd></div>
+              <div><dt>Quality</dt><dd><QualityBadge flags={flags} /></dd></div>
+            </dl>
           </div>
         </>
       )}
@@ -149,20 +155,26 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
       <aside className="ev-side">{side}</aside>
 
       <div className="ev-body">
-        <section>
-          <h2>Probability it has happened, by date</h2>
-          <p className="small muted sub">Each dot is a market in the ladder (cleaned price). Lines interpolate between them, starting from 0% today.</p>
-          <div className="panel"><CurveChart series={series} today={today}
+        <section className="panel">
+          <div className="panel-title">
+            <span className="eyebrow">Probability it has happened, by date</span>
+            <span className="small muted">{series.length} venue{series.length === 1 ? "" : "s"} · {nPoints} markets</span>
+          </div>
+          <CurveChart series={series} today={today}
             implied={h.implied_date ? toDays(h.implied_date) : null}
-            median={h.median_date && !h.median_after_cap ? toDays(h.median_date) : null} /></div>
+            median={h.median_date && !h.median_after_cap ? toDays(h.median_date) : null} />
+          <p className="small muted" style={{ margin: "10px 0 0" }}>Each dot is a market in the ladder (cleaned price). Lines interpolate between them, starting from 0% today.</p>
         </section>
 
         {e.contract && <section><OrderBook symbol={e.contract.symbol} /></section>}
 
         <section>
-          <h2>Implied date over time</h2>
           {hist.length ? (
             <div className="panel">
+              <div className="panel-title">
+                <span className="eyebrow">Implied date over time</span>
+                <span className="small muted">{hist.length} daily run{hist.length === 1 ? "" : "s"}</span>
+              </div>
               <HistoryChart points={hist} />
               {hist.length < 2 && <p className="small muted" style={{ margin: "6px 0 0" }}>History starts {fmtDate(history[0].date)}; the line fills in with each daily run.</p>}
               <details>
@@ -186,7 +198,8 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
         </section>
 
         <section className="details">
-          <h2>Market details</h2>
+          <span className="eyebrow">Market details</span>
+          <h2 style={{ marginTop: 0 }}>How this date was read.</h2>
           {e.notes && <p className="note">{e.notes}</p>}
 
           {e.cross_venue && (

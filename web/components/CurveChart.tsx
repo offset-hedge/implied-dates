@@ -65,7 +65,7 @@ export default function CurveChart({ series, today, implied, median }: Props) {
         {series.map((s) => (
           <span key={s.key}><span className="key" style={{ background: s.color }} />{s.label}</span>
         ))}
-        <span>Gray lines: implied date, median</span>
+        <span className="note-key">Gray lines: implied date, median</span>
       </div>
       <svg width={W} height={H} tabIndex={0} role="img"
            aria-label={`Probability the event has happened by each date, per venue. ${series.map((s) => `${s.label}: ${pct(s.points.at(-1)?.b)} by ${fmtShort(fromDays(s.cap), true)}`).join("; ")}.`}
@@ -73,11 +73,11 @@ export default function CurveChart({ series, today, implied, median }: Props) {
         {[0, 0.25, 0.5, 0.75, 1].map((b) => (
           <g key={b}>
             <line x1={M.left} x2={W - M.right} y1={y(b)} y2={y(b)} stroke={b === 0 ? "var(--axis)" : "var(--grid)"} strokeWidth={1} />
-            <text x={M.left - 8} y={y(b)} dy="0.32em" textAnchor="end" fontSize={12} fill="var(--text-secondary)">{Math.round(b * 100)}%</text>
+            <text x={M.left - 8} y={y(b)} dy="0.32em" textAnchor="end" fontSize={12} fill="var(--text-3)">{Math.round(b * 100)}%</text>
           </g>
         ))}
         {ticks.map((t) => (
-          <text key={t.day} x={x(t.day)} y={H - M.bottom + 18} textAnchor="middle" fontSize={12} fill="var(--text-secondary)">{t.label}</text>
+          <text key={t.day} x={x(t.day)} y={H - M.bottom + 18} textAnchor="middle" fontSize={12} fill="var(--text-3)">{t.label}</text>
         ))}
         {markers.sort((a, b) => a.d - b.d).map((m, i) => {
           // Two close lines: label the left one leftward and the right one rightward, same row.
@@ -90,8 +90,8 @@ export default function CurveChart({ series, today, implied, median }: Props) {
           const dx = anchor === "end" ? -4 : anchor === "start" ? 4 : 0;
           return (
             <g key={m.label}>
-              <line x1={px} x2={px} y1={M.top - 16} y2={H - M.bottom} stroke="var(--text-secondary)" strokeWidth={1} />
-              <text x={px + dx} y={M.top - 8} textAnchor={anchor} fontSize={12} fill="var(--text-secondary)">{m.label}</text>
+              <line x1={px} x2={px} y1={M.top - 16} y2={H - M.bottom} stroke="var(--text-3)" strokeWidth={1} />
+              <text x={px + dx} y={M.top - 8} textAnchor={anchor} fontSize={12} fill="var(--text-3)">{m.label}</text>
             </g>
           );
         })}
@@ -100,9 +100,9 @@ export default function CurveChart({ series, today, implied, median }: Props) {
                 fill="none" stroke={s.color} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
         ))}
         {series.map((s) => s.points.map((p) => (
-          <circle key={`${s.key}-${p.day}`} cx={x(p.day)} cy={y(p.b)} r={4} fill={s.color} stroke="var(--surface-1)" strokeWidth={2} />
+          <circle key={`${s.key}-${p.day}`} cx={x(p.day)} cy={y(p.b)} r={4} fill={s.color} stroke="var(--surface)" strokeWidth={2} />
         )))}
-        {hd !== null && <line x1={x(hd)} x2={x(hd)} y1={M.top} y2={H - M.bottom} stroke="var(--text-primary)" strokeWidth={1} opacity={0.5} />}
+        {hd !== null && <line x1={x(hd)} x2={x(hd)} y1={M.top} y2={H - M.bottom} stroke="var(--text-2)" strokeWidth={1} opacity={0.5} />}
       </svg>
       {hd !== null && (
         <div className="tooltip" style={{ top: 40, ...(x(hd) > W / 2 ? { right: W - x(hd) + 12 } : { left: x(hd) + 12 }) }}>

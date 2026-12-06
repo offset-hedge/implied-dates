@@ -70,18 +70,18 @@ export default function HistoryChart({ points }: { points: HistPoint[] }) {
         {yt.map((t) => (
           <g key={t.day}>
             <line x1={M.left} x2={W - M.right} y1={y(t.day)} y2={y(t.day)} stroke="var(--grid)" strokeWidth={1} />
-            <text x={M.left - 8} y={y(t.day)} dy="0.32em" textAnchor="end" fontSize={12} fill="var(--text-secondary)">{t.label}</text>
+            <text x={M.left - 8} y={y(t.day)} dy="0.32em" textAnchor="end" fontSize={12} fill="var(--text-3)">{t.label}</text>
           </g>
         ))}
         <line x1={M.left} x2={W - M.right} y1={H - M.bottom} y2={H - M.bottom} stroke="var(--axis)" strokeWidth={1} />
         {xt.map((t) => (
-          <text key={t.day} x={x(t.day)} y={H - M.bottom + 18} textAnchor="middle" fontSize={12} fill="var(--text-secondary)">{t.label}</text>
+          <text key={t.day} x={x(t.day)} y={H - M.bottom + 18} textAnchor="middle" fontSize={12} fill="var(--text-3)">{t.label}</text>
         ))}
         {SERIES.map((s) => <path key={s.k} d={path(s.k)} fill="none" stroke={s.color} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />)}
         {SERIES.map((s) => points.map((p) => p[s.k] === null ? null : (
-          <circle key={`${s.k}-${p.day}`} cx={x(p.day)} cy={y(p[s.k]!)} r={4} fill={s.color} stroke="var(--surface-1)" strokeWidth={2} />
+          <circle key={`${s.k}-${p.day}`} cx={x(p.day)} cy={y(p[s.k]!)} r={4} fill={s.color} stroke="var(--surface)" strokeWidth={2} />
         )))}
-        {hp && <line x1={x(hp.day)} x2={x(hp.day)} y1={M.top} y2={H - M.bottom} stroke="var(--text-primary)" strokeWidth={1} opacity={0.5} />}
+        {hp && <line x1={x(hp.day)} x2={x(hp.day)} y1={M.top} y2={H - M.bottom} stroke="var(--text-2)" strokeWidth={1} opacity={0.5} />}
       </svg>
       {hp && (
         <div className="tooltip" style={{ top: 30, ...(x(hp.day) > W / 2 ? { right: W - x(hp.day) + 12 } : { left: x(hp.day) + 12 }) }}>

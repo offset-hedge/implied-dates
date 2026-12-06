@@ -6,8 +6,12 @@ import type { LiveContract, MyFill, OrderRow, PositionRow } from "@/lib/exchange
 import { fmtDate, fmtTimestamp, fromDays } from "@/lib/format";
 import { avgEntry, fmtPnl, fmtQty, fmtUsd, positionValue } from "@/lib/money";
 import { errorText } from "@/lib/exchange/config";
+import Roll from "@/components/ui/Roll";
 import { useExchange, useLive } from "./ExchangeProvider";
 import { SETTLE_TEXT } from "./TradePanel";
+import CountUp from "@/components/ui/CountUp";
+
+const pnlClass = (x: number | null | undefined) => (x ?? 0) > 0 ? "pnl-up" : (x ?? 0) < 0 ? "pnl-down" : undefined;
 
 export default function PortfolioView() {
   const { mode, ready, user, summary, api, refresh } = useExchange();
@@ -48,17 +52,17 @@ export default function PortfolioView() {
   return (
     <>
       <div className="kpis">
-        <div className="kpi"><span className="k">Total value</span><strong>{fmtUsd(summary?.equity)}</strong></div>
-        <div className="kpi"><span className="k">P&amp;L</span><strong>{fmtPnl(summary?.pnl)}</strong></div>
+        <div className="kpi lead"><span className="k">Total value</span><strong>{summary ? <CountUp as="usd" to={summary.equity} /> : fmtUsd(undefined)}</strong></div>
+        <div className="kpi"><span className="k">P&amp;L</span><strong className={pnlClass(summary?.pnl)}>{summary ? <CountUp as="pnl" to={summary.pnl} /> : fmtPnl(undefined)}</strong></div>
         <div className="kpi"><span className="k">Cash</span><strong>{fmtUsd(summary?.cash)}</strong></div>
         <div className="kpi"><span className="k">In open orders</span><strong>{fmtUsd(summary?.reserved)}</strong></div>
         <div className="kpi"><span className="k">Positions at mark</span><strong>{fmtUsd(summary?.positions_value)}</strong></div>
       </div>
       {err && <p className="error">{err}</p>}
 
-      <h2>Positions</h2>
+      <div className="section-head" style={{ marginTop: 34 }}><div><span className="eyebrow">Positions</span></div></div>
       {rows.length ? (
-        <div className="table-scroll panel" style={{ padding: 0 }}>
+        <div className="table-scroll panel">
           <table>
             <thead><tr><th>Market</th><th>Position</th><th>Avg price</th><th>Mark</th><th className="num">Value</th><th className="num">P&amp;L</th><th /></tr></thead>
             <tbody>
@@ -66,15 +70,15 @@ export default function PortfolioView() {
                 <tr key={r.p.symbol}>
                   <td className="wrapcell">
                     {r.c ? <Link href={`/e/${r.c.event_id}/`}>{r.c.event_name}</Link> : r.p.symbol}
-                    <div className="small muted"><code>{r.p.symbol}</code></div>
+                    <div><code>{r.p.symbol}</code></div>
                   </td>
                   <td>{fmtQty(r.p.qty)}</td>
                   <td>{r.avg === null ? "—" : fmtDate(fromDays(Math.round(r.avg)))}</td>
                   <td>{fmtDate(r.at)}{r.c?.status === "settled" && <div className="small muted">settled ({SETTLE_TEXT[r.c.settlement_reason ?? ""] ?? ""})</div>}</td>
                   <td className="num">{r.p.qty ? fmtUsd(r.value) : "—"}</td>
-                  <td className="num">{fmtPnl(r.unreal + r.p.realized)}</td>
+                  <td className={`num ${pnlClass(r.unreal + r.p.realized) ?? ""}`}>{fmtPnl(r.unreal + r.p.realized)}</td>
                   <td>{r.p.qty !== 0 && r.c?.status === "open" && r.c.tradeable && (
-                    <button className="btn small-btn" disabled={busy !== null} onClick={() => close(r)}>{busy === `close-${r.p.symbol}` ? "Closing…" : "Close"}</button>
+                    <button className="btn small-btn" disabled={busy !== null} onClick={() => close(r)}>{busy === `close-${r.p.symbol}` ? "Closing…" : <Roll>Close</Roll>}</button>
                   )}</td>
                 </tr>
               ))}
@@ -83,21 +87,21 @@ export default function PortfolioView() {
         </div>
       ) : <p className="note">No positions yet. Pick a <Link href="/">market</Link> and buy (later) or sell (earlier).</p>}
 
-      <h2>Open orders</h2>
+      <div className="section-head" style={{ marginTop: 34 }}><div><span className="eyebrow">Open orders</span></div></div>
       {(orders.data ?? []).length ? (
-        <div className="table-scroll panel" style={{ padding: 0 }}>
+        <div className="table-scroll panel">
           <table>
             <thead><tr><th>Market</th><th>Side</th><th>Price</th><th className="num">Filled</th><th className="num">Cash held</th><th>Placed</th><th /></tr></thead>
             <tbody>
               {orders.data!.map((o) => (
                 <tr key={o.id}>
                   <td><code>{o.symbol}</code></td>
-                  <td>{o.side === "buy" ? "Buy · later" : "Sell · earlier"}</td>
+                  <td><span className={`tri ${o.side === "buy" ? "later" : "earlier"}`} aria-hidden>{o.side === "buy" ? "▲" : "▼"}</span> {o.side === "buy" ? "Buy · later" : "Sell · earlier"}</td>
                   <td>{fmtDate(o.price)}</td>
                   <td className="num">{o.qty - o.remaining} / {o.qty}</td>
                   <td className="num">{fmtUsd(o.reserved)}</td>
                   <td className="small muted">{fmtTimestamp(o.created_at)}</td>
-                  <td><button className="btn small-btn" disabled={busy !== null} onClick={() => act(`cancel-${o.id}`, () => api!.cancelOrder(o.id))}>Cancel</button></td>
+                  <td><button className="btn small-btn" disabled={busy !== null} onClick={() => act(`cancel-${o.id}`, () => api!.cancelOrder(o.id))}><Roll>Cancel</Roll></button></td>
                 </tr>
               ))}
             </tbody>
@@ -105,9 +109,9 @@ export default function PortfolioView() {
         </div>
       ) : <p className="muted small">No open orders.</p>}
 
-      <h2>Trade history</h2>
+      <div className="section-head" style={{ marginTop: 34 }}><div><span className="eyebrow">Trade history</span></div></div>
       {(fills.data ?? []).length ? (
-        <div className="table-scroll panel" style={{ padding: 0 }}>
+        <div className="table-scroll panel">
           <table>
             <thead><tr><th>Time</th><th>Market</th><th>Side</th><th className="num">Contracts</th><th>Price</th></tr></thead>
             <tbody>
@@ -115,7 +119,7 @@ export default function PortfolioView() {
                 <tr key={f.id}>
                   <td className="small">{fmtTimestamp(f.created_at)}</td>
                   <td><code>{f.symbol}</code></td>
-                  <td>{f.side === "buy" ? "Buy · later" : "Sell · earlier"}</td>
+                  <td><span className={`tri ${f.side === "buy" ? "later" : "earlier"}`} aria-hidden>{f.side === "buy" ? "▲" : "▼"}</span> {f.side === "buy" ? "Buy · later" : "Sell · earlier"}</td>
                   <td className="num">{f.qty}</td>
                   <td>{fmtDate(f.price)}</td>
                 </tr>

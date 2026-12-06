@@ -6,7 +6,10 @@ export const metadata: Metadata = { title: "Account", robots: { index: false } }
 export default function AccountPage() {
   return (
     <>
-      <h1>Account</h1>
+      <header className="page-head">
+        <span className="eyebrow">Account</span>
+        <h1>Your account.</h1>
+      </header>
       <AccountView />
     </>
   );

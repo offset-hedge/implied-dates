@@ -8,8 +8,11 @@ export default function Methodology() {
   const { thresholds: t, methodology_version } = loadCurrent();
   return (
     <div className="method">
-      <h1>Methodology</h1>
-      <p className="muted">Version {methodology_version}. The full write-up, with worked examples, is in <code>METHODOLOGY.md</code> in the repo.</p>
+      <header className="page-head">
+        <span className="eyebrow">How it works<span className="sep">·</span>Methodology v{methodology_version}</span>
+        <h1>Reading a date off a ladder.</h1>
+        <p className="lede">The full write-up, with worked examples, is in <code>METHODOLOGY.md</code> in the repo.</p>
+      </header>
 
       <h2>What the number means</h2>
       <p>

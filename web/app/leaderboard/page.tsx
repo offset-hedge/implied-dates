@@ -14,11 +14,14 @@ export const metadata: Metadata = {
 export default function LeaderboardPage() {
   return (
     <>
-      <h1>Leaderboard</h1>
-      <p className="muted lede">
-        P&amp;L from $10,000 in paper money, with open positions valued at the daily mark (not the last trade, so it
-        can&apos;t be pushed around). Traders with at least one fill. Paper money only: no prizes.
-      </p>
+      <header className="page-head">
+        <span className="eyebrow">Leaderboard<span className="sep">·</span>Paper money</span>
+        <h1>Who reads the calendar best.</h1>
+        <p className="lede">
+          P&amp;L from $10,000 in paper money, with open positions valued at the daily mark (not the last trade, so it
+          can&apos;t be pushed around). Traders with at least one fill. Paper money only: no prizes.
+        </p>
+      </header>
       <LeaderboardView />
     </>
   );
