@@ -3,13 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import AccountChip from "@/components/exchange/AccountChip";
 import BrandMark from "./BrandMark";
 
 const NAV = [
-  { href: "/", label: "Markets" },
-  { href: "/leaderboard/", label: "Leaderboard" },
-  { href: "/portfolio/", label: "Portfolio" },
+  { href: "/", label: "Events" },
+  { href: "/backtest/", label: "Backtest" },
   { href: "/methodology/", label: "How It Works" },
 ];
 
@@ -54,7 +52,6 @@ export default function SiteHeader() {
           ))}
         </nav>
         <div className="nav-actions">
-          <AccountChip />
           <button className="nav-toggle" aria-label="Menu" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(!open)}>
             <span className="nav-toggle-bars" aria-hidden /><span className="nav-toggle-label">Menu</span>
           </button>

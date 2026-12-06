@@ -3,7 +3,7 @@
 // file keeps a .png extension and GitHub Pages serves it as image/png.
 //
 // Same look as the site: the dark mint ground, Newsreader figures, Inter text and a
-// Geist Mono symbol. Satori can't read WOFF2 or variable fonts, so assets/og-fonts/
+// Geist Mono labels. Satori can't read WOFF2 or variable fonts, so assets/og-fonts/
 // holds static TTF instances of the site's fonts (SIL OFL; licences alongside).
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -73,7 +73,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ id: str
     : `Median ${medianText(h)} · ${pct(h.p_by_cap)} chance by ${fmtDate(h.cap_date)}`;
   const svg = h ? curveSvg(e.venues ?? [], doc.today) : "";
   const venues = (e.venues ?? []).filter((v) => v.curve.length).map((v) => v.key);
-  const eyebrow = [CATEGORY_LABEL[e.category ?? ""] ?? e.category, e.contract?.symbol].filter(Boolean).join("  ·  ").toUpperCase();
+  const eyebrow = String(CATEGORY_LABEL[e.category ?? ""] ?? e.category ?? "Event").toUpperCase();
 
   return new ImageResponse(
     (

@@ -9,7 +9,6 @@
 Outputs
     data/current.json                 latest snapshot for every event
     data/history/<event_id>.json      append-only, one record per day
-    data/contracts.json               paper timing futures: every contract listed, open and settled
     out/daily_post.md                 movers digest with draft sentences (review before posting)
 
 If a venue's API call fails, that ladder's previous data is kept and the event
@@ -25,7 +24,7 @@ from pathlib import Path
 
 import yaml
 
-from . import contracts, fetch_kalshi, fetch_polymarket
+from . import fetch_kalshi, fetch_polymarket
 from .http import Client, FetchError
 from .implied import Implied, compute
 from .ladder import Curve, Point, Quote, build_curve
@@ -194,19 +193,17 @@ def append_history(path: Path, record: dict) -> None:
 # --- per-event ---------------------------------------------------------------
 
 def process_event(ev: dict, client: Client, today: date, now: datetime, previous: dict | None,
-                  history: list[dict]) -> tuple[dict, dict | None, dict | None]:
-    """Return (current.json entry, history record or None, headline curves for
-    the paper contract: {"mid", "later", "earlier"} or None)."""
+                  history: list[dict]) -> tuple[dict, dict | None]:
+    """Return (current.json entry, history record or None)."""
     base = {k: ev.get(k) for k in ("id", "name", "description", "category", "notes")}
     if ev.get("resolved"):
         entry = dict(previous or base, **base)
         entry.update(status="resolved", resolved_on=iso(ev["resolved"]) if isinstance(ev["resolved"], date) else None)
-        return entry, None, None
+        return entry, None
 
     prev_venues = {v["key"]: v for v in (previous or {}).get("venues", [])}
     venues: dict[str, dict] = {}
     curves: dict[str, list[tuple[date, float]]] = {}
-    quotes_by_venue: dict[str, list[Quote]] = {}
     warnings: list[str] = []
     failed: list[str] = []
     resolved_hits: list[Quote] = []
@@ -227,7 +224,6 @@ def process_event(ev: dict, client: Client, today: date, now: datetime, previous
             continue
         warnings += [f"{key}: {x}" for x in w]
         resolved_hits += [q for q in quotes if q.resolved_yes]
-        quotes_by_venue[key] = quotes
         curve = build_curve(quotes, ladder["shape"], today, now)
         res = compute(curve.points, today)
         venues[key] = venue_block(key, ladder, curve, res, w, fetched_at)
@@ -238,7 +234,7 @@ def process_event(ev: dict, client: Client, today: date, now: datetime, previous
         entry = dict(previous or base, **base)
         entry.update(status="resolved", resolved_by_market=first.market_id, resolved_by_deadline=iso(first.deadline),
                      last_checked=fetched_at)
-        return entry, None, None
+        return entry, None
 
     # Headline venue: the configured primary, unless it has no usable curve.
     primary = ev["primary_venue"]
@@ -248,7 +244,7 @@ def process_event(ev: dict, client: Client, today: date, now: datetime, previous
     if headline_key is None:
         entry.update(status="insufficient_data", headline=None, flags=["no_usable_ladder"] + (["fetch_failed"] if failed else []),
                      venues=list(venues.values()), warnings=warnings, last_updated=fetched_at)
-        return entry, None, None
+        return entry, None
     if headline_key != primary:
         flags.append("primary_unavailable")
 
@@ -305,14 +301,7 @@ def process_event(ev: dict, client: Client, today: date, now: datetime, previous
                         "p": p["probability"], "b": p["adjusted"], "method": p["price_method"]}
                        for v in venues.values() if v["status"] == "ok" for p in v["points"]],
         }
-    # Curves for the paper contract: the headline at mid, and rebuilt at the bid/ask
-    # (only from fresh quotes; a stale venue quotes its mark on both sides).
-    sides = {"mid": curves[headline_key]}
-    if headline_key in quotes_by_venue:
-        shape = ev["venues"][headline_key]["shape"]
-        for side in contracts.SIDES:
-            sides[side] = build_curve(contracts.side_quotes(quotes_by_venue[headline_key], side), shape, today, now).points
-    return entry, record, sides
+    return entry, record
 
 
 # --- digest ------------------------------------------------------------------
@@ -362,20 +351,13 @@ def run(config_path: Path, data_dir: Path, out_dir: Path, client: Client, today:
     previous = {}
     if current_path.exists():
         previous = {e["id"]: e for e in json.loads(current_path.read_text()).get("events", [])}
-    contracts_path = data_dir / "contracts.json"
-    registry = contracts.load(contracts_path)
     events = []
     for ev in config:
         hpath = data_dir / "history" / f"{ev['id']}.json"
         history = load_history(hpath)
-        entry, record, sides = process_event(ev, client, today, now, previous.get(ev["id"]), history)
-        stale = sides is not None and "later" not in sides  # headline venue reused yesterday's data
-        entry["contract"] = contracts.update(registry, ev, entry, sides, today, stale=stale)
+        entry, record = process_event(ev, client, today, now, previous.get(ev["id"]), history)
         events.append(entry)
         if record:
-            c = entry["contract"]
-            if c and c["status"] == "open" and c["marked_on"] == today.isoformat():
-                record["contract"] = {k: c[k] for k in ("symbol", "cap", "mark", "buy", "sell")}
             append_history(hpath, record)
     doc = {
         "generated_at": now.isoformat(timespec="seconds"),
@@ -383,12 +365,10 @@ def run(config_path: Path, data_dir: Path, out_dir: Path, client: Client, today:
         "methodology_version": METHODOLOGY_VERSION,
         "thresholds": {"thin_volume": THIN_VOLUME, "stale_hours": STALE_HOURS, "wide_spread": WIDE_SPREAD,
                        "disagree_days": DISAGREE_DAYS},
-        "paper_dollars_per_day": contracts.DOLLARS_PER_DAY,
         "events": events,
     }
     data_dir.mkdir(parents=True, exist_ok=True)
     current_path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
-    contracts.save(contracts_path, registry)
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "daily_post.md").write_text(daily_post(events, today))
     return doc

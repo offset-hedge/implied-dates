@@ -10,3 +10,4 @@ web/out/
 *.tsbuildinfo
 .env*
 !.env.example
+out/backtest/

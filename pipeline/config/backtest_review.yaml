@@ -1,0 +1,63 @@
+# Hand review of the backtest event list, applied by `python -m pipeline.backtest_discover draft`.
+# Refs: a Kalshi series, event or market ticker, or a Polymarket event slug.
+
+# Ladders the matcher put together that ask different questions.
+unpair:
+  - [KXXITAIWAN, will-xi-jinping-visit-us-before-2027]             # Taiwan vs the US
+  - [KXVANCEPAKISTAN, will-trump-visit-pakistan-by-april-30]        # Vance vs Trump
+  - [KXMEDIARELEASEICEMAN, will-drake-release-iceman-by]            # a show episode vs the album
+  - [KXMEDIARELEASEICEMAN, KXSPOTIFYALBUMRELEASEDATEDRAKE]
+  # Kalshi's IPO series settle when the company *confirms* an IPO; Polymarket's when it lists.
+  - [KXIPOSPACEX, spacex-ipo-by]
+  - [KXIPOSPACEX, spacex-ipo-date-182]
+  - [KXIPO, kraken-ipo-in-2025]
+
+# Same question in different words; the timing and settlement checks still apply.
+pair:
+  - [KXLEAVESTARMER, starmer-out-in-2025]                           # leaves as PM / out
+  - [KXLEAVEPOWELL, jerome-powell-out-as-fed-chair-by]              # no longer Fed Chair
+  - [KXLEAVEPOWELL, jerome-powell-departs-as-fed-chair-by]
+  - [KXDIAZOUT, miguel-daz-canel-out-as-leader-of-cuba-by-june-30]   # leaves office / out as leader
+  - [KXCOMMISHFDA, heidi-overton-confirmed-as-fda-commissioner-by]   # confirmed as FDA Commissioner
+  - [KXFEDCHAIRCONFIRMED, kevin-warsh-confirmed-as-fed-chair-by-may-15]  # Trump's first pick was Warsh
+  - [KXGPT-ASTRA61, gpt-astra-6pt1-released-byptptpt]               # Astra 6.1 (6.1+)
+  - [KXFABLERESTORE, claude-fable-5-restored-for-us-customers-by-20260613193753196]  # access restored in the US
+
+# Ladders left out, with why (the keyword rules miss these).
+drop:
+  - {ref: what-day-will-the-ap-call-the-election, why: election}
+  - {ref: bab-el-mandeb-strait-effectively-closed-by, why: war-linked (shipping attacks)}
+
+# Per event (by id): name, category, description, notes, a reviewed outcome, or drop: <why>.
+events:
+  starmer-out:
+    name: Keir Starmer out as Prime Minister
+  will-donald-trump-issue-any-official-announcement-e-g-tr:
+    name: Trump names his Attorney General nominee
+  will-donald-trump-issue-any-announcement-e-g-truth-socia:
+    name: Trump names the next Press Secretary (acting counts)
+  will-donald-trump-issue-any-announcement-e-g-truth-socia-2027:
+    name: Trump names the next Press Secretary (acting doesn't count)
+  will-legislation-that-reauthorizes-fisa-section-702-auth:
+    name: FISA Section 702 reauthorization becomes law
+  will-the-house-vote-on-an-omnibus-spending-bill-minibus:
+    name: House votes on an omnibus, minibus or government-wide CR
+  will-jerome-powell-leave-member-of-the-board-of-governor:
+    name: Jerome Powell leaves the Fed Board of Governors
+  will-taylor-swift-release-a-new-album-after-issuance-and:
+    name: Taylor Swift releases a new album
+  will-taylor-swift-release-the-life-of-a-showgirl-before:
+    name: Taylor Swift releases The Life of a Showgirl
+  # Kalshi's IPO series settle when the company confirms an IPO, not on the listing day.
+  when-will-anthropic-officially-announce-an-ipo: {name: Anthropic confirms an IPO}
+  when-will-spacex-ipo: {name: SpaceX confirms an IPO}
+  when-will-anduril-ipo: {name: Anduril confirms an IPO}
+  when-will-brex-ipo: {name: Brex confirms an IPO}
+  when-will-canva-officially-announce-an-ipo: {name: Canva confirms an IPO}
+  when-will-discord-ipo: {name: Discord confirms an IPO}
+  when-will-fannie-mae-officially-announce-an-ipo: {name: Fannie Mae confirms an IPO}
+  when-will-skims-officially-announce-an-ipo: {name: Skims confirms an IPO}
+  when-will-starlink-ipo: {name: Starlink confirms an IPO}
+  when-will-stripe-ipo: {name: Stripe confirms an IPO}
+  when-will-waymo-officially-announce-an-ipo: {name: Waymo confirms an IPO}
+  what-day-will-the-lighter-airdrop-be-2026: {name: "Lighter airdrop date (2026 listing)"}

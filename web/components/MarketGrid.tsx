@@ -5,12 +5,10 @@ import { useMemo, useState } from "react";
 import { Delta, QualityBadge } from "./Badges";
 import EventTable, { type Row } from "./EventTable";
 import { CATEGORY_LABEL } from "@/lib/categories";
-import { fmtDate } from "@/lib/format";
 
 export type Card = {
   id: string;
   name: string;
-  symbol: string | null;
   category: string;
   big: string; // headline date text
   bigLabel: string; // "Expected" | "Median"
@@ -18,11 +16,8 @@ export type Card = {
   delta7: number | null;
   curve: [number, number][]; // (0..1 x, B)
   color: string;
-  buy: string | null;
-  sell: string | null;
   venueLine: string;
   flags: string[];
-  active: boolean;
 };
 
 /** The headline probability curve, today to the last deadline (no axes: the event page has the full chart). */
@@ -78,7 +73,7 @@ export default function MarketGrid({ cards, rows }: { cards: Card[]; rows: Row[]
               <Link href={`/e/${c.id}/`} className="mcard-link" aria-label={c.name} />
               <div className="mcard-top">
                 <span className="eyebrow">{CATEGORY_LABEL[c.category] ?? c.category}</span>
-                {c.delta7 ? <Delta days={c.delta7} /> : c.symbol ? <code>{c.symbol}</code> : null}
+                {c.delta7 ? <Delta days={c.delta7} /> : null}
               </div>
               <h3>{c.name}</h3>
               <div className="mcard-big">
@@ -87,12 +82,6 @@ export default function MarketGrid({ cards, rows }: { cards: Card[]; rows: Row[]
               </div>
               <div className="mcard-sub">{c.sub}</div>
               <Spark curve={c.curve} color={c.color} />
-              {c.active && c.buy && c.sell ? (
-                <div className="quotes">
-                  <Link href={`/e/${c.id}/?side=buy`} className="q later"><span><span className="tri later" aria-hidden>▲</span> Buy Later</span><strong>{fmtDate(c.buy)}</strong></Link>
-                  <Link href={`/e/${c.id}/?side=sell`} className="q earlier"><span><span className="tri earlier" aria-hidden>▼</span> Sell Earlier</span><strong>{fmtDate(c.sell)}</strong></Link>
-                </div>
-              ) : <div className="quotes none">Not trading today</div>}
               <div className="mcard-foot">
                 <span>{c.venueLine}</span>
                 <QualityBadge flags={c.flags} />

@@ -4,8 +4,6 @@ import { notFound } from "next/navigation";
 import CurveChart, { type CurveSeries } from "@/components/CurveChart";
 import HistoryChart from "@/components/HistoryChart";
 import { CATEGORY_LABEL } from "@/lib/categories";
-import OrderBook from "@/components/exchange/OrderBook";
-import TradePanel from "@/components/exchange/TradePanel";
 import { Delta, QualityBadge } from "@/components/Badges";
 import CountUp from "@/components/ui/CountUp";
 import { loadCurrent, loadHistory } from "@/lib/data";
@@ -61,13 +59,12 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
   const allFlags = [...new Set([...flags, ...venues.flatMap((v) => v.flags)])];
   const h = e.headline ?? null;
   const mostly = flags.includes("mostly_capped");
-  const side = e.contract ? <TradePanel contract={e.contract} eventName={e.name} /> : null;
 
   const head = (
     <div className="ev-head">
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href="/" className="back">← Markets</Link>
-        <span className="eyebrow">{CATEGORY_LABEL[e.category ?? ""] ?? e.category}{e.contract && <><span className="sep">·</span>{e.contract.symbol}</>}</span>
+        <Link href="/" className="back">← All events</Link>
+        <span className="eyebrow">{CATEGORY_LABEL[e.category ?? ""] ?? e.category}</span>
       </nav>
       <h1>{e.name}</h1>
       <p className="ev-desc">{e.description}</p>
@@ -118,12 +115,7 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
   );
 
   if (!h) {
-    return (
-      <div className="ev">
-        {head}
-        <aside className="ev-side">{side}</aside>
-      </div>
-    );
+    return <div className="ev">{head}</div>;
   }
 
   const series: CurveSeries[] = venues
@@ -145,14 +137,19 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
     day: toDays(r.date),
     implied: r.implied_date ? toDays(r.implied_date) : null,
     median: r.median_date ? toDays(r.median_date) : null,
+    p25: r.p25_date ? toDays(r.p25_date) : null,
+    p75: r.p75_date ? toDays(r.p75_date) : null,
+    cap: toDays(r.cap_date),
   }));
+  const nBackfill = history.filter((r) => r.backfill).length;
+  const firstLive = history.find((r) => !r.backfill);
+  const liveFrom = nBackfill && firstLive ? toDays(firstLive.date) : null;
   const unitOf = (key: string) => venues.find((v) => v.key === key)?.volume_unit ?? "contracts";
   const nPoints = venues.reduce((n, v) => n + v.points.length, 0);
 
   return (
     <div className="ev">
       {head}
-      <aside className="ev-side">{side}</aside>
 
       <div className="ev-body">
         <section className="panel">
@@ -166,26 +163,33 @@ export default async function EventPage({ params }: { params: Promise<{ id: stri
           <p className="small muted" style={{ margin: "10px 0 0" }}>Each dot is a market in the ladder (cleaned price). Lines interpolate between them, starting from 0% today.</p>
         </section>
 
-        {e.contract && <section><OrderBook symbol={e.contract.symbol} /></section>}
-
         <section>
           {hist.length ? (
             <div className="panel">
               <div className="panel-title">
                 <span className="eyebrow">Implied date over time</span>
-                <span className="small muted">{hist.length} daily run{hist.length === 1 ? "" : "s"}</span>
+                <span className="small muted">
+                  {nBackfill ? <>{nBackfill} days rebuilt from price history · {hist.length - nBackfill} live run{hist.length - nBackfill === 1 ? "" : "s"}</>
+                    : <>{hist.length} daily run{hist.length === 1 ? "" : "s"}</>}
+                </span>
               </div>
-              <HistoryChart points={hist} />
+              <HistoryChart points={hist} band={nBackfill > 0} liveFrom={liveFrom} />
+              {nBackfill > 0 && (
+                <p className="small muted" style={{ margin: "10px 0 0" }}>
+                  Days before the first live run are rebuilt from the venues&apos; daily price history with the same math
+                  (<Link href="/backtest/">see the backtest</Link>). The band is the middle 50%.
+                </p>
+              )}
               {hist.length < 2 && <p className="small muted" style={{ margin: "6px 0 0" }}>History starts {fmtDate(history[0].date)}; the line fills in with each daily run.</p>}
               <details>
                 <summary>History table</summary>
                 <div className="table-scroll">
                   <table>
-                    <thead><tr><th>Run date</th><th>Venue</th><th>Implied date</th><th>Median</th><th className="num">P(beyond cap)</th><th>Cap</th></tr></thead>
+                    <thead><tr><th>Run date</th><th>Source</th><th>Venue</th><th>Implied date</th><th>Median</th><th className="num">P(beyond cap)</th><th>Cap</th></tr></thead>
                     <tbody>
                       {[...history].reverse().map((r) => (
                         <tr key={r.date}>
-                          <td>{fmtDate(r.date)}</td><td>{venueLabel(r.venue)}</td><td>{fmtDate(r.implied_date)}</td>
+                          <td>{fmtDate(r.date)}</td><td>{r.backfill ? "Rebuilt" : "Live"}</td><td>{venueLabel(r.venue)}</td><td>{fmtDate(r.implied_date)}</td>
                           <td>{quantileText(r.median_date, r.cap_date)}</td><td className="num">{pct(r.p_beyond_cap)}</td><td>{fmtDate(r.cap_date)}</td>
                         </tr>
                       ))}

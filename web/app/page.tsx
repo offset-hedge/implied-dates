@@ -3,7 +3,7 @@ import type { Row } from "@/components/EventTable";
 import MarketGrid, { Spark, type Card } from "@/components/MarketGrid";
 import CountUp from "@/components/ui/CountUp";
 import { CATEGORY_LABEL } from "@/lib/categories";
-import { loadCurrent } from "@/lib/data";
+import { loadBacktest, loadCurrent } from "@/lib/data";
 import { fmtDate, fmtVolume, medianText, pct, toDays, venueColor, venueLabel } from "@/lib/format";
 import type { EventEntry } from "@/lib/types";
 
@@ -17,6 +17,8 @@ function sparkCurve(e: EventEntry, today: number): [number, number][] {
 
 export default function Home() {
   const doc = loadCurrent();
+  const bt = loadBacktest();
+  const bt30 = bt?.horizons.find((h) => h.h === 30);
   const today = toDays(doc.today);
   const venues = new Set(doc.events.flatMap((e) => (e.venues ?? []).map((v) => v.platform)));
 
@@ -44,7 +46,6 @@ export default function Home() {
     return {
       id: e.id,
       name: e.name,
-      symbol: e.contract?.symbol ?? null,
       category: e.category ?? "other",
       big: !h ? (e.status === "resolved" ? "Resolved" : "No data") : mostly ? medianText(h).replace(/^after/, "After") : fmtDate(h.implied_date),
       bigLabel: !h ? "" : mostly ? "Median" : "Expected",
@@ -52,11 +53,8 @@ export default function Home() {
       delta7: e.delta_7d_days ?? e.delta_1d_days ?? null,
       curve: sparkCurve(e, today),
       color: venueColor(e.headline_venue ?? "kalshi"),
-      buy: e.contract?.status === "open" ? e.contract.buy : null,
-      sell: e.contract?.status === "open" ? e.contract.sell : null,
       venueLine: h ? `${venueLabel(h.venue)} · ${fmtVolume(h.total_volume, h.volume_unit)}` : "",
       flags: e.flags ?? [],
-      active: e.status === "active" && !!e.contract?.tradeable,
     };
   });
 
@@ -71,15 +69,22 @@ export default function Home() {
     <>
       <section className="home-hero">
         <div>
-          <span className="eyebrow">Markets<span className="sep">·</span>Updated daily</span>
+          <span className="eyebrow">Research<span className="sep">·</span>Updated daily</span>
           <h1>When will it happen?</h1>
           <p className="lede">
-            Every market here is priced as a date: when Kalshi and Polymarket traders expect the event, read off their
-            timing ladders. Buy if you think it&apos;s later, sell if earlier. Paper money, $10,000 to start.
+            Prediction markets list the same question at several deadlines: will it happen by March, by June, by December?
+            Read together, those prices give a date. Each event here shows when Kalshi and Polymarket traders expect it,
+            how sure they are, and how that has moved.
           </p>
           <p className="hero-meta">
             {doc.events.length} events · {venues.size} venues · as of {fmtDate(doc.today)} · <Link href="/methodology/">How it works</Link>
           </p>
+          {bt && bt30 && (
+            <p className="hero-meta">
+              Track record: across {(bt.counts.occurred + bt.counts.not_by_cap).toLocaleString("en-US")} past events since 2024, the date 30 days out
+              missed by {bt30.mae_days} days on average · <Link href="/backtest/">See the backtest</Link>
+            </p>
+          )}
         </div>
         {lead && lh && (
           <div className="hq">
@@ -101,7 +106,7 @@ export default function Home() {
         <nav className="strip" aria-label="Coming up next">
           {next.slice(0, 4).map((e) => (
             <Link key={e.id} href={`/e/${e.id}/`} className="strip-item">
-              <code>{e.contract?.symbol ?? e.id.toUpperCase()}</code>
+              <span className="cat">{CATEGORY_LABEL[e.category ?? ""] ?? e.category}</span>
               <strong>{fmtDate(e.headline!.implied_date)}</strong>
               <span className="nm">{e.name}</span>
             </Link>
@@ -112,14 +117,14 @@ export default function Home() {
       <section>
         <div className="section-head">
           <div>
-            <span className="eyebrow">All markets</span>
-            <h2>Every ladder, priced as a date.</h2>
+            <span className="eyebrow">All events</span>
+            <h2>Every ladder, read as a date.</h2>
           </div>
         </div>
         <MarketGrid cards={cards} rows={rows} />
         <p className="footnote">
           “Expected” is the market-implied date, capped at the last date each ladder covers; when most of the probability is
-          past that cap the card shows the median instead. Later / Earlier are today&apos;s house prices. Updated once a day.
+          past that cap the card shows the median instead. Updated once a day; the backtest shows how these dates have done.
         </p>
       </section>
     </>

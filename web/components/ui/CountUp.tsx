@@ -2,12 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import { fmtDate, fromDays } from "@/lib/format";
-import { fmtPnl, fmtUsd } from "@/lib/money";
 
 const FORMATS = {
   date: (v: number) => fmtDate(fromDays(Math.round(v))),
-  usd: (v: number) => fmtUsd(v),
-  pnl: (v: number) => fmtPnl(v),
 };
 
 /**
@@ -16,7 +13,7 @@ const FORMATS = {
  * reduced motion both show the real number; later changes (a live refresh) jump
  * straight to the new value.
  */
-export default function CountUp({ to, from, as = "usd", duration = 900 }: {
+export default function CountUp({ to, from, as = "date", duration = 900 }: {
   to: number;
   from?: number;
   as?: keyof typeof FORMATS;

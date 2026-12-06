@@ -1,5 +1,7400 @@
 [
  {
+  "date": "2025-07-30",
+  "venue": "kalshi",
+  "implied_date": "2027-04-12",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.865,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-07-31",
+  "venue": "kalshi",
+  "implied_date": "2027-04-14",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.85,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-01",
+  "venue": "kalshi",
+  "implied_date": "2027-04-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.85,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-02",
+  "venue": "kalshi",
+  "implied_date": "2027-04-10",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.85,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-03",
+  "venue": "kalshi",
+  "implied_date": "2027-03-27",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.83,
+  "cap_date": "2027-05-31",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-04",
+  "venue": "kalshi",
+  "implied_date": "2027-04-05",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.82,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-05",
+  "venue": "kalshi",
+  "implied_date": "2027-04-05",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.82,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-06",
+  "venue": "kalshi",
+  "implied_date": "2027-04-02",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.815,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-07",
+  "venue": "kalshi",
+  "implied_date": "2027-04-02",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.82,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-08",
+  "venue": "kalshi",
+  "implied_date": "2027-04-05",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.82,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-09",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-10",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-11",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-12",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-13",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-14",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-15",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-16",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-17",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-18",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-19",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-20",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.765,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-21",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-22",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-23",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-24",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-25",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-26",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-27",
+  "venue": "kalshi",
+  "implied_date": "2027-03-16",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-28",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-29",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-30",
+  "venue": "kalshi",
+  "implied_date": "2027-03-18",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 22,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-08-31",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-01",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-02",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-03",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-04",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-05",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-06",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-07",
+  "venue": "kalshi",
+  "implied_date": "2027-03-17",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-08",
+  "venue": "kalshi",
+  "implied_date": "2027-03-16",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.7641,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-09",
+  "venue": "kalshi",
+  "implied_date": "2027-03-18",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-10",
+  "venue": "kalshi",
+  "implied_date": "2027-03-18",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-11",
+  "venue": "kalshi",
+  "implied_date": "2027-03-18",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-12",
+  "venue": "kalshi",
+  "implied_date": "2027-03-18",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-13",
+  "venue": "kalshi",
+  "implied_date": "2027-03-18",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-14",
+  "venue": "kalshi",
+  "implied_date": "2027-03-15",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-15",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-16",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-17",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-18",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-19",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-20",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-21",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.77,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-22",
+  "venue": "kalshi",
+  "implied_date": "2027-03-18",
+  "median_date": null,
+  "p25_date": "2027-05-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.72,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-23",
+  "venue": "kalshi",
+  "implied_date": "2027-03-03",
+  "median_date": null,
+  "p25_date": "2027-03-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.72,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-24",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.78,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-25",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.78,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-26",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.78,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-27",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.78,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-28",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.78,
+  "cap_date": "2027-05-31",
+  "n_points": 21,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-29",
+  "venue": "kalshi",
+  "implied_date": "2027-02-22",
+  "median_date": null,
+  "p25_date": "2027-05-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.75,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-09-30",
+  "venue": "kalshi",
+  "implied_date": "2027-02-25",
+  "median_date": null,
+  "p25_date": "2027-05-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.75,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-01",
+  "venue": "kalshi",
+  "implied_date": "2027-02-26",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.7711,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-02",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": null,
+  "p25_date": "2027-05-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.75,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-03",
+  "venue": "kalshi",
+  "implied_date": "2027-02-25",
+  "median_date": null,
+  "p25_date": "2027-05-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.75,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-04",
+  "venue": "kalshi",
+  "implied_date": "2027-02-25",
+  "median_date": null,
+  "p25_date": "2027-05-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.75,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-05",
+  "venue": "kalshi",
+  "implied_date": "2027-02-25",
+  "median_date": null,
+  "p25_date": "2027-05-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.75,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-06",
+  "venue": "kalshi",
+  "implied_date": "2027-02-24",
+  "median_date": null,
+  "p25_date": "2027-05-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.725,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-07",
+  "venue": "kalshi",
+  "implied_date": "2027-02-24",
+  "median_date": null,
+  "p25_date": "2027-05-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.72,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-08",
+  "venue": "kalshi",
+  "implied_date": "2027-02-20",
+  "median_date": null,
+  "p25_date": "2027-05-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.725,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-09",
+  "venue": "kalshi",
+  "implied_date": "2027-02-20",
+  "median_date": null,
+  "p25_date": "2027-05-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.725,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-10",
+  "venue": "kalshi",
+  "implied_date": "2027-02-20",
+  "median_date": null,
+  "p25_date": "2027-05-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.725,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-11",
+  "venue": "kalshi",
+  "implied_date": "2027-02-25",
+  "median_date": null,
+  "p25_date": "2027-05-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.725,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-12",
+  "venue": "kalshi",
+  "implied_date": "2027-02-28",
+  "median_date": null,
+  "p25_date": "2027-05-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.725,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-13",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": null,
+  "p25_date": "2027-05-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.725,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-14",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": null,
+  "p25_date": "2027-05-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.72,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-15",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": null,
+  "p25_date": "2027-05-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.71,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-16",
+  "venue": "kalshi",
+  "implied_date": "2027-02-28",
+  "median_date": null,
+  "p25_date": "2027-05-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.715,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-17",
+  "venue": "kalshi",
+  "implied_date": "2027-02-28",
+  "median_date": null,
+  "p25_date": "2027-05-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.715,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-18",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": null,
+  "p25_date": "2027-05-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.715,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-19",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": null,
+  "p25_date": "2027-05-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.715,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-20",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": null,
+  "p25_date": "2027-03-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.675,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-21",
+  "venue": "kalshi",
+  "implied_date": "2027-03-05",
+  "median_date": null,
+  "p25_date": "2027-03-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.685,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-22",
+  "venue": "kalshi",
+  "implied_date": "2027-03-06",
+  "median_date": null,
+  "p25_date": "2027-03-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.685,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-23",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": null,
+  "p25_date": "2027-04-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.68,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-24",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": null,
+  "p25_date": "2027-04-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.68,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-25",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": null,
+  "p25_date": "2027-04-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.68,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-26",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": null,
+  "p25_date": "2027-04-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.68,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-27",
+  "venue": "kalshi",
+  "implied_date": "2027-03-06",
+  "median_date": null,
+  "p25_date": "2027-03-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.68,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-28",
+  "venue": "kalshi",
+  "implied_date": "2027-01-02",
+  "median_date": "2027-05-09",
+  "p25_date": "2026-09-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.465,
+  "cap_date": "2027-05-31",
+  "n_points": 20,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-29",
+  "venue": "kalshi",
+  "implied_date": "2026-10-29",
+  "median_date": "2027-05-12",
+  "p25_date": "2026-03-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-30",
+  "venue": "kalshi",
+  "implied_date": "2026-09-12",
+  "median_date": "2027-03-05",
+  "p25_date": "2026-01-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.3863,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-10-31",
+  "venue": "kalshi",
+  "implied_date": "2027-02-04",
+  "median_date": "2027-05-06",
+  "p25_date": "2026-12-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.42,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-01",
+  "venue": "kalshi",
+  "implied_date": "2027-02-02",
+  "median_date": "2027-05-04",
+  "p25_date": "2026-12-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.41,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-02",
+  "venue": "kalshi",
+  "implied_date": "2026-11-11",
+  "median_date": "2027-04-17",
+  "p25_date": "2026-05-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-03",
+  "venue": "kalshi",
+  "implied_date": "2026-10-16",
+  "median_date": "2027-01-06",
+  "p25_date": "2026-05-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.3322,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-04",
+  "venue": "kalshi",
+  "implied_date": "2026-10-16",
+  "median_date": "2027-01-06",
+  "p25_date": "2026-05-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.3322,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-05",
+  "venue": "kalshi",
+  "implied_date": "2027-02-09",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.41,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-06",
+  "venue": "kalshi",
+  "implied_date": "2027-02-07",
+  "median_date": "2027-04-25",
+  "p25_date": "2026-11-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.41,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-07",
+  "venue": "kalshi",
+  "implied_date": "2027-02-10",
+  "median_date": "2027-05-06",
+  "p25_date": "2026-11-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-08",
+  "venue": "kalshi",
+  "implied_date": "2027-02-10",
+  "median_date": "2027-05-06",
+  "p25_date": "2026-11-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-09",
+  "venue": "kalshi",
+  "implied_date": "2027-02-09",
+  "median_date": "2027-05-06",
+  "p25_date": "2026-11-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-10",
+  "venue": "kalshi",
+  "implied_date": "2027-02-09",
+  "median_date": "2027-05-05",
+  "p25_date": "2026-11-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-11",
+  "venue": "kalshi",
+  "implied_date": "2027-02-11",
+  "median_date": "2027-05-05",
+  "p25_date": "2026-11-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-12",
+  "venue": "kalshi",
+  "implied_date": "2027-02-11",
+  "median_date": "2027-05-06",
+  "p25_date": "2026-11-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-13",
+  "venue": "kalshi",
+  "implied_date": "2027-01-08",
+  "median_date": "2027-04-21",
+  "p25_date": "2026-06-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-14",
+  "venue": "kalshi",
+  "implied_date": "2026-12-31",
+  "median_date": "2027-04-21",
+  "p25_date": "2026-06-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-15",
+  "venue": "kalshi",
+  "implied_date": "2026-12-28",
+  "median_date": "2027-03-24",
+  "p25_date": "2026-06-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-16",
+  "venue": "kalshi",
+  "implied_date": "2026-12-28",
+  "median_date": "2027-03-24",
+  "p25_date": "2026-06-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-17",
+  "venue": "kalshi",
+  "implied_date": "2027-02-12",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-18",
+  "venue": "kalshi",
+  "implied_date": "2027-02-12",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-19",
+  "venue": "kalshi",
+  "implied_date": "2027-02-13",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-20",
+  "venue": "kalshi",
+  "implied_date": "2027-02-13",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-21",
+  "venue": "kalshi",
+  "implied_date": "2027-02-13",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-22",
+  "venue": "kalshi",
+  "implied_date": "2027-02-14",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-23",
+  "venue": "kalshi",
+  "implied_date": "2027-02-13",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-24",
+  "venue": "kalshi",
+  "implied_date": "2027-02-14",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-25",
+  "venue": "kalshi",
+  "implied_date": "2027-02-14",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-26",
+  "venue": "kalshi",
+  "implied_date": "2027-02-12",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-27",
+  "venue": "kalshi",
+  "implied_date": "2027-02-13",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-28",
+  "venue": "kalshi",
+  "implied_date": "2027-02-13",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-29",
+  "venue": "kalshi",
+  "implied_date": "2027-02-13",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-05-31",
+  "n_points": 19,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-11-30",
+  "venue": "kalshi",
+  "implied_date": "2027-02-14",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-01",
+  "venue": "kalshi",
+  "implied_date": "2027-02-14",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-02",
+  "venue": "kalshi",
+  "implied_date": "2027-02-13",
+  "median_date": "2027-05-07",
+  "p25_date": "2026-11-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-03",
+  "venue": "kalshi",
+  "implied_date": "2027-01-31",
+  "median_date": "2027-04-03",
+  "p25_date": "2026-11-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-04",
+  "venue": "kalshi",
+  "implied_date": "2027-01-29",
+  "median_date": "2027-03-31",
+  "p25_date": "2026-11-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.38,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-05",
+  "venue": "kalshi",
+  "implied_date": "2027-01-31",
+  "median_date": "2027-04-03",
+  "p25_date": "2026-11-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-06",
+  "venue": "kalshi",
+  "implied_date": "2027-02-02",
+  "median_date": "2027-04-05",
+  "p25_date": "2026-11-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-07",
+  "venue": "kalshi",
+  "implied_date": "2027-02-01",
+  "median_date": "2027-04-07",
+  "p25_date": "2026-11-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-08",
+  "venue": "kalshi",
+  "implied_date": "2027-02-02",
+  "median_date": "2027-04-08",
+  "p25_date": "2026-11-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.39,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-09",
+  "venue": "kalshi",
+  "implied_date": "2027-01-31",
+  "median_date": "2027-04-05",
+  "p25_date": "2026-11-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-10",
+  "venue": "kalshi",
+  "implied_date": "2027-01-31",
+  "median_date": "2027-04-09",
+  "p25_date": "2026-11-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-11",
+  "venue": "kalshi",
+  "implied_date": "2027-02-01",
+  "median_date": "2027-04-10",
+  "p25_date": "2026-11-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.435,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-12",
+  "venue": "kalshi",
+  "implied_date": "2027-01-30",
+  "median_date": "2027-03-23",
+  "p25_date": "2026-11-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.41,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-13",
+  "venue": "kalshi",
+  "implied_date": "2027-02-02",
+  "median_date": "2027-03-25",
+  "p25_date": "2026-11-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-14",
+  "venue": "kalshi",
+  "implied_date": "2027-02-02",
+  "median_date": "2027-03-24",
+  "p25_date": "2026-11-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-15",
+  "venue": "kalshi",
+  "implied_date": "2027-02-03",
+  "median_date": "2027-03-26",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.41,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-16",
+  "venue": "kalshi",
+  "implied_date": "2027-02-02",
+  "median_date": "2027-03-26",
+  "p25_date": "2026-11-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.41,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-17",
+  "venue": "kalshi",
+  "implied_date": "2027-02-03",
+  "median_date": "2027-03-26",
+  "p25_date": "2026-11-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.41,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-18",
+  "venue": "kalshi",
+  "implied_date": "2027-02-03",
+  "median_date": "2027-03-26",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-19",
+  "venue": "kalshi",
+  "implied_date": "2027-02-03",
+  "median_date": "2027-03-28",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-20",
+  "venue": "kalshi",
+  "implied_date": "2027-02-03",
+  "median_date": "2027-03-28",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-21",
+  "venue": "kalshi",
+  "implied_date": "2027-02-04",
+  "median_date": "2027-04-09",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-22",
+  "venue": "kalshi",
+  "implied_date": "2027-02-04",
+  "median_date": "2027-04-09",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.42,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-23",
+  "venue": "kalshi",
+  "implied_date": "2027-02-05",
+  "median_date": "2027-04-09",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-24",
+  "venue": "kalshi",
+  "implied_date": "2027-02-06",
+  "median_date": "2027-04-11",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-25",
+  "venue": "kalshi",
+  "implied_date": "2027-02-06",
+  "median_date": "2027-04-11",
+  "p25_date": "2026-11-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.42,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-26",
+  "venue": "kalshi",
+  "implied_date": "2027-02-06",
+  "median_date": "2027-04-06",
+  "p25_date": "2026-11-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.41,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-27",
+  "venue": "kalshi",
+  "implied_date": "2027-02-06",
+  "median_date": "2027-04-07",
+  "p25_date": "2026-11-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-28",
+  "venue": "kalshi",
+  "implied_date": "2027-02-06",
+  "median_date": "2027-04-08",
+  "p25_date": "2026-11-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-29",
+  "venue": "kalshi",
+  "implied_date": "2027-02-08",
+  "median_date": "2027-04-07",
+  "p25_date": "2026-11-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-30",
+  "venue": "kalshi",
+  "implied_date": "2027-02-06",
+  "median_date": "2027-04-07",
+  "p25_date": "2026-11-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-05-31",
+  "n_points": 18,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2025-12-31",
+  "venue": "kalshi",
+  "implied_date": "2027-02-07",
+  "median_date": "2027-04-07",
+  "p25_date": "2026-11-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-01",
+  "venue": "kalshi",
+  "implied_date": "2027-02-06",
+  "median_date": "2027-03-29",
+  "p25_date": "2026-11-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-02",
+  "venue": "kalshi",
+  "implied_date": "2027-02-04",
+  "median_date": "2027-03-29",
+  "p25_date": "2026-11-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-03",
+  "venue": "kalshi",
+  "implied_date": "2027-01-27",
+  "median_date": "2027-03-28",
+  "p25_date": "2026-10-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-04",
+  "venue": "kalshi",
+  "implied_date": "2027-01-26",
+  "median_date": "2027-03-25",
+  "p25_date": "2026-10-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.395,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-05",
+  "venue": "kalshi",
+  "implied_date": "2027-01-26",
+  "median_date": "2027-03-25",
+  "p25_date": "2026-10-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.395,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-06",
+  "venue": "kalshi",
+  "implied_date": "2027-01-10",
+  "median_date": "2027-02-14",
+  "p25_date": "2026-09-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-07",
+  "venue": "kalshi",
+  "implied_date": "2027-01-11",
+  "median_date": "2027-02-11",
+  "p25_date": "2026-09-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-08",
+  "venue": "kalshi",
+  "implied_date": "2027-01-12",
+  "median_date": "2027-02-08",
+  "p25_date": "2026-09-21",
+  "p75_date": null,
+  "p_beyond_cap": 0.29,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-09",
+  "venue": "kalshi",
+  "implied_date": "2027-01-12",
+  "median_date": "2027-02-14",
+  "p25_date": "2026-09-21",
+  "p75_date": null,
+  "p_beyond_cap": 0.3,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-10",
+  "venue": "kalshi",
+  "implied_date": "2027-01-13",
+  "median_date": "2027-02-16",
+  "p25_date": "2026-09-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.3,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-11",
+  "venue": "kalshi",
+  "implied_date": "2026-12-30",
+  "median_date": "2027-01-21",
+  "p25_date": "2026-09-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-12",
+  "venue": "kalshi",
+  "implied_date": "2026-12-28",
+  "median_date": "2027-01-13",
+  "p25_date": "2026-09-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-13",
+  "venue": "kalshi",
+  "implied_date": "2026-12-29",
+  "median_date": "2027-01-12",
+  "p25_date": "2026-09-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-14",
+  "venue": "kalshi",
+  "implied_date": "2026-12-29",
+  "median_date": "2027-01-13",
+  "p25_date": "2026-08-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-15",
+  "venue": "kalshi",
+  "implied_date": "2026-12-30",
+  "median_date": "2027-01-15",
+  "p25_date": "2026-08-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-16",
+  "venue": "kalshi",
+  "implied_date": "2027-01-02",
+  "median_date": "2027-01-17",
+  "p25_date": "2026-08-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-17",
+  "venue": "kalshi",
+  "implied_date": "2027-01-05",
+  "median_date": "2027-01-19",
+  "p25_date": "2026-09-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-18",
+  "venue": "kalshi",
+  "implied_date": "2027-01-05",
+  "median_date": "2027-01-20",
+  "p25_date": "2026-09-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-19",
+  "venue": "kalshi",
+  "implied_date": "2027-01-05",
+  "median_date": "2027-01-19",
+  "p25_date": "2026-09-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-20",
+  "venue": "kalshi",
+  "implied_date": "2027-01-05",
+  "median_date": "2027-01-18",
+  "p25_date": "2026-09-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-21",
+  "venue": "kalshi",
+  "implied_date": "2027-01-06",
+  "median_date": "2027-01-19",
+  "p25_date": "2026-09-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-22",
+  "venue": "kalshi",
+  "implied_date": "2027-01-07",
+  "median_date": "2027-01-21",
+  "p25_date": "2026-09-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-23",
+  "venue": "kalshi",
+  "implied_date": "2027-01-06",
+  "median_date": "2027-01-21",
+  "p25_date": "2026-09-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-24",
+  "venue": "kalshi",
+  "implied_date": "2027-01-08",
+  "median_date": "2027-01-20",
+  "p25_date": "2026-09-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-25",
+  "venue": "kalshi",
+  "implied_date": "2027-01-07",
+  "median_date": "2027-01-19",
+  "p25_date": "2026-09-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-26",
+  "venue": "kalshi",
+  "implied_date": "2027-01-11",
+  "median_date": "2027-01-21",
+  "p25_date": "2026-09-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-27",
+  "venue": "kalshi",
+  "implied_date": "2027-01-17",
+  "median_date": "2027-01-24",
+  "p25_date": "2026-09-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-28",
+  "venue": "kalshi",
+  "implied_date": "2027-01-17",
+  "median_date": "2027-01-24",
+  "p25_date": "2026-09-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.32,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-29",
+  "venue": "kalshi",
+  "implied_date": "2026-12-08",
+  "median_date": "2026-11-01",
+  "p25_date": "2026-09-15",
+  "p75_date": "2027-04-27",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-30",
+  "venue": "kalshi",
+  "implied_date": "2026-12-19",
+  "median_date": "2026-11-04",
+  "p25_date": "2026-09-13",
+  "p75_date": "2027-05-13",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-05-31",
+  "n_points": 17,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-01-31",
+  "venue": "kalshi",
+  "implied_date": "2026-12-20",
+  "median_date": "2026-11-11",
+  "p25_date": "2026-09-14",
+  "p75_date": "2027-05-13",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-01",
+  "venue": "kalshi",
+  "implied_date": "2026-12-18",
+  "median_date": "2026-11-10",
+  "p25_date": "2026-09-14",
+  "p75_date": "2027-05-13",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-02",
+  "venue": "kalshi",
+  "implied_date": "2026-12-18",
+  "median_date": "2026-11-08",
+  "p25_date": "2026-09-13",
+  "p75_date": "2027-05-18",
+  "p_beyond_cap": 0.235,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-03",
+  "venue": "kalshi",
+  "implied_date": "2026-12-18",
+  "median_date": "2026-11-12",
+  "p25_date": "2026-09-14",
+  "p75_date": "2027-05-23",
+  "p_beyond_cap": 0.245,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-04",
+  "venue": "kalshi",
+  "implied_date": "2026-12-18",
+  "median_date": "2026-11-10",
+  "p25_date": "2026-09-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-05",
+  "venue": "kalshi",
+  "implied_date": "2026-12-16",
+  "median_date": "2026-11-07",
+  "p25_date": "2026-09-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-06",
+  "venue": "kalshi",
+  "implied_date": "2026-12-17",
+  "median_date": "2026-11-08",
+  "p25_date": "2026-09-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-07",
+  "venue": "kalshi",
+  "implied_date": "2026-12-18",
+  "median_date": "2026-11-09",
+  "p25_date": "2026-09-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-08",
+  "venue": "kalshi",
+  "implied_date": "2026-12-19",
+  "median_date": "2026-11-14",
+  "p25_date": "2026-09-14",
+  "p75_date": "2027-05-13",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-09",
+  "venue": "kalshi",
+  "implied_date": "2026-12-19",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-09-14",
+  "p75_date": "2027-05-12",
+  "p_beyond_cap": 0.225,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-10",
+  "venue": "kalshi",
+  "implied_date": "2026-12-18",
+  "median_date": "2026-11-12",
+  "p25_date": "2026-09-14",
+  "p75_date": "2027-05-13",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-11",
+  "venue": "kalshi",
+  "implied_date": "2026-12-19",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-09-14",
+  "p75_date": "2027-05-16",
+  "p_beyond_cap": 0.235,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-12",
+  "venue": "kalshi",
+  "implied_date": "2026-12-18",
+  "median_date": "2026-11-04",
+  "p25_date": "2026-09-13",
+  "p75_date": "2027-05-23",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-13",
+  "venue": "kalshi",
+  "implied_date": "2026-12-19",
+  "median_date": "2026-11-06",
+  "p25_date": "2026-09-15",
+  "p75_date": "2027-05-26",
+  "p_beyond_cap": 0.245,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-14",
+  "venue": "kalshi",
+  "implied_date": "2026-12-20",
+  "median_date": "2026-11-13",
+  "p25_date": "2026-09-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-15",
+  "venue": "kalshi",
+  "implied_date": "2026-12-20",
+  "median_date": "2026-11-09",
+  "p25_date": "2026-09-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-16",
+  "venue": "kalshi",
+  "implied_date": "2026-12-22",
+  "median_date": "2026-11-13",
+  "p25_date": "2026-09-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-17",
+  "venue": "kalshi",
+  "implied_date": "2026-12-23",
+  "median_date": "2026-11-14",
+  "p25_date": "2026-09-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-18",
+  "venue": "kalshi",
+  "implied_date": "2026-12-24",
+  "median_date": "2026-11-19",
+  "p25_date": "2026-09-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-19",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-11-19",
+  "p25_date": "2026-09-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-20",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-11-17",
+  "p25_date": "2026-09-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-21",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-11-21",
+  "p25_date": "2026-09-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-22",
+  "venue": "kalshi",
+  "implied_date": "2026-12-24",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-09-17",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-23",
+  "venue": "kalshi",
+  "implied_date": "2026-12-24",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-09-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-24",
+  "venue": "kalshi",
+  "implied_date": "2026-12-27",
+  "median_date": "2026-11-24",
+  "p25_date": "2026-09-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-25",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-11-19",
+  "p25_date": "2026-09-17",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-26",
+  "venue": "kalshi",
+  "implied_date": "2026-12-24",
+  "median_date": "2026-11-18",
+  "p25_date": "2026-09-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-27",
+  "venue": "kalshi",
+  "implied_date": "2026-12-31",
+  "median_date": "2026-12-24",
+  "p25_date": "2026-09-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 16,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-02-28",
+  "venue": "kalshi",
+  "implied_date": "2026-12-28",
+  "median_date": "2026-11-25",
+  "p25_date": "2026-09-20",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-01",
+  "venue": "kalshi",
+  "implied_date": "2026-12-29",
+  "median_date": "2026-12-10",
+  "p25_date": "2026-09-21",
+  "p75_date": "2027-05-29",
+  "p_beyond_cap": 0.245,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-02",
+  "venue": "kalshi",
+  "implied_date": "2026-12-31",
+  "median_date": "2027-01-01",
+  "p25_date": "2026-09-21",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-03",
+  "venue": "kalshi",
+  "implied_date": "2026-12-30",
+  "median_date": "2026-12-10",
+  "p25_date": "2026-09-21",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-04",
+  "venue": "kalshi",
+  "implied_date": "2026-12-16",
+  "median_date": "2026-11-11",
+  "p25_date": "2026-09-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-05",
+  "venue": "kalshi",
+  "implied_date": "2026-12-20",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-09-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-06",
+  "venue": "kalshi",
+  "implied_date": "2026-12-21",
+  "median_date": "2026-11-12",
+  "p25_date": "2026-09-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-07",
+  "venue": "kalshi",
+  "implied_date": "2026-12-28",
+  "median_date": "2026-12-10",
+  "p25_date": "2026-09-27",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-08",
+  "venue": "kalshi",
+  "implied_date": "2026-12-29",
+  "median_date": "2026-12-04",
+  "p25_date": "2026-09-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-09",
+  "venue": "kalshi",
+  "implied_date": "2027-01-03",
+  "median_date": "2027-01-07",
+  "p25_date": "2026-09-29",
+  "p75_date": null,
+  "p_beyond_cap": 0.2683,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-10",
+  "venue": "kalshi",
+  "implied_date": "2026-12-31",
+  "median_date": "2026-11-27",
+  "p25_date": "2026-09-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-11",
+  "venue": "kalshi",
+  "implied_date": "2027-01-01",
+  "median_date": "2026-12-20",
+  "p25_date": "2026-09-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.2733,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-12",
+  "venue": "kalshi",
+  "implied_date": "2027-01-02",
+  "median_date": "2026-12-16",
+  "p25_date": "2026-09-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.2733,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-13",
+  "venue": "kalshi",
+  "implied_date": "2026-12-29",
+  "median_date": "2026-12-04",
+  "p25_date": "2026-09-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-14",
+  "venue": "kalshi",
+  "implied_date": "2026-12-27",
+  "median_date": "2026-11-24",
+  "p25_date": "2026-09-23",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-15",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-11-07",
+  "p25_date": "2026-09-24",
+  "p75_date": "2027-05-29",
+  "p_beyond_cap": 0.245,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-16",
+  "venue": "kalshi",
+  "implied_date": "2026-12-24",
+  "median_date": "2026-11-10",
+  "p25_date": "2026-09-24",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-17",
+  "venue": "kalshi",
+  "implied_date": "2026-12-24",
+  "median_date": "2026-11-17",
+  "p25_date": "2026-09-24",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-18",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-11-24",
+  "p25_date": "2026-09-23",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-19",
+  "venue": "kalshi",
+  "implied_date": "2026-12-27",
+  "median_date": "2026-11-23",
+  "p25_date": "2026-09-24",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-20",
+  "venue": "kalshi",
+  "implied_date": "2026-12-28",
+  "median_date": "2026-11-26",
+  "p25_date": "2026-09-24",
+  "p75_date": "2027-05-29",
+  "p_beyond_cap": 0.245,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-21",
+  "venue": "kalshi",
+  "implied_date": "2026-12-26",
+  "median_date": "2026-11-20",
+  "p25_date": "2026-09-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-22",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-11-20",
+  "p25_date": "2026-09-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-23",
+  "venue": "kalshi",
+  "implied_date": "2026-12-26",
+  "median_date": "2026-11-24",
+  "p25_date": "2026-09-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-24",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-11-08",
+  "p25_date": "2026-09-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-25",
+  "venue": "kalshi",
+  "implied_date": "2026-12-23",
+  "median_date": "2026-11-22",
+  "p25_date": "2026-09-10",
+  "p75_date": "2027-05-26",
+  "p_beyond_cap": 0.235,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-26",
+  "venue": "kalshi",
+  "implied_date": "2026-12-28",
+  "median_date": "2026-11-24",
+  "p25_date": "2026-09-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-27",
+  "venue": "kalshi",
+  "implied_date": "2026-12-29",
+  "median_date": "2026-11-23",
+  "p25_date": "2026-09-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-28",
+  "venue": "kalshi",
+  "implied_date": "2026-12-22",
+  "median_date": "2026-11-22",
+  "p25_date": "2026-09-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-29",
+  "venue": "kalshi",
+  "implied_date": "2026-12-13",
+  "median_date": "2026-11-17",
+  "p25_date": "2026-09-04",
+  "p75_date": "2027-03-18",
+  "p_beyond_cap": 0.2,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-30",
+  "venue": "kalshi",
+  "implied_date": "2026-12-16",
+  "median_date": "2026-11-20",
+  "p25_date": "2026-09-06",
+  "p75_date": "2027-03-23",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-05-31",
+  "n_points": 15,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-03-31",
+  "venue": "kalshi",
+  "implied_date": "2026-12-17",
+  "median_date": "2026-11-30",
+  "p25_date": "2026-09-07",
+  "p75_date": "2027-03-18",
+  "p_beyond_cap": 0.21,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-01",
+  "venue": "kalshi",
+  "implied_date": "2026-12-19",
+  "median_date": "2026-11-24",
+  "p25_date": "2026-09-08",
+  "p75_date": "2027-05-04",
+  "p_beyond_cap": 0.215,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-02",
+  "venue": "kalshi",
+  "implied_date": "2026-12-19",
+  "median_date": "2026-11-21",
+  "p25_date": "2026-09-06",
+  "p75_date": "2027-05-14",
+  "p_beyond_cap": 0.22,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-03",
+  "venue": "kalshi",
+  "implied_date": "2026-12-21",
+  "median_date": "2026-11-21",
+  "p25_date": "2026-09-16",
+  "p75_date": "2027-05-15",
+  "p_beyond_cap": 0.22,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-04",
+  "venue": "kalshi",
+  "implied_date": "2026-12-23",
+  "median_date": "2026-11-19",
+  "p25_date": "2026-09-20",
+  "p75_date": "2027-05-25",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-05",
+  "venue": "kalshi",
+  "implied_date": "2026-12-28",
+  "median_date": "2026-11-25",
+  "p25_date": "2026-10-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-06",
+  "venue": "kalshi",
+  "implied_date": "2027-01-03",
+  "median_date": "2026-12-25",
+  "p25_date": "2026-10-07",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-07",
+  "venue": "kalshi",
+  "implied_date": "2027-01-07",
+  "median_date": "2026-12-23",
+  "p25_date": "2026-10-13",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-08",
+  "venue": "kalshi",
+  "implied_date": "2027-01-14",
+  "median_date": "2026-12-28",
+  "p25_date": "2026-10-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-09",
+  "venue": "kalshi",
+  "implied_date": "2027-01-15",
+  "median_date": "2026-12-27",
+  "p25_date": "2026-10-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.26,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-10",
+  "venue": "kalshi",
+  "implied_date": "2027-01-16",
+  "median_date": "2026-12-27",
+  "p25_date": "2026-10-16",
+  "p75_date": "2027-05-31",
+  "p_beyond_cap": 0.25,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-11",
+  "venue": "kalshi",
+  "implied_date": "2027-01-15",
+  "median_date": "2027-01-11",
+  "p25_date": "2026-10-16",
+  "p75_date": "2027-05-28",
+  "p_beyond_cap": 0.245,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-12",
+  "venue": "kalshi",
+  "implied_date": "2027-01-14",
+  "median_date": "2026-12-26",
+  "p25_date": "2026-10-18",
+  "p75_date": "2027-05-26",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-13",
+  "venue": "kalshi",
+  "implied_date": "2027-01-12",
+  "median_date": "2026-12-24",
+  "p25_date": "2026-10-14",
+  "p75_date": "2027-05-26",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-14",
+  "venue": "kalshi",
+  "implied_date": "2027-01-12",
+  "median_date": "2026-12-25",
+  "p25_date": "2026-10-15",
+  "p75_date": "2027-05-26",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-15",
+  "venue": "kalshi",
+  "implied_date": "2027-01-15",
+  "median_date": "2026-12-31",
+  "p25_date": "2026-10-15",
+  "p75_date": "2027-05-27",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-16",
+  "venue": "kalshi",
+  "implied_date": "2027-01-15",
+  "median_date": "2027-01-02",
+  "p25_date": "2026-10-15",
+  "p75_date": "2027-05-27",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-17",
+  "venue": "kalshi",
+  "implied_date": "2027-01-15",
+  "median_date": "2026-12-30",
+  "p25_date": "2026-10-16",
+  "p75_date": "2027-05-27",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-18",
+  "venue": "kalshi",
+  "implied_date": "2027-01-15",
+  "median_date": "2026-12-27",
+  "p25_date": "2026-10-16",
+  "p75_date": "2027-05-27",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-19",
+  "venue": "kalshi",
+  "implied_date": "2027-01-17",
+  "median_date": "2026-12-30",
+  "p25_date": "2026-10-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-20",
+  "venue": "kalshi",
+  "implied_date": "2027-01-17",
+  "median_date": "2027-01-07",
+  "p25_date": "2026-10-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-21",
+  "venue": "kalshi",
+  "implied_date": "2027-01-20",
+  "median_date": "2027-01-12",
+  "p25_date": "2026-10-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-22",
+  "venue": "kalshi",
+  "implied_date": "2027-01-18",
+  "median_date": "2027-01-03",
+  "p25_date": "2026-10-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-23",
+  "venue": "kalshi",
+  "implied_date": "2027-01-18",
+  "median_date": "2027-01-08",
+  "p25_date": "2026-10-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-24",
+  "venue": "kalshi",
+  "implied_date": "2027-01-16",
+  "median_date": "2026-12-24",
+  "p25_date": "2026-10-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-25",
+  "venue": "kalshi",
+  "implied_date": "2027-01-28",
+  "median_date": "2027-01-19",
+  "p25_date": "2026-11-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-26",
+  "venue": "kalshi",
+  "implied_date": "2027-01-28",
+  "median_date": "2027-01-21",
+  "p25_date": "2026-11-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-27",
+  "venue": "kalshi",
+  "implied_date": "2027-01-24",
+  "median_date": "2027-01-16",
+  "p25_date": "2026-11-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-28",
+  "venue": "kalshi",
+  "implied_date": "2027-01-30",
+  "median_date": "2027-01-21",
+  "p25_date": "2026-11-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.32,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-29",
+  "venue": "kalshi",
+  "implied_date": "2027-02-08",
+  "median_date": "2027-02-17",
+  "p25_date": "2026-11-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.3612,
+  "cap_date": "2027-05-31",
+  "n_points": 14,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-04-30",
+  "venue": "kalshi",
+  "implied_date": "2027-02-12",
+  "median_date": "2027-02-24",
+  "p25_date": "2026-12-01",
+  "p75_date": null,
+  "p_beyond_cap": 0.3642,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-01",
+  "venue": "kalshi",
+  "implied_date": "2027-02-12",
+  "median_date": "2027-02-22",
+  "p25_date": "2026-11-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.3642,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-02",
+  "venue": "kalshi",
+  "implied_date": "2027-02-09",
+  "median_date": "2027-02-22",
+  "p25_date": "2026-11-21",
+  "p75_date": null,
+  "p_beyond_cap": 0.3491,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-03",
+  "venue": "kalshi",
+  "implied_date": "2027-02-11",
+  "median_date": "2027-02-14",
+  "p25_date": "2026-11-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.3551,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-04",
+  "venue": "kalshi",
+  "implied_date": "2027-02-09",
+  "median_date": "2027-02-14",
+  "p25_date": "2026-11-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.365,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-05",
+  "venue": "kalshi",
+  "implied_date": "2027-02-14",
+  "median_date": "2027-02-24",
+  "p25_date": "2026-11-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.3971,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-06",
+  "venue": "kalshi",
+  "implied_date": "2027-02-17",
+  "median_date": "2027-03-08",
+  "p25_date": "2026-11-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.38,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-07",
+  "venue": "kalshi",
+  "implied_date": "2027-02-17",
+  "median_date": "2027-03-13",
+  "p25_date": "2026-11-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.38,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-08",
+  "venue": "kalshi",
+  "implied_date": "2027-02-18",
+  "median_date": "2027-03-16",
+  "p25_date": "2026-12-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-09",
+  "venue": "kalshi",
+  "implied_date": "2027-02-18",
+  "median_date": "2027-03-18",
+  "p25_date": "2026-11-30",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-10",
+  "venue": "kalshi",
+  "implied_date": "2027-02-16",
+  "median_date": "2027-03-16",
+  "p25_date": "2026-11-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-11",
+  "venue": "kalshi",
+  "implied_date": "2027-02-17",
+  "median_date": "2027-03-14",
+  "p25_date": "2026-12-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.383,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-12",
+  "venue": "kalshi",
+  "implied_date": "2027-02-20",
+  "median_date": "2027-03-19",
+  "p25_date": "2026-12-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.416,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-13",
+  "venue": "kalshi",
+  "implied_date": "2027-02-20",
+  "median_date": "2027-03-19",
+  "p25_date": "2026-12-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.419,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-14",
+  "venue": "kalshi",
+  "implied_date": "2027-02-22",
+  "median_date": "2027-03-20",
+  "p25_date": "2026-11-29",
+  "p75_date": null,
+  "p_beyond_cap": 0.4309,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-15",
+  "venue": "kalshi",
+  "implied_date": "2027-02-21",
+  "median_date": "2027-03-13",
+  "p25_date": "2026-11-30",
+  "p75_date": null,
+  "p_beyond_cap": 0.4329,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-16",
+  "venue": "kalshi",
+  "implied_date": "2027-02-22",
+  "median_date": "2027-03-18",
+  "p25_date": "2026-11-29",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-17",
+  "venue": "kalshi",
+  "implied_date": "2027-02-21",
+  "median_date": "2027-03-16",
+  "p25_date": "2026-11-29",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-18",
+  "venue": "kalshi",
+  "implied_date": "2027-02-19",
+  "median_date": "2027-03-07",
+  "p25_date": "2026-11-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.395,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-19",
+  "venue": "kalshi",
+  "implied_date": "2027-02-21",
+  "median_date": "2027-03-09",
+  "p25_date": "2026-11-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.395,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-20",
+  "venue": "kalshi",
+  "implied_date": "2026-10-12",
+  "median_date": "2026-09-20",
+  "p25_date": "2026-08-19",
+  "p75_date": "2026-10-26",
+  "p_beyond_cap": 0.065,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-21",
+  "venue": "kalshi",
+  "implied_date": "2026-10-13",
+  "median_date": "2026-09-18",
+  "p25_date": "2026-08-25",
+  "p75_date": "2026-10-27",
+  "p_beyond_cap": 0.055,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-22",
+  "venue": "kalshi",
+  "implied_date": "2026-10-11",
+  "median_date": "2026-09-18",
+  "p25_date": "2026-09-01",
+  "p75_date": "2026-10-29",
+  "p_beyond_cap": 0.06,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-23",
+  "venue": "kalshi",
+  "implied_date": "2026-10-10",
+  "median_date": "2026-09-23",
+  "p25_date": "2026-09-04",
+  "p75_date": "2026-10-22",
+  "p_beyond_cap": 0.0459,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-24",
+  "venue": "kalshi",
+  "implied_date": "2026-10-09",
+  "median_date": "2026-09-22",
+  "p25_date": "2026-09-04",
+  "p75_date": "2026-10-21",
+  "p_beyond_cap": 0.0459,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-25",
+  "venue": "kalshi",
+  "implied_date": "2026-10-12",
+  "median_date": "2026-09-24",
+  "p25_date": "2026-09-04",
+  "p75_date": "2026-10-24",
+  "p_beyond_cap": 0.05,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-26",
+  "venue": "kalshi",
+  "implied_date": "2026-10-16",
+  "median_date": "2026-09-24",
+  "p25_date": "2026-09-05",
+  "p75_date": "2026-10-23",
+  "p_beyond_cap": 0.0509,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-27",
+  "venue": "kalshi",
+  "implied_date": "2026-10-15",
+  "median_date": "2026-09-24",
+  "p25_date": "2026-09-05",
+  "p75_date": "2026-10-23",
+  "p_beyond_cap": 0.06,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-28",
+  "venue": "kalshi",
+  "implied_date": "2026-10-18",
+  "median_date": "2026-09-24",
+  "p25_date": "2026-09-06",
+  "p75_date": "2026-10-28",
+  "p_beyond_cap": 0.0579,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-29",
+  "venue": "kalshi",
+  "implied_date": "2026-10-26",
+  "median_date": "2026-09-25",
+  "p25_date": "2026-09-10",
+  "p75_date": "2026-10-30",
+  "p_beyond_cap": 0.065,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-30",
+  "venue": "kalshi",
+  "implied_date": "2026-10-25",
+  "median_date": "2026-09-25",
+  "p25_date": "2026-09-10",
+  "p75_date": "2026-11-09",
+  "p_beyond_cap": 0.06,
+  "cap_date": "2027-05-31",
+  "n_points": 13,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-05-31",
+  "venue": "kalshi",
+  "implied_date": "2026-10-27",
+  "median_date": "2026-09-26",
+  "p25_date": "2026-09-10",
+  "p75_date": "2026-10-30",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-01",
+  "venue": "kalshi",
+  "implied_date": "2026-10-25",
+  "median_date": "2026-09-26",
+  "p25_date": "2026-09-08",
+  "p75_date": "2026-10-30",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-02",
+  "venue": "kalshi",
+  "implied_date": "2026-10-27",
+  "median_date": "2026-09-27",
+  "p25_date": "2026-09-10",
+  "p75_date": "2026-11-07",
+  "p_beyond_cap": 0.065,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-03",
+  "venue": "kalshi",
+  "implied_date": "2026-10-29",
+  "median_date": "2026-09-26",
+  "p25_date": "2026-09-10",
+  "p75_date": "2026-11-10",
+  "p_beyond_cap": 0.06,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-04",
+  "venue": "kalshi",
+  "implied_date": "2026-10-31",
+  "median_date": "2026-09-27",
+  "p25_date": "2026-09-11",
+  "p75_date": "2026-11-11",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-05",
+  "venue": "kalshi",
+  "implied_date": "2026-11-01",
+  "median_date": "2026-09-28",
+  "p25_date": "2026-09-12",
+  "p75_date": "2026-11-30",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-06",
+  "venue": "kalshi",
+  "implied_date": "2026-11-02",
+  "median_date": "2026-09-29",
+  "p25_date": "2026-09-12",
+  "p75_date": "2026-12-05",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-07",
+  "venue": "kalshi",
+  "implied_date": "2026-11-03",
+  "median_date": "2026-09-30",
+  "p25_date": "2026-09-12",
+  "p75_date": "2026-12-09",
+  "p_beyond_cap": 0.075,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-08",
+  "venue": "kalshi",
+  "implied_date": "2026-10-25",
+  "median_date": "2026-09-26",
+  "p25_date": "2026-09-10",
+  "p75_date": "2026-10-26",
+  "p_beyond_cap": 0.07,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-09",
+  "venue": "kalshi",
+  "implied_date": "2026-10-16",
+  "median_date": "2026-09-25",
+  "p25_date": "2026-09-08",
+  "p75_date": "2026-10-25",
+  "p_beyond_cap": 0.045,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-10",
+  "venue": "kalshi",
+  "implied_date": "2026-12-15",
+  "median_date": "2026-11-10",
+  "p25_date": "2026-10-11",
+  "p75_date": "2027-03-05",
+  "p_beyond_cap": 0.125,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-11",
+  "venue": "kalshi",
+  "implied_date": "2026-12-22",
+  "median_date": "2026-11-17",
+  "p25_date": "2026-10-08",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.125,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-12",
+  "venue": "kalshi",
+  "implied_date": "2026-12-18",
+  "median_date": "2026-11-17",
+  "p25_date": "2026-10-04",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.1,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-13",
+  "venue": "kalshi",
+  "implied_date": "2026-12-16",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-10-04",
+  "p75_date": "2027-02-20",
+  "p_beyond_cap": 0.095,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-14",
+  "venue": "kalshi",
+  "implied_date": "2026-12-15",
+  "median_date": "2026-11-12",
+  "p25_date": "2026-10-02",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.095,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-15",
+  "venue": "kalshi",
+  "implied_date": "2026-12-14",
+  "median_date": "2026-11-14",
+  "p25_date": "2026-09-29",
+  "p75_date": "2027-03-08",
+  "p_beyond_cap": 0.095,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-16",
+  "venue": "kalshi",
+  "implied_date": "2026-12-15",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-09-29",
+  "p75_date": "2027-03-10",
+  "p_beyond_cap": 0.095,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-17",
+  "venue": "kalshi",
+  "implied_date": "2026-12-17",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-10-01",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-18",
+  "venue": "kalshi",
+  "implied_date": "2026-12-17",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-10-01",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-19",
+  "venue": "kalshi",
+  "implied_date": "2026-12-17",
+  "median_date": "2026-11-15",
+  "p25_date": "2026-10-01",
+  "p75_date": "2027-03-09",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-20",
+  "venue": "kalshi",
+  "implied_date": "2026-12-17",
+  "median_date": "2026-11-13",
+  "p25_date": "2026-10-01",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-21",
+  "venue": "kalshi",
+  "implied_date": "2026-12-17",
+  "median_date": "2026-11-14",
+  "p25_date": "2026-09-29",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-22",
+  "venue": "kalshi",
+  "implied_date": "2026-12-17",
+  "median_date": "2026-11-12",
+  "p25_date": "2026-10-01",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.115,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-23",
+  "venue": "kalshi",
+  "implied_date": "2026-12-16",
+  "median_date": "2026-11-12",
+  "p25_date": "2026-10-01",
+  "p75_date": "2027-03-12",
+  "p_beyond_cap": 0.115,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-24",
+  "venue": "kalshi",
+  "implied_date": "2026-12-15",
+  "median_date": "2026-11-13",
+  "p25_date": "2026-10-01",
+  "p75_date": "2027-03-06",
+  "p_beyond_cap": 0.105,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-25",
+  "venue": "kalshi",
+  "implied_date": "2027-02-12",
+  "median_date": "2027-02-19",
+  "p25_date": "2026-11-30",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-26",
+  "venue": "kalshi",
+  "implied_date": "2027-02-19",
+  "median_date": "2027-02-25",
+  "p25_date": "2026-12-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-27",
+  "venue": "kalshi",
+  "implied_date": "2027-02-18",
+  "median_date": "2027-02-24",
+  "p25_date": "2026-12-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-28",
+  "venue": "kalshi",
+  "implied_date": "2027-02-19",
+  "median_date": "2027-02-24",
+  "p25_date": "2026-12-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.255,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-29",
+  "venue": "kalshi",
+  "implied_date": "2027-02-23",
+  "median_date": "2027-03-05",
+  "p25_date": "2026-12-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.305,
+  "cap_date": "2027-05-31",
+  "n_points": 12,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-06-30",
+  "venue": "kalshi",
+  "implied_date": "2027-02-24",
+  "median_date": "2027-02-27",
+  "p25_date": "2026-12-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.29,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-01",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": "2027-03-07",
+  "p25_date": "2026-12-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.29,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-02",
+  "venue": "kalshi",
+  "implied_date": "2027-02-28",
+  "median_date": "2027-03-07",
+  "p25_date": "2026-12-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.305,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-03",
+  "venue": "kalshi",
+  "implied_date": "2027-03-02",
+  "median_date": "2027-03-14",
+  "p25_date": "2026-12-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.305,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-04",
+  "venue": "kalshi",
+  "implied_date": "2027-02-26",
+  "median_date": "2027-03-02",
+  "p25_date": "2026-12-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-05",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": "2027-03-02",
+  "p25_date": "2026-12-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.285,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-06",
+  "venue": "kalshi",
+  "implied_date": "2027-02-27",
+  "median_date": "2027-03-02",
+  "p25_date": "2026-12-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.285,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-07",
+  "venue": "kalshi",
+  "implied_date": "2027-02-28",
+  "median_date": "2027-03-08",
+  "p25_date": "2026-12-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.285,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-08",
+  "venue": "kalshi",
+  "implied_date": "2027-02-28",
+  "median_date": "2027-03-08",
+  "p25_date": "2026-12-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.285,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-09",
+  "venue": "kalshi",
+  "implied_date": "2027-03-01",
+  "median_date": "2027-03-12",
+  "p25_date": "2026-12-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-10",
+  "venue": "kalshi",
+  "implied_date": "2027-03-02",
+  "median_date": "2027-03-14",
+  "p25_date": "2026-12-27",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-11",
+  "venue": "kalshi",
+  "implied_date": "2027-03-04",
+  "median_date": "2027-03-14",
+  "p25_date": "2026-12-29",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-12",
+  "venue": "kalshi",
+  "implied_date": "2027-03-06",
+  "median_date": "2027-03-14",
+  "p25_date": "2027-01-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-13",
+  "venue": "kalshi",
+  "implied_date": "2027-03-08",
+  "median_date": "2027-03-18",
+  "p25_date": "2027-01-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-14",
+  "venue": "kalshi",
+  "implied_date": "2027-03-06",
+  "median_date": "2027-03-23",
+  "p25_date": "2027-01-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.285,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-15",
+  "venue": "kalshi",
+  "implied_date": "2027-03-05",
+  "median_date": "2027-03-27",
+  "p25_date": "2026-12-30",
+  "p75_date": null,
+  "p_beyond_cap": 0.28,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-16",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": "2027-03-23",
+  "p25_date": "2027-01-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.29,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-17",
+  "venue": "kalshi",
+  "implied_date": "2027-03-09",
+  "median_date": "2027-03-24",
+  "p25_date": "2027-01-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.305,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-18",
+  "venue": "kalshi",
+  "implied_date": "2027-03-09",
+  "median_date": "2027-03-24",
+  "p25_date": "2027-01-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.3,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-19",
+  "venue": "kalshi",
+  "implied_date": "2027-03-09",
+  "median_date": "2027-03-25",
+  "p25_date": "2027-01-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.28,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-20",
+  "venue": "kalshi",
+  "implied_date": "2027-03-10",
+  "median_date": "2027-03-27",
+  "p25_date": "2027-01-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-21",
+  "venue": "kalshi",
+  "implied_date": "2027-03-11",
+  "median_date": "2027-04-05",
+  "p25_date": "2027-01-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.305,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-22",
+  "venue": "kalshi",
+  "implied_date": "2027-03-10",
+  "median_date": "2027-03-30",
+  "p25_date": "2027-01-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-23",
+  "venue": "kalshi",
+  "implied_date": "2027-03-12",
+  "median_date": "2027-04-06",
+  "p25_date": "2026-12-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.3,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-24",
+  "venue": "kalshi",
+  "implied_date": "2027-03-10",
+  "median_date": "2027-03-30",
+  "p25_date": "2026-12-27",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-25",
+  "venue": "kalshi",
+  "implied_date": "2027-03-12",
+  "median_date": "2027-04-04",
+  "p25_date": "2026-12-29",
+  "p75_date": null,
+  "p_beyond_cap": 0.31,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-26",
+  "venue": "kalshi",
+  "implied_date": "2027-03-11",
+  "median_date": "2027-04-02",
+  "p25_date": "2026-12-27",
+  "p75_date": null,
+  "p_beyond_cap": 0.3,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-27",
+  "venue": "kalshi",
+  "implied_date": "2027-03-11",
+  "median_date": "2027-03-28",
+  "p25_date": "2027-01-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.29,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-28",
+  "venue": "kalshi",
+  "implied_date": "2027-03-10",
+  "median_date": "2027-04-04",
+  "p25_date": "2026-12-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.305,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-29",
+  "venue": "kalshi",
+  "implied_date": "2027-03-10",
+  "median_date": "2027-03-31",
+  "p25_date": "2026-12-27",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-30",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": "2027-04-04",
+  "p25_date": "2026-12-30",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-07-31",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": "2027-04-02",
+  "p25_date": "2027-01-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-01",
+  "venue": "kalshi",
+  "implied_date": "2027-03-11",
+  "median_date": "2027-03-30",
+  "p25_date": "2026-12-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-02",
+  "venue": "kalshi",
+  "implied_date": "2027-03-10",
+  "median_date": "2027-03-24",
+  "p25_date": "2026-12-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.315,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-03",
+  "venue": "kalshi",
+  "implied_date": "2027-03-12",
+  "median_date": "2027-03-24",
+  "p25_date": "2026-12-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.33,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-04",
+  "venue": "kalshi",
+  "implied_date": "2027-03-12",
+  "median_date": "2027-03-25",
+  "p25_date": "2027-01-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.32,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-05",
+  "venue": "kalshi",
+  "implied_date": "2027-03-12",
+  "median_date": "2027-03-25",
+  "p25_date": "2027-01-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.32,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-06",
+  "venue": "kalshi",
+  "implied_date": "2027-03-12",
+  "median_date": "2027-03-25",
+  "p25_date": "2027-01-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.32,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-07",
+  "venue": "kalshi",
+  "implied_date": "2027-03-10",
+  "median_date": "2027-03-23",
+  "p25_date": "2026-12-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.33,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-08",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": "2027-03-24",
+  "p25_date": "2027-01-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-09",
+  "venue": "kalshi",
+  "implied_date": "2027-03-14",
+  "median_date": "2027-03-25",
+  "p25_date": "2027-01-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.33,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-10",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": "2027-03-14",
+  "p25_date": "2027-01-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.28,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-11",
+  "venue": "kalshi",
+  "implied_date": "2027-03-09",
+  "median_date": "2027-03-18",
+  "p25_date": "2027-01-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-12",
+  "venue": "kalshi",
+  "implied_date": "2027-03-05",
+  "median_date": "2027-03-12",
+  "p25_date": "2027-01-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.28,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-13",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": "2027-03-15",
+  "p25_date": "2027-01-07",
+  "p75_date": null,
+  "p_beyond_cap": 0.28,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-14",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": "2027-03-17",
+  "p25_date": "2027-01-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-15",
+  "venue": "kalshi",
+  "implied_date": "2027-03-08",
+  "median_date": "2027-03-17",
+  "p25_date": "2027-01-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.28,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-16",
+  "venue": "kalshi",
+  "implied_date": "2027-03-07",
+  "median_date": "2027-03-17",
+  "p25_date": "2027-01-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-17",
+  "venue": "kalshi",
+  "implied_date": "2027-03-06",
+  "median_date": "2027-03-18",
+  "p25_date": "2027-01-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-18",
+  "venue": "kalshi",
+  "implied_date": "2027-03-06",
+  "median_date": "2027-03-19",
+  "p25_date": "2026-12-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-19",
+  "venue": "kalshi",
+  "implied_date": "2027-02-22",
+  "median_date": "2027-03-25",
+  "p25_date": "2026-10-24",
+  "p75_date": "2027-05-27",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-20",
+  "venue": "kalshi",
+  "implied_date": "2027-03-03",
+  "median_date": "2027-03-13",
+  "p25_date": "2027-01-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-21",
+  "venue": "kalshi",
+  "implied_date": "2027-03-08",
+  "median_date": "2027-03-14",
+  "p25_date": "2027-01-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.29,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-22",
+  "venue": "kalshi",
+  "implied_date": "2027-03-22",
+  "median_date": "2027-05-02",
+  "p25_date": "2027-01-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.35,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-23",
+  "venue": "kalshi",
+  "implied_date": "2027-03-13",
+  "median_date": "2027-03-18",
+  "p25_date": "2027-01-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.295,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-24",
+  "venue": "kalshi",
+  "implied_date": "2027-03-14",
+  "median_date": "2027-04-01",
+  "p25_date": "2027-01-15",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-25",
+  "venue": "kalshi",
+  "implied_date": "2027-03-16",
+  "median_date": "2027-04-01",
+  "p25_date": "2027-01-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-26",
+  "venue": "kalshi",
+  "implied_date": "2027-03-22",
+  "median_date": "2027-03-31",
+  "p25_date": "2027-01-20",
+  "p75_date": "2027-05-30",
+  "p_beyond_cap": 0.24,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-27",
+  "venue": "kalshi",
+  "implied_date": "2027-03-14",
+  "median_date": "2027-03-27",
+  "p25_date": "2027-01-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-28",
+  "venue": "kalshi",
+  "implied_date": "2027-03-23",
+  "median_date": "2027-04-03",
+  "p25_date": "2027-02-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.29,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-29",
+  "venue": "kalshi",
+  "implied_date": "2027-03-19",
+  "median_date": "2027-03-30",
+  "p25_date": "2027-02-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-30",
+  "venue": "kalshi",
+  "implied_date": "2027-03-20",
+  "median_date": "2027-03-30",
+  "p25_date": "2027-02-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-08-31",
+  "venue": "kalshi",
+  "implied_date": "2027-03-21",
+  "median_date": "2027-03-30",
+  "p25_date": "2027-02-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-01",
+  "venue": "kalshi",
+  "implied_date": "2027-03-20",
+  "median_date": "2027-03-30",
+  "p25_date": "2027-02-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-02",
+  "venue": "kalshi",
+  "implied_date": "2027-03-20",
+  "median_date": "2027-03-31",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-03",
+  "venue": "kalshi",
+  "implied_date": "2027-03-25",
+  "median_date": "2027-04-09",
+  "p25_date": "2027-02-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-04",
+  "venue": "kalshi",
+  "implied_date": "2027-03-26",
+  "median_date": "2027-04-09",
+  "p25_date": "2027-02-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-05",
+  "venue": "kalshi",
+  "implied_date": "2027-03-25",
+  "median_date": "2027-04-09",
+  "p25_date": "2027-02-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.265,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-06",
+  "venue": "kalshi",
+  "implied_date": "2027-03-25",
+  "median_date": "2027-04-09",
+  "p25_date": "2027-02-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.27,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-07",
+  "venue": "kalshi",
+  "implied_date": "2027-03-25",
+  "median_date": "2027-04-11",
+  "p25_date": "2027-02-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-08",
+  "venue": "kalshi",
+  "implied_date": "2027-03-25",
+  "median_date": "2027-04-11",
+  "p25_date": "2027-02-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-09",
+  "venue": "kalshi",
+  "implied_date": "2027-03-25",
+  "median_date": "2027-04-09",
+  "p25_date": "2027-02-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-10",
+  "venue": "kalshi",
+  "implied_date": "2027-03-23",
+  "median_date": "2027-04-05",
+  "p25_date": "2027-02-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.275,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-11",
+  "venue": "kalshi",
+  "implied_date": "2027-03-26",
+  "median_date": "2027-04-10",
+  "p25_date": "2027-02-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.315,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-12",
+  "venue": "kalshi",
+  "implied_date": "2027-04-17",
+  "median_date": "2027-05-16",
+  "p25_date": "2027-02-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.35,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-13",
+  "venue": "kalshi",
+  "implied_date": "2027-04-14",
+  "median_date": "2027-05-16",
+  "p25_date": "2027-02-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.405,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-14",
+  "venue": "kalshi",
+  "implied_date": "2027-04-15",
+  "median_date": "2027-05-15",
+  "p25_date": "2027-02-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.4,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-15",
+  "venue": "kalshi",
+  "implied_date": "2027-04-13",
+  "median_date": "2027-05-16",
+  "p25_date": "2027-02-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-16",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": "2027-05-23",
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.47,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-17",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": "2027-05-21",
+  "p25_date": "2027-02-27",
+  "p75_date": null,
+  "p_beyond_cap": 0.475,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-18",
+  "venue": "kalshi",
+  "implied_date": "2027-04-15",
+  "median_date": "2027-05-21",
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.48,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-19",
+  "venue": "kalshi",
+  "implied_date": "2027-03-24",
+  "median_date": "2027-03-12",
+  "p25_date": "2027-02-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.3341,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-20",
+  "venue": "kalshi",
+  "implied_date": "2027-04-14",
+  "median_date": "2027-04-30",
+  "p25_date": "2027-02-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.46,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-21",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": null,
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.5135,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-22",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": null,
+  "p25_date": "2027-02-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.5054,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-23",
+  "venue": "kalshi",
+  "implied_date": "2027-04-17",
+  "median_date": "2027-05-20",
+  "p25_date": "2027-02-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.465,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-24",
+  "venue": "kalshi",
+  "implied_date": "2027-04-14",
+  "median_date": "2027-05-06",
+  "p25_date": "2027-02-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.37,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-25",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": "2027-05-17",
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.46,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-26",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": "2027-05-20",
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.465,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-27",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": "2027-05-13",
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.44,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-28",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": "2027-05-14",
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.44,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-29",
+  "venue": "kalshi",
+  "implied_date": "2027-04-18",
+  "median_date": "2027-05-12",
+  "p25_date": "2027-02-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.44,
+  "cap_date": "2027-05-31",
+  "n_points": 9,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-09-30",
+  "venue": "kalshi",
+  "implied_date": "2027-04-16",
+  "median_date": "2027-05-07",
+  "p25_date": "2027-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.37,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-01",
+  "venue": "kalshi",
+  "implied_date": "2027-04-15",
+  "median_date": "2027-05-03",
+  "p25_date": "2027-02-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-02",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-04",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-03",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-07",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-04",
+  "venue": "kalshi",
+  "implied_date": "2027-04-21",
+  "median_date": "2027-05-17",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.47,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-05",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-16",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.46,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-06",
+  "venue": "kalshi",
+  "implied_date": "2027-04-21",
+  "median_date": "2027-05-14",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.46,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-07",
+  "venue": "kalshi",
+  "implied_date": "2027-04-21",
+  "median_date": "2027-05-17",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.47,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-08",
+  "venue": "kalshi",
+  "implied_date": "2027-04-22",
+  "median_date": "2027-05-25",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.49,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-09",
+  "venue": "kalshi",
+  "implied_date": "2027-04-22",
+  "median_date": "2027-05-21",
+  "p25_date": "2027-03-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.47,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-10",
+  "venue": "kalshi",
+  "implied_date": "2027-04-23",
+  "median_date": "2027-05-20",
+  "p25_date": "2027-03-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.475,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-11",
+  "venue": "kalshi",
+  "implied_date": "2027-04-23",
+  "median_date": "2027-05-21",
+  "p25_date": "2027-03-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.475,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-12",
+  "venue": "kalshi",
+  "implied_date": "2027-04-22",
+  "median_date": "2027-05-20",
+  "p25_date": "2027-03-21",
+  "p75_date": null,
+  "p_beyond_cap": 0.465,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-13",
+  "venue": "kalshi",
+  "implied_date": "2027-04-22",
+  "median_date": "2027-05-13",
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.46,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-14",
+  "venue": "kalshi",
+  "implied_date": "2027-04-22",
+  "median_date": "2027-05-17",
+  "p25_date": "2027-03-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.465,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-15",
+  "venue": "kalshi",
+  "implied_date": "2027-04-19",
+  "median_date": "2027-05-23",
+  "p25_date": "2027-03-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.485,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-16",
+  "venue": "kalshi",
+  "implied_date": "2027-04-17",
+  "median_date": "2027-05-21",
+  "p25_date": "2027-03-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.48,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-17",
+  "venue": "kalshi",
+  "implied_date": "2027-04-18",
+  "median_date": "2027-05-25",
+  "p25_date": "2027-03-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.49,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-18",
+  "venue": "kalshi",
+  "implied_date": "2027-04-17",
+  "median_date": "2027-05-19",
+  "p25_date": "2027-03-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.48,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-19",
+  "venue": "kalshi",
+  "implied_date": "2027-04-17",
+  "median_date": "2027-05-24",
+  "p25_date": "2027-03-03",
+  "p75_date": null,
+  "p_beyond_cap": 0.49,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-20",
+  "venue": "kalshi",
+  "implied_date": "2027-04-17",
+  "median_date": "2027-05-17",
+  "p25_date": "2027-03-04",
+  "p75_date": null,
+  "p_beyond_cap": 0.465,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-21",
+  "venue": "kalshi",
+  "implied_date": "2027-04-14",
+  "median_date": "2027-05-17",
+  "p25_date": "2027-02-21",
+  "p75_date": null,
+  "p_beyond_cap": 0.47,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-22",
+  "venue": "kalshi",
+  "implied_date": "2027-04-18",
+  "median_date": "2027-05-21",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.485,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-23",
+  "venue": "kalshi",
+  "implied_date": "2027-04-19",
+  "median_date": "2027-05-12",
+  "p25_date": "2027-03-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.45,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-24",
+  "venue": "kalshi",
+  "implied_date": "2027-04-19",
+  "median_date": "2027-05-12",
+  "p25_date": "2027-03-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.45,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-25",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-17",
+  "p25_date": "2027-03-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.44,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-26",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-18",
+  "p25_date": "2027-03-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.45,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-27",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-17",
+  "p25_date": "2027-03-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.445,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-28",
+  "venue": "kalshi",
+  "implied_date": "2027-04-22",
+  "median_date": "2027-05-31",
+  "p25_date": "2027-03-22",
+  "p75_date": null,
+  "p_beyond_cap": 0.5,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-29",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-29",
+  "p25_date": "2027-03-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.495,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-30",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-25",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.48,
+  "cap_date": "2027-05-31",
+  "n_points": 8,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-10-31",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-19",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.455,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-01",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-27",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.49,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-02",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": "2027-05-31",
+  "p25_date": "2027-03-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.5,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-03",
+  "venue": "kalshi",
+  "implied_date": "2027-04-20",
+  "median_date": null,
+  "p25_date": "2027-02-28",
+  "p75_date": null,
+  "p_beyond_cap": 0.505,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-04",
+  "venue": "kalshi",
+  "implied_date": "2027-04-21",
+  "median_date": "2027-05-29",
+  "p25_date": "2027-03-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.495,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-05",
+  "venue": "kalshi",
+  "implied_date": "2027-04-25",
+  "median_date": null,
+  "p25_date": "2027-03-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-06",
+  "venue": "kalshi",
+  "implied_date": "2027-04-25",
+  "median_date": null,
+  "p25_date": "2027-03-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.52,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-07",
+  "venue": "kalshi",
+  "implied_date": "2027-04-25",
+  "median_date": null,
+  "p25_date": "2027-03-21",
+  "p75_date": null,
+  "p_beyond_cap": 0.525,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-08",
+  "venue": "kalshi",
+  "implied_date": "2027-04-26",
+  "median_date": null,
+  "p25_date": "2027-03-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.52,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-09",
+  "venue": "kalshi",
+  "implied_date": "2027-04-26",
+  "median_date": null,
+  "p25_date": "2027-04-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.52,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-10",
+  "venue": "kalshi",
+  "implied_date": "2027-04-26",
+  "median_date": null,
+  "p25_date": "2027-03-17",
+  "p75_date": null,
+  "p_beyond_cap": 0.525,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-11",
+  "venue": "kalshi",
+  "implied_date": "2027-04-26",
+  "median_date": null,
+  "p25_date": "2027-03-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.535,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-12",
+  "venue": "kalshi",
+  "implied_date": "2027-04-26",
+  "median_date": null,
+  "p25_date": "2027-03-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.545,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-13",
+  "venue": "kalshi",
+  "implied_date": "2027-04-26",
+  "median_date": null,
+  "p25_date": "2027-03-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.585,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-14",
+  "venue": "kalshi",
+  "implied_date": "2027-04-26",
+  "median_date": null,
+  "p25_date": "2027-03-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.57,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-15",
+  "venue": "kalshi",
+  "implied_date": "2027-04-29",
+  "median_date": null,
+  "p25_date": "2027-04-05",
+  "p75_date": null,
+  "p_beyond_cap": 0.57,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-16",
+  "venue": "kalshi",
+  "implied_date": "2027-04-28",
+  "median_date": null,
+  "p25_date": "2027-04-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.565,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-17",
+  "venue": "kalshi",
+  "implied_date": "2027-04-29",
+  "median_date": null,
+  "p25_date": "2027-04-06",
+  "p75_date": null,
+  "p_beyond_cap": 0.565,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-18",
+  "venue": "kalshi",
+  "implied_date": "2027-05-01",
+  "median_date": null,
+  "p25_date": "2027-04-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.565,
+  "cap_date": "2027-05-31",
+  "n_points": 7,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-19",
+  "venue": "kalshi",
+  "implied_date": "2027-06-22",
+  "median_date": "2027-07-04",
+  "p25_date": "2027-04-02",
+  "p75_date": null,
+  "p_beyond_cap": 0.3,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-20",
+  "venue": "kalshi",
+  "implied_date": "2027-06-29",
+  "median_date": "2027-07-14",
+  "p25_date": "2027-04-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.3,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-21",
+  "venue": "kalshi",
+  "implied_date": "2027-06-29",
+  "median_date": "2027-07-12",
+  "p25_date": "2027-04-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.355,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-22",
+  "venue": "kalshi",
+  "implied_date": "2027-06-28",
+  "median_date": "2027-07-12",
+  "p25_date": "2027-04-16",
+  "p75_date": null,
+  "p_beyond_cap": 0.36,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-23",
+  "venue": "kalshi",
+  "implied_date": "2027-06-27",
+  "median_date": "2027-07-13",
+  "p25_date": "2027-04-13",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-24",
+  "venue": "kalshi",
+  "implied_date": "2027-06-26",
+  "median_date": "2027-07-10",
+  "p25_date": "2027-04-14",
+  "p75_date": "2027-09-14",
+  "p_beyond_cap": 0.08,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-25",
+  "venue": "kalshi",
+  "implied_date": "2027-07-12",
+  "median_date": "2027-07-29",
+  "p25_date": "2027-04-30",
+  "p75_date": null,
+  "p_beyond_cap": 0.415,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-26",
+  "venue": "kalshi",
+  "implied_date": "2027-07-11",
+  "median_date": "2027-07-28",
+  "p25_date": "2027-04-30",
+  "p75_date": null,
+  "p_beyond_cap": 0.39,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-27",
+  "venue": "kalshi",
+  "implied_date": "2027-07-16",
+  "median_date": "2027-08-13",
+  "p25_date": "2027-05-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.39,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-28",
+  "venue": "kalshi",
+  "implied_date": "2027-07-17",
+  "median_date": "2027-08-16",
+  "p25_date": "2027-05-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-29",
+  "venue": "kalshi",
+  "implied_date": "2027-07-15",
+  "median_date": "2027-08-16",
+  "p25_date": "2027-05-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-09-30",
+  "n_points": 11,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-30",
+  "venue": "kalshi",
+  "implied_date": "2027-07-15",
+  "median_date": "2027-08-17",
+  "p25_date": "2027-05-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.385,
+  "cap_date": "2027-09-30",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-01",
+  "venue": "kalshi",
+  "implied_date": "2027-07-15",
+  "median_date": "2027-08-07",
+  "p25_date": "2027-05-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-09-30",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-02",
+  "venue": "kalshi",
+  "implied_date": "2027-07-23",
+  "median_date": "2027-08-27",
+  "p25_date": "2027-06-01",
+  "p75_date": null,
+  "p_beyond_cap": 0.43,
+  "cap_date": "2027-09-30",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-03",
+  "venue": "kalshi",
+  "implied_date": "2027-07-28",
+  "median_date": "2027-09-30",
+  "p25_date": "2027-06-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.5,
+  "cap_date": "2027-09-30",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-04",
+  "venue": "kalshi",
+  "implied_date": "2027-07-31",
+  "median_date": "2027-09-25",
+  "p25_date": "2027-06-10",
+  "p75_date": null,
+  "p_beyond_cap": 0.49,
+  "cap_date": "2027-09-30",
+  "n_points": 10,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
   "date": "2026-12-05",
   "venue": "kalshi",
   "implied_date": "2027-07-29",
@@ -116,13 +7511,6 @@
     "b": 0.355,
     "method": "midpoint"
    }
-  ],
-  "contract": {
-   "symbol": "OPENAI-IPO-27SEP30",
-   "cap": "2027-09-30",
-   "mark": "2027-07-29",
-   "buy": "2027-08-04",
-   "sell": "2027-07-22"
-  }
+  ]
  }
 ]

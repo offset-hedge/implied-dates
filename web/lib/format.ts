@@ -77,12 +77,20 @@ export const VENUE_LABEL: Record<string, string> = {
   polymarket_buckets: "Polymarket (buckets)",
 };
 
+/** A second ladder on the same venue is keyed "<venue>_2", "<venue>_3", ... */
+function splitKey(key: string): [string, number] {
+  const m = /^(.*)_(\d+)$/.exec(key);
+  return m && VENUE_LABEL[m[1]] ? [m[1], +m[2]] : [key, 1];
+}
+
 export function venueLabel(key: string): string {
-  return VENUE_LABEL[key] ?? key;
+  const [base, n] = splitKey(key);
+  const label = VENUE_LABEL[base] ?? base;
+  return n > 1 ? `${label} #${n}` : label;
 }
 
 /** Fixed venue -> categorical slot (color follows the venue, never its rank). */
 export const VENUE_SLOT: Record<string, number> = { kalshi: 1, polymarket: 2, polymarket_buckets: 3 };
 export function venueColor(key: string): string {
-  return `var(--series-${VENUE_SLOT[key] ?? 1})`;
+  return `var(--series-${VENUE_SLOT[splitKey(key)[0]] ?? 1})`;
 }

@@ -2,9 +2,9 @@
 
 The **market-implied date** of upcoming events (an IPO, a product release, the
 next Fed cut), computed once a day from Kalshi and Polymarket *timing ladders*,
-the sets of "X by date?" markets that together say when something happens, and a
-**paper exchange** where signed-in users trade timing futures on those dates
-(paper money only: no deposits, withdrawals or prizes).
+the sets of "X by date?" markets that together say when something happens, plus a
+**backtest** of how well those dates called past events since 2024. A research and
+analysis site: no trading, accounts or money.
 
 **Site:** https://offset-hedge.github.io/implied-dates/ · **How it works:** [METHODOLOGY.md](METHODOLOGY.md)
 
@@ -24,24 +24,26 @@ pipeline/                 Python 3.11+ (stdlib HTTP + PyYAML)
   fetch_polymarket.py     Polymarket Gamma + CLOB + Data APIs
   ladder.py               prices, bucket -> cumulative, isotonic fix
   implied.py              implied date, median, P25/P75, hazard check
-  contracts.py            paper timing futures: listing, marks, bid/ask, settlement
   build.py                fetch -> compute -> write JSON (the daily job)
-  exchange_sync.py        push marks, house quotes and settlements to the exchange
   discover.py             event discovery helpers (run by hand)
+  config/backtest.yaml    ladders since 2024 for the backtest, with venue settlements (generated)
+  config/backtest_review.yaml  hand review applied to it: matches to break or make, drops, names
+  backtest_discover.py    sweep both venues for past ladders, write backtest.yaml (by hand)
+  history.py              daily price history (Kalshi candles, Polymarket prices-history)
+  backtest.py             rebuild each day's implied date, score it, backfill live history
   tests/                  pytest; recorded fixtures, never touches the network
 data/
   current.json            latest snapshot, every event
   history/<event_id>.json append-only, one record per day
-  contracts.json          paper contracts, open and settled (marks update daily)
+  backtest/index.json     backtest summary: scores by horizon, calibration, every event
+  backtest/events/<id>.json  one event's rebuilt daily series, outcome and scores
 out/
   daily_post.md           movers digest with draft sentences (review before posting)
   checkpoint1_ladders.md  event review document (2026-12-05)
-web/                      Next.js static site (GitHub Pages) + exchange client
-  tests/                  exchange tests: the migration on PGlite (npm test)
-supabase/                 the paper exchange (Postgres migration); setup in supabase/README.md
+web/                      Next.js static site (GitHub Pages)
 scripts/daily.sh          local daily runner (pipeline -> tests -> local commit)
 .github/workflows/
-  daily.yml               13:00 UTC: pipeline -> tests -> commit data -> deploy site + sync exchange
+  daily.yml               13:00 UTC: pipeline -> tests -> commit data -> deploy site
   pages.yml               build web/ and publish to GitHub Pages
 ```
 
@@ -75,6 +77,21 @@ data and the event is flagged `stale` and `fetch_failed`. The run still succeeds
 Useful flags: `--today YYYY-MM-DD`, `--now <ISO time>`, `--no-cache`,
 `--fixtures DIR` (offline replay), `--record DIR` (save sanitized responses as fixtures).
 
+## Backtest
+
+Run by hand, not by the daily job (one-time sweeps, all cached under `.cache/backtest/`):
+
+```bash
+.venv/bin/python -m pipeline.backtest_discover sweep     # ~6-8k throttled requests the first time
+.venv/bin/python -m pipeline.backtest_discover draft     # -> config/backtest.yaml + out/backtest/review.md
+# read out/backtest/review.md; fix anything in config/backtest_review.yaml and re-run draft
+.venv/bin/python -m pipeline.backtest fetch              # one history request per market (cached)
+.venv/bin/python -m pipeline.backtest build              # -> data/backtest/
+.venv/bin/python -m pipeline.backtest backfill           # rebuilt days before the first live run -> data/history/
+```
+
+See METHODOLOGY.md §10.
+
 ## Test
 
 ```bash
@@ -84,15 +101,10 @@ Useful flags: `--today YYYY-MM-DD`, `--now <ISO time>`, `--no-cache`,
 - `test_math.py`: the worked example (359.05 days → 2027-11-29, median 2027-09-30,
   hazard ≈ 350.47 days → 2027-11-20, p_beyond 0.15) plus the edge cases.
 - `test_deadlines.py`: deadline parsing.
-- `test_contracts.py`: paper contracts (listing, bid/ask sides, flat extension, settlement).
-- `test_exchange_sync.py`: the exchange sync payload, and that it skips when unconfigured.
-- `web/tests/exchange.test.mjs` (`cd web && npm test`): the exchange migration on PGlite:
-  matching, collateral, settlement, re-settlement, row-level security, no personal data in
-  public views. The Pages workflow runs these before every deploy.
 - `test_integration.py`: full pipeline replayed from `pipeline/tests/fixtures/recorded`
   (offline client; any unrecorded request raises).
 - `test_data.py`: sanity checks on the real `data/` output (monotone curves, dates
-  inside the cap, append-only history, no personal data). The daily job only commits
+  inside the cap, append-only history, no personal data, no trading fields). The daily job only commits
   and deploys if these pass.
 
 ## The site
@@ -119,20 +131,6 @@ PAGES_BASE_PATH=/implied-dates SITE_URL=https://offset-hedge.github.io/implied-d
 Every event page has Open Graph tags and a generated 1200×630 preview image
 (`web/app/e/[id]/og.png/route.tsx`, rendered at build time to `out/e/<id>/og.png`), so
 shared links show the event, its headline date and the curve.
-
-### The paper exchange
-
-Every event has one timing future, quoted as a date, that settles at min(event date, cap)
-and pays $1 per contract per day. Signed-in users (email magic link) start with $10,000 of
-paper money and trade on a real order book: limit and market orders, price-time matching,
-full collateral, plus a house that quotes 50 contracts a side at the venue-derived bid/ask
-each day. Positions are marked to the daily implied date; the public leaderboard ranks by
-P&L. Rules: METHODOLOGY.md §10. Setup: [supabase/README.md](supabase/README.md).
-
-The exchange runs on Supabase (Postgres + auth); the site itself stays static. Until the
-project's URL and keys are set in GitHub, the site shows the quotes and "the exchange isn't
-open yet". For development, `NEXT_PUBLIC_EXCHANGE=local npm run build` runs the same
-migration in the browser (PGlite) with instant local sign-in.
 
 ## Daily updates
 
@@ -169,10 +167,7 @@ headline-ladder volume of at least 25,000, and B(cap) ≥ 0.10. See METHODOLOGY.
   contain wallet addresses and pseudonyms; only timestamp and price are kept, and
   creator wallets are stripped.
 - No secrets, credentials or personal data in the repo; `test_data.py` checks the outputs.
-- The exchange's service-role key lives only in GitHub Actions secrets. The Supabase URL and
-  public key are repository variables (public by design; row-level security protects data).
-- Exchange accounts store an email for sign-in only. It is never shown or sent anywhere else;
-  the leaderboard shows a chosen display name. Users can delete their account.
+- The site has no accounts, sign-in or forms, and stores nothing about visitors.
 
 ## Data terms
 

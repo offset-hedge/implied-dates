@@ -56,22 +56,39 @@ def test_no_personal_data_in_outputs():
     assert not re.search(r"[\w.+-]+@[\w-]+\.[a-z]{2,}", blob), "email-like string in outputs"
 
 
-def test_paper_contracts_are_consistent():
-    path = DATA / "contracts.json"
-    if not path.exists():
-        pytest.skip("no data/contracts.json yet")
-    reg = json.loads(path.read_text())
+def test_outputs_carry_no_trading_fields():
+    """The site is research only: no contracts, quotes or paper-money fields in the data."""
     doc = load()
-    syms = [c["symbol"] for c in reg]
-    assert len(syms) == len(set(syms)), "duplicate contract symbols"
-    for e in doc["events"]:
-        mine = [c for c in reg if c["event_id"] == e["id"]]
-        assert sum(c["status"] == "open" for c in mine) <= 1, e["id"]
-        if e["status"] == "active":
-            assert e["contract"] and e["contract"]["status"] == "open", f"{e['id']}: active event without an open contract"
-    for c in reg:
-        if c["status"] == "open" and c["mark"]:
-            assert c["listed_on"] <= c["marked_on"] <= doc["today"], c["symbol"]
-            assert c["sell"] <= c["mark"] <= c["buy"] <= c["cap"], c["symbol"]
-        if c["status"] == "settled":
-            assert c["settlement_date"] <= c["cap"] and not c["tradeable"], c["symbol"]
+    assert "paper_dollars_per_day" not in doc
+    assert not any("contract" in e for e in doc["events"])
+    for p in (DATA / "history").glob("*.json"):
+        assert not any("contract" in r for r in json.loads(p.read_text())), p.name
+    assert not (DATA / "contracts.json").exists()
+
+
+BT = DATA / "backtest"
+
+
+@pytest.mark.skipif(not (BT / "index.json").exists(), reason="no backtest yet")
+def test_backtest_outputs_are_consistent():
+    idx = json.loads((BT / "index.json").read_text())
+    ids = [e["id"] for e in idx["events"]]
+    assert len(ids) == len(set(ids)), "duplicate backtest ids"
+    blob = (BT / "index.json").read_text()
+    for e in idx["events"]:
+        path = BT / "events" / f"{e['id']}.json"
+        assert path.exists(), e["id"]
+        doc = json.loads(path.read_text())
+        blob += path.read_text()
+        days = [r[0] for r in doc["headline"]]
+        assert days == sorted(set(days)), f"{e['id']}: rows out of order"
+        for d, _venue, implied, median, p25, p75, cap, p_beyond, n in doc["headline"]:
+            assert d < cap and d <= implied <= cap and n >= 3 and 0 <= p_beyond <= 1, (e["id"], d)
+            assert not median or d <= median <= cap, (e["id"], d)
+            assert not (p25 and p75) or p25 <= p75, (e["id"], d)
+        o = doc["outcome"]
+        if o["status"] == "occurred" and days:
+            assert days[-1] < o["date"], f"{e['id']}: rows after the event"
+    for key in ("proxy_wallet", "pseudonym", "submitted_by", "transaction_hash"):
+        assert key not in blob, key
+    assert not re.search(r"[\w.+-]+@[\w-]+\.[a-z]{2,}", blob), "email-like string in backtest outputs"

@@ -1,5 +1,140 @@
 [
  {
+  "date": "2026-11-26",
+  "venue": "kalshi",
+  "implied_date": "2030-10-02",
+  "median_date": "2030-12-13",
+  "p25_date": "2030-05-27",
+  "p75_date": "2031-06-30",
+  "p_beyond_cap": 0.02,
+  "cap_date": "2031-12-31",
+  "n_points": 4,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-27",
+  "venue": "kalshi",
+  "implied_date": "2030-10-05",
+  "median_date": "2029-09-06",
+  "p25_date": "2028-06-17",
+  "p75_date": "2034-04-17",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2034-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-28",
+  "venue": "kalshi",
+  "implied_date": "2030-10-16",
+  "median_date": "2029-09-14",
+  "p25_date": "2028-06-19",
+  "p75_date": "2034-05-14",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2034-12-31",
+  "n_points": 5,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-29",
+  "venue": "kalshi",
+  "implied_date": "2030-04-20",
+  "median_date": "2031-02-24",
+  "p25_date": "2027-10-30",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2031-12-31",
+  "n_points": 4,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-30",
+  "venue": "polymarket",
+  "implied_date": "2028-10-01",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.795,
+  "cap_date": "2028-12-31",
+  "n_points": 4,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-01",
+  "venue": "polymarket",
+  "implied_date": "2028-09-12",
+  "median_date": null,
+  "p25_date": "2028-12-11",
+  "p75_date": null,
+  "p_beyond_cap": 0.745,
+  "cap_date": "2028-12-31",
+  "n_points": 4,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-02",
+  "venue": "polymarket",
+  "implied_date": "2028-09-20",
+  "median_date": null,
+  "p25_date": "2028-12-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.745,
+  "cap_date": "2028-12-31",
+  "n_points": 4,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-03",
+  "venue": "polymarket",
+  "implied_date": "2028-09-20",
+  "median_date": null,
+  "p25_date": "2028-12-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.745,
+  "cap_date": "2028-12-31",
+  "n_points": 4,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-04",
+  "venue": "polymarket",
+  "implied_date": "2028-09-20",
+  "median_date": null,
+  "p25_date": "2028-12-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.745,
+  "cap_date": "2028-12-31",
+  "n_points": 4,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
   "date": "2026-12-05",
   "venue": "polymarket",
   "implied_date": "2028-09-02",
@@ -102,13 +237,6 @@
     "b": 0.7,
     "method": "last_trade"
    }
-  ],
-  "contract": {
-   "symbol": "RSA-2048-FACTORED-28DEC31",
-   "cap": "2028-12-31",
-   "mark": "2028-09-02",
-   "buy": "2028-09-05",
-   "sell": "2028-08-30"
-  }
+  ]
  }
 ]

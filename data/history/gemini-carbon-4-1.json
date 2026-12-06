@@ -1,5 +1,320 @@
 [
  {
+  "date": "2026-11-14",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-25",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.96,
+  "cap_date": "2026-12-26",
+  "n_points": 3,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-15",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-26",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.775,
+  "cap_date": "2026-12-31",
+  "n_points": 46,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-16",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-23",
+  "median_date": null,
+  "p25_date": "2026-12-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.6782,
+  "cap_date": "2026-12-31",
+  "n_points": 45,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-17",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-23",
+  "median_date": null,
+  "p25_date": "2026-12-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.6691,
+  "cap_date": "2026-12-31",
+  "n_points": 44,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-18",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-24",
+  "median_date": null,
+  "p25_date": "2026-12-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.6923,
+  "cap_date": "2026-12-31",
+  "n_points": 43,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-19",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-24",
+  "median_date": null,
+  "p25_date": "2026-12-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.6912,
+  "cap_date": "2026-12-31",
+  "n_points": 42,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-20",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-24",
+  "median_date": null,
+  "p25_date": "2026-12-23",
+  "p75_date": null,
+  "p_beyond_cap": 0.6935,
+  "cap_date": "2026-12-31",
+  "n_points": 41,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-21",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-23",
+  "median_date": null,
+  "p25_date": "2026-12-20",
+  "p75_date": null,
+  "p_beyond_cap": 0.6473,
+  "cap_date": "2026-12-31",
+  "n_points": 40,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-22",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-24",
+  "median_date": null,
+  "p25_date": "2026-12-24",
+  "p75_date": null,
+  "p_beyond_cap": 0.6838,
+  "cap_date": "2026-12-31",
+  "n_points": 39,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-23",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-24",
+  "median_date": null,
+  "p25_date": "2026-12-27",
+  "p75_date": null,
+  "p_beyond_cap": 0.6797,
+  "cap_date": "2026-12-31",
+  "n_points": 38,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-24",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-25",
+  "median_date": null,
+  "p25_date": "2026-12-26",
+  "p75_date": null,
+  "p_beyond_cap": 0.6988,
+  "cap_date": "2026-12-31",
+  "n_points": 37,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-25",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-27",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.7719,
+  "cap_date": "2026-12-31",
+  "n_points": 36,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-26",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-27",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.7918,
+  "cap_date": "2026-12-31",
+  "n_points": 35,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-27",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-27",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.7729,
+  "cap_date": "2026-12-31",
+  "n_points": 34,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-28",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-26",
+  "median_date": null,
+  "p25_date": "2026-12-31",
+  "p75_date": null,
+  "p_beyond_cap": 0.7441,
+  "cap_date": "2026-12-31",
+  "n_points": 33,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-29",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-27",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.751,
+  "cap_date": "2026-12-31",
+  "n_points": 32,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-11-30",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-27",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.7515,
+  "cap_date": "2026-12-31",
+  "n_points": 31,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-01",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-28",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.7747,
+  "cap_date": "2026-12-31",
+  "n_points": 30,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-02",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-30",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.8868,
+  "cap_date": "2026-12-31",
+  "n_points": 29,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-03",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-30",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.8881,
+  "cap_date": "2026-12-31",
+  "n_points": 28,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
+  "date": "2026-12-04",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-30",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.8912,
+  "cap_date": "2026-12-31",
+  "n_points": 27,
+  "flags": [
+   "backfill"
+  ],
+  "backfill": true
+ },
+ {
   "date": "2026-12-05",
   "venue": "polymarket_buckets",
   "implied_date": "2026-12-29",
@@ -232,13 +547,6 @@
     "b": null,
     "method": "midpoint"
    }
-  ],
-  "contract": {
-   "symbol": "GEMINI-CARBON-4-1-26DEC31",
-   "cap": "2026-12-31",
-   "mark": "2026-12-29",
-   "buy": "2026-12-29",
-   "sell": "2026-12-28"
-  }
+  ]
  }
 ]

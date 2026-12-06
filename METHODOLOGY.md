@@ -183,50 +183,84 @@ rejections is in `out/checkpoint1_ladders.md`.
   than Polymarket's "by X". Event notes in `events.yaml` record each case.
 - The cap biases the implied date early. Always read it alongside P(by cap) and the median.
 
-## 10. The paper exchange
+## 10. Backtest
 
-Simulated trading with paper money: each account starts with $10,000, and there are no
-deposits, withdrawals or prizes. Contracts: `pipeline/contracts.py` and `data/contracts.json`.
-Exchange: `supabase/migrations/` (Postgres on Supabase).
+How well did the ladders predict? `pipeline/backtest.py` rebuilds the headline numbers for
+every relevant ladder since 2024-01-01, one day at a time, from the venues' public daily
+price history, and scores them against what happened. Results: `data/backtest/` and the
+site's Backtest page.
 
-- **Contract.** One open contract per active event, symbol `<EVENT-ID>-<YYMONDD>` (e.g.
-  `OPENAI-IPO-27SEP30`). Its cap U is the headline ladder's last date on the listing day L
-  and never changes. It settles at **S = min(event date, U)**, clamped to [L, U].
-- **Payoff and collateral.** $1 per contract per day, fully collateralized like a scalar
-  contract: a buy at date P puts up (P − L) and receives (S − L); a sell puts up (U − P) and
-  receives (U − S). Buying back a short returns (U − X) and selling a long returns (X − L), so
-  nobody can lose more than they put up. Only the part of an order that opens or adds to a
-  position needs cash, and it is held while the order rests.
-- **Order book.** Limit orders (good until cancelled) and market orders (immediate or
-  cancel), matched by best price then time, at the resting order's price. No self-trades.
-  At most 1,000 contracts per order and 50 open orders per account.
-- **Mark.** today + E[min(τ, U) − today] from the headline curve, the same trapezoid as §4.
-  On listing day the mark equals the headline implied date. If the curve later ends before U
-  (a market delisted, or the headline moved to a shorter ladder), B is held flat from the
-  last point to U (no extra chance in the gap, the latest the data allows) and the contract
-  is flagged `extrapolated`.
-- **House quotes.** Each day the house offers 50 contracts at the buy price and bids 50 at
-  the sell price. Those come from the headline curve rebuilt with executable prices: buying
-  (betting later) is like selling each "by date" YES at its **bid** and buying any "beyond"
-  bucket at its **ask**; selling is the reverse. Normalization, isotonic cleaning and the
-  expected-date formula are unchanged. A quote with no two-sided market, or a spread above
-  $0.10, keeps the same last-trade fallback as the mark. Dates are rounded as in §4, then
-  buy ≥ mark ≥ sell is enforced. If the headline venue's fetch failed, both sides equal the
-  (stale) mark. New house orders match like any other, so resting user orders that cross
-  them fill at the user's price.
-- **P&L and leaderboard.** Equity = cash + cash held for open orders + positions at the mark
-  (long q·(M − L), short |q|·(U − M)). P&L = equity − $10,000. Marks, not last trades, so a few
-  self-serving fills can't move the leaderboard. Equity is snapshotted after each daily sync.
-- **Settlement.** (1) A date reviewed by hand in `events.yaml` (`resolved: YYYY-MM-DD`)
-  settles at min(that date, U) and overrides anything automatic; a change after settlement
-  pays the difference. (2) A ladder market resolving YES settles at min(first daily run that
-  saw it, that market's deadline, U). (3) If U arrives with no YES, it settles at U, because
-  min(τ, U) = U whether or not the event happens on U itself. Open orders are cancelled at
-  settlement, and the next contract lists if the event is still active.
-- **Limits.** Marks and house quotes change once a day. Between updates, news can make the
-  house quote stale; its size is capped at 50 a side per day for that reason.
+- **Events.** `pipeline/backtest_discover.py` sweeps every Kalshi series (outside Elections,
+  Sports, Mentions and Weather, not daily/weekly/monthly/quarterly, volume ≥ 25k, and not
+  an award, score, count, KPI, price or rate by title) and every Polymarket event with
+  volume ≥ 25k that closed since 2024 or is open. A Kalshi ladder is a set of markets in one
+  series whose rules text matches once the dates are removed, with ≥ 3 distinct deadlines
+  parsed from the rules (so series with one deadline per event still form a ladder). If the
+  results go YES then NO, the group mixes separate events and each event is used alone; a
+  market listed after the group's own YES markets closed (the event had happened) asks about
+  a later occurrence and starts a ladder of its own ("cut rates before 2027" listed in 2026,
+  after the 2024 cut). A Polymarket ladder is one event with ≥ 3 dated markets (negRisk events
+  are exclusive date buckets). When a Polymarket market gives its date only as a label
+  ("June 30") and its rules say "by the specified date", the label is the date and the year
+  is the first one on or after the market was created.
+- **One event, several ladders.** Ladders are grouped into events when they ask the same
+  question, trade at the same time and their settlements leave a date it could have happened
+  on. "Same question" is weighted word overlap (rare words such as names count more; "out",
+  "leaves" and "resigns" are the same word), with most of one title found in the other; a
+  difference in a word that changes the question (announce, files, confirm, CEO, board,
+  chair, governor, …) or a name on each side that the other lacks ("Trump" / "Vance") is never
+  matched automatically. A ladder listed after another says the event happened is a later
+  question. Kalshi's IPO series settle when the company confirms an IPO, so they are kept
+  apart from Polymarket's listing-day ladders. The hand review
+  (`pipeline/config/backtest_review.yaml`) breaks or makes matches, drops ladders the keyword
+  rules miss and fixes names; `out/backtest/review.md` lists every event, match, exclusion and
+  drop for that review. Several ladders of one Kalshi series in one event become one ladder
+  (one market per deadline). The headline each day is the ladder listed earliest, falling back
+  to the others on days it has no reading.
+- **Same inclusion rule as the live list:** on both venues with a matching definition, or one
+  ladder with more than 10 points; ≥ 3 points; volume ≥ 25k. Excluded by
+  keyword: deaths and assassinations; war, terrorism, ceasefires and military action, plus
+  subjects bound up with an ongoing war (Russia/Ukraine, Israel/Gaza, Iran, Venezuela's
+  Maduro); price and level thresholds; elections; mentions; reality-show
+  eliminations. The live board's events
+  are always included.
+- **Daily prices.** Kalshi daily candles (closing best bid, best ask, last trade, volume) →
+  the §2 rule. Polymarket's `prices-history` has one price per day and no book, so it is used
+  as a last trade, and its points are weighted equally in the isotonic fix (no volume
+  history). A day is the UTC date of (timestamp − 6 h), which puts Kalshi's midnight-ET candle
+  and Polymarket's 00:00 UTC point on the day they close. A missing day carries the previous
+  price up to 14 days (Kalshi) or 7 (Polymarket).
+- **Same math.** Each day goes through `build_curve` and `compute` (§3–4) with that day as
+  "today". Days with fewer than 3 usable points are skipped.
+- **Outcome.** From the venues' settlements: τ is after the last deadline that settled NO and
+  on or before the first that settled YES, intersected across the event's ladders. The date is
+  the day the first YES market closed (venues close a market early when the event happens),
+  kept inside the bracket. If a market that resolved YES was quoted at 99¢ or more (midpoint)
+  at most 3 days before that close, the event had happened and settlement lagged: that day is
+  the date. Quoted at 99¢ earlier than that, the outcome was merely certain in advance (a
+  scheduled release): the close date stands and those days are still read and scored. If every
+  market settled NO and the last deadline has passed, the event did not happen by the cap.
+  Contradicting venues are not scored. A reviewed `outcome:` block (via
+  `backtest_review.yaml`) overrides all of this.
+- **Scores.** Horizons h = 1, 7, 14, 30, 60, 90, 180, 365 days before the outcome was known
+  (the event date, or the last deadline if it never happened); the latest row up to 3 days
+  before. The target is min(τ, that day's cap), the quantity a capped implied date
+  estimates. Miss = implied − target, in days. Baseline: halfway from that day to its cap.
+  "In middle 50%" and "before median" use where τ fell in that day's distribution; cases the
+  cap makes undecidable are left out and counted. Days with B(cap) < 0.10 are not scored.
+- **Calibration.** Once a week per venue (counting back from its last row), each ladder
+  point's cleaned B against that market's own settlement (bucket ladders: whether τ came by
+  that bucket's end). Brier score, against the base-rate Brier.
+- **Live history.** `python -m pipeline.backtest backfill` adds the rebuilt headline days
+  before the first live run to `data/history/<id>.json`, marked `backfill: true` and without
+  per-point detail. Live records are never changed.
+- **Limits.** Daily closes, not intraday. Polymarket history has no spread, so its prices
+  are last trades. Outcome dates from settlement can lag the event by a day or two. Events
+  still open are shown but not scored, which leaves out slow events: read the scores as
+  "events that resolved", not all events.
 
 ## Changelog
 
-- **v1 (2026-12-05)**: first version. Same day: added the paper exchange (§10); the
-  implied-date math is unchanged.
+- **v1 (2026-12-05)**: first version. Same day: added the backtest (§10). A paper exchange
+  was added and then removed the same day; the site is research only. The implied-date math
+  is unchanged.

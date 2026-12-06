@@ -71,26 +71,6 @@ export type CrossVenue = {
   max_diff_days: number;
 };
 
-/** A paper timing future (data/contracts.json; pipeline/contracts.py). Dates are ISO. */
-export type Contract = {
-  symbol: string;
-  event_id: string;
-  cap: string;
-  listed_on: string;
-  status: "open" | "settled";
-  tradeable: boolean;
-  marked_on: string | null;
-  mark: string | null;
-  buy: string | null; // bet later at this date
-  sell: string | null; // bet earlier at this date
-  spread_days: number | null;
-  flags: string[];
-  settled_on: string | null;
-  settlement_date: string | null;
-  settlement_reason: "cap_reached" | "event_resolved" | "event_date_reviewed" | null;
-  dollars_per_day?: number;
-};
-
 export type EventEntry = {
   id: string;
   name: string;
@@ -112,7 +92,6 @@ export type EventEntry = {
   resolved_on?: string | null;
   resolved_by_market?: string;
   resolved_by_deadline?: string | null;
-  contract?: Contract | null;
 };
 
 export type Current = {
@@ -120,7 +99,6 @@ export type Current = {
   today: string;
   methodology_version: number;
   thresholds: { thin_volume: number; stale_hours: number; wide_spread: number; disagree_days: number };
-  paper_dollars_per_day?: number;
   events: EventEntry[];
 };
 
@@ -136,4 +114,93 @@ export type HistoryRecord = {
   hazard_implied_date: string | null;
   n_points: number;
   flags: string[];
+  backfill?: boolean; // reconstructed from price history before the first live run
+};
+
+/** data/backtest/index.json and data/backtest/events/<id>.json (pipeline/backtest.py). */
+export type BacktestOutcome = {
+  status: "occurred" | "not_by_cap" | "pending" | "conflict";
+  date: string | null; // best estimate of when it happened
+  lo: string | null; // last deadline that resolved NO
+  hi: string | null; // first deadline that resolved YES
+  cap?: string; // not_by_cap: the last deadline
+  precision_days?: number | null;
+  method?: string;
+  note?: string;
+  source?: string;
+  reviewed?: boolean;
+};
+
+export type HorizonRow = {
+  h: number; n: number; mae_days: number; median_ae_days: number; bias_days: number; within_30d: number | null;
+  baseline_mae_days: number; in_p25_p75: number | null; n_in_p25_p75: number; before_median: number | null; n_before_median: number;
+};
+
+export type CalBin = { lo: number; hi: number; n: number; events: number; mean_forecast: number; observed: number };
+
+export type BacktestEventSummary = {
+  id: string;
+  name: string;
+  category: string | null;
+  live_event: string | null;
+  venues: string[];
+  primary_venue: string;
+  outcome: BacktestOutcome;
+  first_day: string | null;
+  last_day: string | null;
+  n_days: number;
+  volume: number;
+  volume_usdc: number;
+  first: { implied: string | null; cap: string; p_beyond: number } | null;
+  last: { implied: string | null; cap: string; p_beyond: number } | null;
+  error_7d: number | null;
+  error_30d: number | null;
+  error_90d: number | null;
+  implied_30d: string | null;
+  realized_30d: string | null;
+};
+
+export type BacktestIndex = {
+  generated_at: string;
+  today: string;
+  methodology_version: number;
+  start: string;
+  rules: { min_points: number; min_p_by_cap: number; horizons: number[]; calibration_stride_days: number; max_carry_days: Record<string, number>; settle_lag_days?: number };
+  counts: { events: number; with_rows: number; occurred: number; not_by_cap: number; pending: number; conflict: number; event_days: number; markets: number };
+  horizons: HorizonRow[];
+  calibration: {
+    n: number; events: number; brier: number | null; base_rate: number | null; brier_base_rate: number | null; bins: CalBin[];
+    by_days_to_deadline: { from: number; to: number | null; n: number; brier: number; mean_forecast: number; observed: number }[];
+  };
+  events: BacktestEventSummary[];
+};
+
+/** [date, venue, implied, median, p25, p75, cap, p_beyond_cap, n_points] */
+export type BacktestRow = [string, string, string | null, string | null, string | null, string | null, string, number, number];
+
+export type BacktestScore = {
+  h: number; date: string; venue: string; implied: string; realized: string; capped: boolean; error: number;
+  baseline_error: number; pit_lo: number | null; pit_hi: number | null;
+};
+
+export type BacktestLadder = {
+  key: string; platform: string; shape: "cumulative" | "buckets"; source_id: string; url: string; n_markets: number;
+  volume: number; volume_unit: string;
+  markets: { id: string; label: string | null; deadline: string | null; beyond: boolean; result: "yes" | "no" | null }[];
+};
+
+export type BacktestEvent = {
+  id: string;
+  name: string;
+  category: string | null;
+  description: string | null;
+  notes: string | null;
+  live_event: string | null;
+  primary_venue: string;
+  outcome: BacktestOutcome;
+  ladders: BacktestLadder[];
+  columns: string[];
+  headline: BacktestRow[];
+  venues: Record<string, BacktestRow[]>;
+  scores: BacktestScore[];
 };
