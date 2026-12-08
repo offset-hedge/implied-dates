@@ -5595,14 +5595,15 @@
   "date": "2026-12-08",
   "venue": "kalshi",
   "implied_date": "2027-10-20",
-  "median_date": "2027-06-20",
+  "median_date": "2027-06-22",
   "p25_date": "2027-03-13",
-  "p75_date": "2028-06-10",
-  "p_beyond_cap": 0.195,
+  "p75_date": "2028-06-19",
+  "p_beyond_cap": 0.2,
   "cap_date": "2029-01-19",
-  "hazard_implied_date": "2027-10-18",
+  "hazard_implied_date": "2027-10-19",
   "n_points": 12,
   "flags": [
+   "isotonic_adjusted",
    "stale",
    "wide"
   ],
@@ -5611,8 +5612,8 @@
     "venue": "kalshi",
     "market_id": "KXMJSCHEDULE-27",
     "deadline": "2026-12-31",
-    "p": 0.009,
-    "b": 0.009,
+    "p": 0.0035,
+    "b": 0.0035,
     "method": "midpoint"
    },
    {
@@ -5651,8 +5652,8 @@
     "venue": "kalshi",
     "market_id": "KXMJSCHEDULE-27JUN",
     "deadline": "2027-05-31",
-    "p": 0.47,
-    "b": 0.47,
+    "p": 0.46,
+    "b": 0.46,
     "method": "midpoint"
    },
    {
@@ -5667,16 +5668,16 @@
     "venue": "kalshi",
     "market_id": "KXMJSCHEDULE-27AUG",
     "deadline": "2027-07-31",
-    "p": 0.53,
-    "b": 0.53,
-    "method": "last_trade"
+    "p": 0.565,
+    "b": 0.5639,
+    "method": "midpoint"
    },
    {
     "venue": "kalshi",
     "market_id": "KXMJSCHEDULE-27SEP",
     "deadline": "2027-08-31",
     "p": 0.56,
-    "b": 0.56,
+    "b": 0.5639,
     "method": "last_trade"
    },
    {
@@ -5699,8 +5700,8 @@
     "venue": "kalshi",
     "market_id": "KXMJSCHEDULE-29",
     "deadline": "2029-01-19",
-    "p": 0.805,
-    "b": 0.805,
+    "p": 0.8,
+    "b": 0.8,
     "method": "midpoint"
    }
   ]

@@ -4342,10 +4342,10 @@
   "date": "2026-12-08",
   "venue": "kalshi",
   "implied_date": "2027-03-15",
-  "median_date": "2027-03-18",
+  "median_date": "2027-03-17",
   "p25_date": "2027-03-07",
-  "p75_date": "2027-03-28",
-  "p_beyond_cap": 0.17,
+  "p75_date": "2027-03-27",
+  "p_beyond_cap": 0.155,
   "cap_date": "2027-03-31",
   "hazard_implied_date": "2027-03-12",
   "n_points": 4,
@@ -4371,16 +4371,16 @@
     "venue": "kalshi",
     "market_id": "KXIPHONERELEASE-IPHONE18-27MAR01",
     "deadline": "2027-02-28",
-    "p": 0.065,
-    "b": 0.065,
+    "p": 0.07,
+    "b": 0.07,
     "method": "midpoint"
    },
    {
     "venue": "kalshi",
     "market_id": "KXIPHONERELEASE-IPHONE18-27APR01",
     "deadline": "2027-03-31",
-    "p": 0.83,
-    "b": 0.83,
+    "p": 0.845,
+    "b": 0.845,
     "method": "midpoint"
    }
   ]

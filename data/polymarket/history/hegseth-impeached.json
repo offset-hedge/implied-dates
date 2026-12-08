@@ -892,13 +892,13 @@
  {
   "date": "2026-12-08",
   "venue": "polymarket",
-  "implied_date": "2027-05-02",
-  "median_date": "2027-06-15",
+  "implied_date": "2027-05-01",
+  "median_date": "2027-06-04",
   "p25_date": "2027-02-28",
   "p75_date": null,
-  "p_beyond_cap": 0.475,
+  "p_beyond_cap": 0.45,
   "cap_date": "2027-06-30",
-  "hazard_implied_date": "2027-05-01",
+  "hazard_implied_date": "2027-04-30",
   "n_points": 3,
   "flags": [],
   "points": [
@@ -922,8 +922,8 @@
     "venue": "polymarket",
     "market_id": "5608145",
     "deadline": "2027-06-30",
-    "p": 0.525,
-    "b": 0.525,
+    "p": 0.55,
+    "b": 0.55,
     "method": "midpoint"
    }
   ]

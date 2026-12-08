@@ -1309,8 +1309,8 @@
     "venue": "polymarket",
     "market_id": "568116",
     "deadline": "2026-12-31",
-    "p": 0.0075,
-    "b": 0.0075,
+    "p": 0.0085,
+    "b": 0.0085,
     "method": "midpoint"
    },
    {

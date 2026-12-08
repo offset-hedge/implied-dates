@@ -1211,13 +1211,13 @@
  {
   "date": "2026-12-08",
   "venue": "kalshi",
-  "implied_date": "2027-10-22",
-  "median_date": "2027-09-06",
-  "p25_date": "2027-04-28",
-  "p75_date": "2028-02-24",
+  "implied_date": "2027-11-01",
+  "median_date": "2027-09-20",
+  "p25_date": "2027-05-14",
+  "p75_date": "2028-03-06",
   "p_beyond_cap": 0.1,
   "cap_date": "2028-12-31",
-  "hazard_implied_date": "2027-10-15",
+  "hazard_implied_date": "2027-10-24",
   "n_points": 5,
   "flags": [
    "thin"
@@ -1227,24 +1227,24 @@
     "venue": "kalshi",
     "market_id": "KXFEDCUT-31DEC28-31DEC26",
     "deadline": "2026-12-31",
-    "p": 0.015,
-    "b": 0.015,
+    "p": 0.01,
+    "b": 0.01,
     "method": "midpoint"
    },
    {
     "venue": "kalshi",
     "market_id": "KXFEDCUT-31DEC28-30JUN27",
     "deadline": "2027-06-30",
-    "p": 0.375,
-    "b": 0.375,
+    "p": 0.335,
+    "b": 0.335,
     "method": "midpoint"
    },
    {
     "venue": "kalshi",
     "market_id": "KXFEDCUT-31DEC28-31DEC27",
     "deadline": "2027-12-31",
-    "p": 0.715,
-    "b": 0.715,
+    "p": 0.705,
+    "b": 0.705,
     "method": "midpoint"
    },
    {

@@ -949,15 +949,16 @@
  {
   "date": "2026-12-08",
   "venue": "polymarket",
-  "implied_date": "2026-12-25",
-  "median_date": "2026-12-22",
-  "p25_date": "2026-12-13",
-  "p75_date": "2027-01-02",
-  "p_beyond_cap": 0.026,
+  "implied_date": "2026-12-29",
+  "median_date": "2026-12-30",
+  "p25_date": "2026-12-15",
+  "p75_date": "2027-01-05",
+  "p_beyond_cap": 0.0255,
   "cap_date": "2027-01-31",
-  "hazard_implied_date": "2026-12-24",
+  "hazard_implied_date": "2026-12-28",
   "n_points": 10,
   "flags": [
+   "isotonic_adjusted",
    "wide"
   ],
   "points": [
@@ -965,80 +966,80 @@
     "venue": "polymarket",
     "market_id": "7399052",
     "deadline": "2026-12-09",
-    "p": 0.085,
-    "b": 0.085,
+    "p": 0.022,
+    "b": 0.022,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7399059",
     "deadline": "2026-12-10",
-    "p": 0.16,
-    "b": 0.16,
+    "p": 0.115,
+    "b": 0.1119,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7399060",
     "deadline": "2026-12-11",
-    "p": 0.185,
-    "b": 0.185,
+    "p": 0.11,
+    "b": 0.1119,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7399053",
     "deadline": "2026-12-14",
-    "p": 0.315,
-    "b": 0.315,
+    "p": 0.13,
+    "b": 0.13,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7181819",
     "deadline": "2026-12-15",
-    "p": 0.35,
-    "b": 0.35,
+    "p": 0.265,
+    "b": 0.265,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7504075",
     "deadline": "2026-12-16",
-    "p": 0.365,
-    "b": 0.365,
+    "p": 0.275,
+    "b": 0.275,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "4895505",
     "deadline": "2026-12-31",
-    "p": 0.712,
-    "b": 0.712,
+    "p": 0.518,
+    "b": 0.518,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7578193",
     "deadline": "2027-01-08",
-    "p": 0.86,
-    "b": 0.86,
+    "p": 0.9,
+    "b": 0.8678,
     "method": "last_trade"
    },
    {
     "venue": "polymarket",
     "market_id": "7578192",
     "deadline": "2027-01-15",
-    "p": 0.87,
-    "b": 0.87,
+    "p": 0.845,
+    "b": 0.8678,
     "method": "midpoint"
    },
    {
     "venue": "polymarket",
     "market_id": "7504076",
     "deadline": "2027-01-31",
-    "p": 0.974,
-    "b": 0.974,
+    "p": 0.9745,
+    "b": 0.9745,
     "method": "midpoint"
    }
   ]
