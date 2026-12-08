@@ -3998,5 +3998,100 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "venue": "kalshi",
+  "implied_date": "2027-08-22",
+  "median_date": "2027-11-11",
+  "p25_date": "2027-03-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.455,
+  "cap_date": "2027-12-31",
+  "hazard_implied_date": "2027-08-21",
+  "n_points": 10,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-26DEC11",
+    "deadline": "2026-12-10",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-26DEC18",
+    "deadline": "2026-12-17",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-26DEC25",
+    "deadline": "2026-12-24",
+    "p": 0.02,
+    "b": 0.02,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.055,
+    "b": 0.055,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27JAN16",
+    "deadline": "2027-01-15",
+    "p": 0.065,
+    "b": 0.065,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.155,
+    "b": 0.155,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.205,
+    "b": 0.205,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.26,
+    "b": 0.26,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.325,
+    "b": 0.325,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-28JAN01",
+    "deadline": "2027-12-31",
+    "p": 0.545,
+    "b": 0.545,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

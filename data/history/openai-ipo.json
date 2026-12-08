@@ -7583,5 +7583,100 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "venue": "kalshi",
+  "implied_date": "2027-07-30",
+  "median_date": "2027-09-30",
+  "p25_date": "2027-06-01",
+  "p75_date": null,
+  "p_beyond_cap": 0.5,
+  "cap_date": "2027-09-30",
+  "hazard_implied_date": "2027-07-30",
+  "n_points": 10,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.025,
+    "b": 0.025,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.055,
+    "b": 0.055,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.08,
+    "b": 0.08,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.13,
+    "b": 0.13,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JUN01",
+    "deadline": "2027-05-31",
+    "p": 0.245,
+    "b": 0.245,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.38,
+    "b": 0.38,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27AUG01",
+    "deadline": "2027-07-31",
+    "p": 0.41,
+    "b": 0.41,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27SEP01",
+    "deadline": "2027-08-31",
+    "p": 0.445,
+    "b": 0.445,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27OCT01",
+    "deadline": "2027-09-30",
+    "p": 0.5,
+    "b": 0.5,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

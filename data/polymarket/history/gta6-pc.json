@@ -772,5 +772,92 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "venue": "polymarket",
+  "implied_date": "2027-06-07",
+  "median_date": "2027-04-30",
+  "p25_date": "2027-02-21",
+  "p75_date": "2027-10-03",
+  "p_beyond_cap": 0.165,
+  "cap_date": "2027-12-31",
+  "hazard_implied_date": "2027-06-03",
+  "n_points": 4,
+  "flags": [],
+  "points": [
+   {
+    "venue": "polymarket",
+    "market_id": "6264970",
+    "deadline": "2026-12-31",
+    "p": 0.02,
+    "b": 0.02,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "6264969",
+    "deadline": "2027-03-31",
+    "p": 0.42,
+    "b": 0.42,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "5144353",
+    "deadline": "2027-06-30",
+    "p": 0.66,
+    "b": 0.66,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "5144354",
+    "deadline": "2027-12-31",
+    "p": 0.835,
+    "b": 0.835,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "6264956",
+    "deadline": "2026-12-31",
+    "p": 0.0185,
+    "b": 0.0184,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "6264957",
+    "deadline": "2027-01-31",
+    "p": 0.136,
+    "b": 0.1534,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "6264958",
+    "deadline": "2027-02-28",
+    "p": 0.147,
+    "b": 0.2994,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "6264959",
+    "deadline": "2027-03-31",
+    "p": 0.1205,
+    "b": 0.4191,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "6264960",
+    "deadline": null,
+    "p": 0.585,
+    "b": null,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

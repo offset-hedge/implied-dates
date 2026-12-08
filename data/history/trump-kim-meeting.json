@@ -443,5 +443,55 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "venue": "kalshi",
+  "implied_date": "2028-05-15",
+  "median_date": null,
+  "p25_date": "2027-08-08",
+  "p75_date": null,
+  "p_beyond_cap": 0.54,
+  "cap_date": "2028-12-31",
+  "hazard_implied_date": "2028-05-13",
+  "n_points": 4,
+  "flags": [
+   "mostly_capped",
+   "thin"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXTRUMPKIMMEET-29JAN01-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.02,
+    "b": 0.02,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXTRUMPKIMMEET-29JAN01-27JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.215,
+    "b": 0.215,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXTRUMPKIMMEET-29JAN01-28JAN01",
+    "deadline": "2027-12-31",
+    "p": 0.38,
+    "b": 0.38,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXTRUMPKIMMEET-29JAN01-29JAN01",
+    "deadline": "2028-12-31",
+    "p": 0.46,
+    "b": 0.46,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
