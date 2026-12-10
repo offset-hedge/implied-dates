@@ -4036,5 +4036,46 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "venue": "polymarket",
+  "implied_date": "2027-06-08",
+  "median_date": null,
+  "p25_date": "2027-06-14",
+  "p75_date": null,
+  "p_beyond_cap": 0.715,
+  "cap_date": "2027-06-30",
+  "hazard_implied_date": "2027-06-08",
+  "n_points": 3,
+  "flags": [
+   "mostly_capped"
+  ],
+  "points": [
+   {
+    "venue": "polymarket",
+    "market_id": "656312",
+    "deadline": "2026-12-31",
+    "p": 0.0075,
+    "b": 0.0075,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "3956999",
+    "deadline": "2027-03-31",
+    "p": 0.09,
+    "b": 0.09,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket",
+    "market_id": "3957123",
+    "deadline": "2027-06-30",
+    "p": 0.285,
+    "b": 0.285,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

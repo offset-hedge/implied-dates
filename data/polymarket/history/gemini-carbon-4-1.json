@@ -986,5 +986,200 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-28",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.82,
+  "cap_date": "2026-12-31",
+  "hazard_implied_date": "2026-12-28",
+  "n_points": 21,
+  "flags": [
+   "mostly_capped",
+   "thin",
+   "wide"
+  ],
+  "points": [
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029453",
+    "deadline": "2026-12-11",
+    "p": 0.137,
+    "b": 0.1248,
+    "method": "last_trade"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029454",
+    "deadline": "2026-12-12",
+    "p": 0.0015,
+    "b": 0.1262,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029455",
+    "deadline": "2026-12-13",
+    "p": 0.005,
+    "b": 0.1308,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029456",
+    "deadline": "2026-12-14",
+    "p": 0.0015,
+    "b": 0.1321,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029457",
+    "deadline": "2026-12-15",
+    "p": 0.001,
+    "b": 0.133,
+    "method": "last_trade"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029458",
+    "deadline": "2026-12-16",
+    "p": 0.0015,
+    "b": 0.1344,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029459",
+    "deadline": "2026-12-17",
+    "p": 0.0055,
+    "b": 0.1394,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029460",
+    "deadline": "2026-12-18",
+    "p": 0.0015,
+    "b": 0.1408,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029462",
+    "deadline": "2026-12-19",
+    "p": 0.0035,
+    "b": 0.144,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029464",
+    "deadline": "2026-12-20",
+    "p": 0.0015,
+    "b": 0.1453,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029466",
+    "deadline": "2026-12-21",
+    "p": 0.005,
+    "b": 0.1499,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029468",
+    "deadline": "2026-12-22",
+    "p": 0.0015,
+    "b": 0.1513,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029471",
+    "deadline": "2026-12-23",
+    "p": 0.0055,
+    "b": 0.1563,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029474",
+    "deadline": "2026-12-24",
+    "p": 0.005,
+    "b": 0.1608,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029478",
+    "deadline": "2026-12-25",
+    "p": 0.005,
+    "b": 0.1654,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029484",
+    "deadline": "2026-12-26",
+    "p": 0.0015,
+    "b": 0.1667,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029486",
+    "deadline": "2026-12-27",
+    "p": 0.0045,
+    "b": 0.1708,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029488",
+    "deadline": "2026-12-28",
+    "p": 0.003,
+    "b": 0.1736,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029490",
+    "deadline": "2026-12-29",
+    "p": 0.0015,
+    "b": 0.1749,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029492",
+    "deadline": "2026-12-30",
+    "p": 0.004,
+    "b": 0.1786,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029494",
+    "deadline": "2026-12-31",
+    "p": 0.0015,
+    "b": 0.18,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029497",
+    "deadline": null,
+    "p": 0.9,
+    "b": null,
+    "method": "last_trade"
+   }
+  ]
  }
 ]
