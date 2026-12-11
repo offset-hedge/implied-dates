@@ -7776,5 +7776,103 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "venue": "kalshi",
+  "implied_date": "2027-08-04",
+  "median_date": "2027-09-15",
+  "p25_date": "2027-06-12",
+  "p75_date": null,
+  "p_beyond_cap": 0.33,
+  "cap_date": "2027-09-30",
+  "hazard_implied_date": "2027-08-04",
+  "n_points": 10,
+  "flags": [
+   "isotonic_adjusted",
+   "wide"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.025,
+    "b": 0.025,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.06,
+    "b": 0.06,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.07,
+    "b": 0.07,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.18,
+    "b": 0.18,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JUN01",
+    "deadline": "2027-05-31",
+    "p": 0.195,
+    "b": 0.195,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.45,
+    "b": 0.3304,
+    "method": "last_trade"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27AUG01",
+    "deadline": "2027-07-31",
+    "p": 0.41,
+    "b": 0.3304,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27SEP01",
+    "deadline": "2027-08-31",
+    "p": 0.07,
+    "b": 0.3304,
+    "method": "last_trade"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27OCT01",
+    "deadline": "2027-09-30",
+    "p": 0.67,
+    "b": 0.67,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

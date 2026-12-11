@@ -4180,5 +4180,92 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "venue": "kalshi",
+  "implied_date": "2027-07-28",
+  "median_date": "2027-07-25",
+  "p25_date": "2027-03-19",
+  "p75_date": null,
+  "p_beyond_cap": 0.325,
+  "cap_date": "2027-12-31",
+  "hazard_implied_date": "2027-07-25",
+  "n_points": 9,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-26DEC18",
+    "deadline": "2026-12-17",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-26DEC25",
+    "deadline": "2026-12-24",
+    "p": 0.01,
+    "b": 0.01,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.025,
+    "b": 0.025,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27JAN16",
+    "deadline": "2027-01-15",
+    "p": 0.045,
+    "b": 0.045,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.095,
+    "b": 0.095,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.195,
+    "b": 0.195,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.285,
+    "b": 0.285,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-27MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.405,
+    "b": 0.405,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCOMPANYACTIONMERGER-27-28JAN01",
+    "deadline": "2027-12-31",
+    "p": 0.675,
+    "b": 0.675,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
