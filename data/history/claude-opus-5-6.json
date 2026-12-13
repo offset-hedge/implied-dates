@@ -735,5 +735,46 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "venue": "kalshi",
+  "implied_date": "2026-12-25",
+  "median_date": "2026-12-26",
+  "p25_date": "2026-12-18",
+  "p75_date": null,
+  "p_beyond_cap": 0.42,
+  "cap_date": "2026-12-31",
+  "hazard_implied_date": "2026-12-24",
+  "n_points": 3,
+  "flags": [
+   "thin"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXCLAUDE-OPUS56-26DEC16",
+    "deadline": "2026-12-15",
+    "p": 0.12,
+    "b": 0.12,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCLAUDE-OPUS56-26DEC25",
+    "deadline": "2026-12-24",
+    "p": 0.475,
+    "b": 0.475,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXCLAUDE-OPUS56-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.58,
+    "b": 0.58,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

@@ -7972,5 +7972,102 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "venue": "kalshi",
+  "implied_date": "2027-05-30",
+  "median_date": "2027-05-03",
+  "p25_date": "2027-03-25",
+  "p75_date": "2027-09-09",
+  "p_beyond_cap": 0.185,
+  "cap_date": "2027-09-30",
+  "hazard_implied_date": "2027-05-30",
+  "n_points": 10,
+  "flags": [
+   "wide"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.015,
+    "b": 0.015,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.16,
+    "b": 0.16,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.27,
+    "b": 0.27,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.49,
+    "b": 0.49,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JUN01",
+    "deadline": "2027-05-31",
+    "p": 0.59,
+    "b": 0.59,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.655,
+    "b": 0.655,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27AUG01",
+    "deadline": "2027-07-31",
+    "p": 0.72,
+    "b": 0.72,
+    "method": "last_trade"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27SEP01",
+    "deadline": "2027-08-31",
+    "p": 0.72,
+    "b": 0.72,
+    "method": "last_trade"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27OCT01",
+    "deadline": "2027-09-30",
+    "p": 0.815,
+    "b": 0.815,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
