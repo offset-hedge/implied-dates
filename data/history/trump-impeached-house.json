@@ -6658,5 +6658,100 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "venue": "kalshi",
+  "implied_date": "2027-09-14",
+  "median_date": "2027-11-15",
+  "p25_date": "2027-06-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.465,
+  "cap_date": "2027-12-31",
+  "hazard_implied_date": "2027-09-14",
+  "n_points": 10,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.003,
+    "b": 0.003,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.045,
+    "b": 0.045,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.085,
+    "b": 0.085,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-APR01",
+    "deadline": "2027-03-31",
+    "p": 0.145,
+    "b": 0.145,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.185,
+    "b": 0.185,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-JUN01",
+    "deadline": "2027-05-31",
+    "p": 0.235,
+    "b": 0.235,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.285,
+    "b": 0.285,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-AUG01",
+    "deadline": "2027-07-31",
+    "p": 0.39,
+    "b": 0.39,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-OCT01",
+    "deadline": "2027-09-30",
+    "p": 0.465,
+    "b": 0.465,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-28-JAN01",
+    "deadline": "2027-12-31",
+    "p": 0.535,
+    "b": 0.535,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

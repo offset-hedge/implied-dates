@@ -841,5 +841,63 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "venue": "kalshi",
+  "implied_date": "2026-12-27",
+  "median_date": "2026-12-25",
+  "p25_date": "2026-12-21",
+  "p75_date": "2026-12-30",
+  "p_beyond_cap": 0.005,
+  "cap_date": "2027-03-31",
+  "hazard_implied_date": "2026-12-25",
+  "n_points": 5,
+  "flags": [
+   "isotonic_adjusted",
+   "thin"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.8,
+    "b": 0.8,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27JAN15",
+    "deadline": "2027-01-14",
+    "p": 0.98,
+    "b": 0.98,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.99,
+    "b": 0.9872,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.985,
+    "b": 0.9872,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXSPACEXSTARSHIP-16-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.995,
+    "b": 0.995,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
