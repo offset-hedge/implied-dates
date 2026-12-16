@@ -5086,13 +5086,13 @@
  {
   "date": "2026-12-16",
   "venue": "kalshi",
-  "implied_date": "2028-07-25",
+  "implied_date": "2028-07-23",
   "median_date": "2027-12-22",
-  "p25_date": "2027-07-11",
+  "p25_date": "2027-06-20",
   "p75_date": "2029-07-02",
   "p_beyond_cap": 0.18,
   "cap_date": "2030-12-31",
-  "hazard_implied_date": "2028-07-22",
+  "hazard_implied_date": "2028-07-20",
   "n_points": 11,
   "flags": [],
   "points": [
@@ -5116,8 +5116,8 @@
     "venue": "kalshi",
     "market_id": "KXAGICO-COMP-27Q2",
     "deadline": "2027-06-30",
-    "p": 0.235,
-    "b": 0.235,
+    "p": 0.265,
+    "b": 0.265,
     "method": "midpoint"
    },
    {

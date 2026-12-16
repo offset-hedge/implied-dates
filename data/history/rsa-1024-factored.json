@@ -515,13 +515,13 @@
  {
   "date": "2026-12-16",
   "venue": "kalshi",
-  "implied_date": "2029-02-15",
-  "median_date": "2028-05-21",
+  "implied_date": "2029-02-22",
+  "median_date": "2028-06-08",
   "p25_date": "2027-07-18",
   "p75_date": "2031-05-02",
   "p_beyond_cap": 0.22,
   "cap_date": "2031-12-31",
-  "hazard_implied_date": "2029-02-04",
+  "hazard_implied_date": "2029-02-11",
   "n_points": 5,
   "flags": [
    "thin"
@@ -547,8 +547,8 @@
     "venue": "kalshi",
     "market_id": "KXRSA1024-RSAB-29JAN01",
     "deadline": "2028-12-31",
-    "p": 0.61,
-    "b": 0.61,
+    "p": 0.59,
+    "b": 0.59,
     "method": "midpoint"
    },
    {

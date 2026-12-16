@@ -4671,10 +4671,10 @@
   "date": "2026-12-16",
   "venue": "kalshi",
   "implied_date": "2027-03-15",
-  "median_date": "2027-03-17",
+  "median_date": "2027-03-18",
   "p25_date": "2027-03-06",
-  "p75_date": "2027-03-28",
-  "p_beyond_cap": 0.185,
+  "p75_date": "2027-03-29",
+  "p_beyond_cap": 0.2,
   "cap_date": "2027-03-31",
   "hazard_implied_date": "2027-03-12",
   "n_points": 4,
@@ -4708,8 +4708,8 @@
     "venue": "kalshi",
     "market_id": "KXIPHONERELEASE-IPHONE18-27APR01",
     "deadline": "2027-03-31",
-    "p": 0.815,
-    "b": 0.815,
+    "p": 0.8,
+    "b": 0.8,
     "method": "midpoint"
    }
   ]

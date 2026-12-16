@@ -655,13 +655,13 @@
  {
   "date": "2026-12-16",
   "venue": "kalshi",
-  "implied_date": "2030-08-25",
-  "median_date": "2029-04-16",
-  "p25_date": "2028-04-23",
+  "implied_date": "2030-08-28",
+  "median_date": "2029-04-17",
+  "p25_date": "2028-04-24",
   "p75_date": null,
-  "p_beyond_cap": 0.3189,
+  "p_beyond_cap": 0.3201,
   "cap_date": "2034-12-31",
-  "hazard_implied_date": "2030-07-26",
+  "hazard_implied_date": "2030-07-29",
   "n_points": 5,
   "flags": [
    "isotonic_adjusted",
@@ -690,7 +690,7 @@
     "market_id": "KXRSA2048-RSAB-30JAN01",
     "deadline": "2029-12-31",
     "p": 0.72,
-    "b": 0.6811,
+    "b": 0.6799,
     "method": "last_trade"
    },
    {
@@ -698,15 +698,15 @@
     "market_id": "KXRSA2048-RSAB-32JAN01",
     "deadline": "2031-12-31",
     "p": 0.64,
-    "b": 0.6811,
+    "b": 0.6799,
     "method": "last_trade"
    },
    {
     "venue": "kalshi",
     "market_id": "KXRSA2048-RSAB-35JAN01",
     "deadline": "2034-12-31",
-    "p": 0.66,
-    "b": 0.6811,
+    "p": 0.655,
+    "b": 0.6799,
     "method": "midpoint"
    }
   ]
