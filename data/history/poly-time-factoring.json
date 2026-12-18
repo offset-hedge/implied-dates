@@ -827,5 +827,64 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "venue": "kalshi",
+  "implied_date": "2031-12-25",
+  "median_date": null,
+  "p25_date": "2028-02-25",
+  "p75_date": null,
+  "p_beyond_cap": 0.52,
+  "cap_date": "2034-12-31",
+  "hazard_implied_date": "2031-12-20",
+  "n_points": 5,
+  "flags": [
+   "mostly_capped",
+   "thin",
+   "wide"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXFACTORP-35-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.015,
+    "b": 0.015,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXFACTORP-35-27JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.03,
+    "b": 0.03,
+    "method": "last_trade"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXFACTORP-35-28JAN01",
+    "deadline": "2027-12-31",
+    "p": 0.235,
+    "b": 0.235,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXFACTORP-35-30JAN01",
+    "deadline": "2029-12-31",
+    "p": 0.43,
+    "b": 0.43,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXFACTORP-35-35JAN01",
+    "deadline": "2034-12-31",
+    "p": 0.48,
+    "b": 0.48,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
