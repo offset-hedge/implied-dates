@@ -2449,5 +2449,127 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-31",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.9594,
+  "cap_date": "2026-12-31",
+  "hazard_implied_date": "2026-12-31",
+  "n_points": 12,
+  "flags": [
+   "mostly_capped",
+   "thin"
+  ],
+  "points": [
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029464",
+    "deadline": "2026-12-20",
+    "p": 0.0015,
+    "b": 0.0015,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029466",
+    "deadline": "2026-12-21",
+    "p": 0.003,
+    "b": 0.0046,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029468",
+    "deadline": "2026-12-22",
+    "p": 0.0015,
+    "b": 0.0061,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029471",
+    "deadline": "2026-12-23",
+    "p": 0.006,
+    "b": 0.0122,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029474",
+    "deadline": "2026-12-24",
+    "p": 0.004,
+    "b": 0.0162,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029478",
+    "deadline": "2026-12-25",
+    "p": 0.004,
+    "b": 0.0203,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029484",
+    "deadline": "2026-12-26",
+    "p": 0.004,
+    "b": 0.0244,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029486",
+    "deadline": "2026-12-27",
+    "p": 0.0045,
+    "b": 0.0289,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029488",
+    "deadline": "2026-12-28",
+    "p": 0.0035,
+    "b": 0.0325,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029490",
+    "deadline": "2026-12-29",
+    "p": 0.0015,
+    "b": 0.034,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029492",
+    "deadline": "2026-12-30",
+    "p": 0.005,
+    "b": 0.0391,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029494",
+    "deadline": "2026-12-31",
+    "p": 0.0015,
+    "b": 0.0406,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029497",
+    "deadline": null,
+    "p": 0.945,
+    "b": null,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

@@ -6943,5 +6943,100 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "venue": "kalshi",
+  "implied_date": "2027-09-04",
+  "median_date": "2027-10-15",
+  "p25_date": "2027-05-09",
+  "p75_date": null,
+  "p_beyond_cap": 0.425,
+  "cap_date": "2027-12-31",
+  "hazard_implied_date": "2027-09-03",
+  "n_points": 10,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.0025,
+    "b": 0.0025,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.055,
+    "b": 0.055,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.095,
+    "b": 0.095,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-APR01",
+    "deadline": "2027-03-31",
+    "p": 0.165,
+    "b": 0.165,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.235,
+    "b": 0.235,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-JUN01",
+    "deadline": "2027-05-31",
+    "p": 0.285,
+    "b": 0.285,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.355,
+    "b": 0.355,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-AUG01",
+    "deadline": "2027-07-31",
+    "p": 0.405,
+    "b": 0.405,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-27-OCT01",
+    "deadline": "2027-09-30",
+    "p": 0.485,
+    "b": 0.485,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIMPEACH-28-JAN01",
+    "deadline": "2027-12-31",
+    "p": 0.575,
+    "b": 0.575,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
