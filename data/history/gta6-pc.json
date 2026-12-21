@@ -1950,5 +1950,119 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "venue": "kalshi",
+  "implied_date": "2027-06-13",
+  "median_date": "2027-05-04",
+  "p25_date": "2027-04-01",
+  "p75_date": "2027-09-08",
+  "p_beyond_cap": 0.0959,
+  "cap_date": "2027-12-31",
+  "hazard_implied_date": "2027-06-12",
+  "n_points": 12,
+  "flags": [
+   "isotonic_adjusted",
+   "wide"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27FEB",
+    "deadline": "2027-01-31",
+    "p": 0.065,
+    "b": 0.065,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27MAR",
+    "deadline": "2027-02-28",
+    "p": 0.095,
+    "b": 0.095,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27APR",
+    "deadline": "2027-03-31",
+    "p": 0.245,
+    "b": 0.245,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27MAY",
+    "deadline": "2027-04-30",
+    "p": 0.48,
+    "b": 0.48,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27JUN",
+    "deadline": "2027-05-31",
+    "p": 0.64,
+    "b": 0.6278,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27JUL",
+    "deadline": "2027-06-30",
+    "p": 0.62,
+    "b": 0.6278,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27AUG",
+    "deadline": "2027-07-31",
+    "p": 0.735,
+    "b": 0.7276,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27SEP",
+    "deadline": "2027-08-31",
+    "p": 0.72,
+    "b": 0.7276,
+    "method": "last_trade"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27OCT",
+    "deadline": "2027-09-30",
+    "p": 0.815,
+    "b": 0.8077,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27NOV",
+    "deadline": "2027-10-31",
+    "p": 0.8,
+    "b": 0.8077,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-27DEC",
+    "deadline": "2027-11-30",
+    "p": 0.94,
+    "b": 0.9041,
+    "method": "last_trade"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAPCRELEASE-GTA6PC-28",
+    "deadline": "2027-12-31",
+    "p": 0.89,
+    "b": 0.9041,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
