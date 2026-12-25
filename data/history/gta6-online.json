@@ -2158,5 +2158,60 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "venue": "kalshi",
+  "implied_date": "2027-08-23",
+  "median_date": "2027-08-27",
+  "p25_date": "2027-06-02",
+  "p75_date": "2027-11-29",
+  "p_beyond_cap": 0.165,
+  "cap_date": "2027-12-31",
+  "hazard_implied_date": "2027-08-12",
+  "n_points": 5,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAONLINE-GTA6ONLINE-27",
+    "deadline": "2026-12-31",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAONLINE-GTA6ONLINE-27FEB",
+    "deadline": "2027-01-31",
+    "p": 0.015,
+    "b": 0.015,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAONLINE-GTA6ONLINE-27MAY",
+    "deadline": "2027-04-30",
+    "p": 0.135,
+    "b": 0.135,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAONLINE-GTA6ONLINE-27B",
+    "deadline": "2027-06-30",
+    "p": 0.345,
+    "b": 0.345,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXGTAONLINE-GTA6ONLINE-28",
+    "deadline": "2027-12-31",
+    "p": 0.835,
+    "b": 0.835,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
