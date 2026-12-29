@@ -6421,5 +6421,108 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "venue": "kalshi",
+  "implied_date": "2028-06-29",
+  "median_date": "2027-11-08",
+  "p25_date": "2027-05-27",
+  "p75_date": "2029-07-17",
+  "p_beyond_cap": 0.155,
+  "cap_date": "2030-12-31",
+  "hazard_implied_date": "2028-06-26",
+  "n_points": 11,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-26Q4",
+    "deadline": "2026-12-31",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-27Q1",
+    "deadline": "2027-03-31",
+    "p": 0.175,
+    "b": 0.175,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-27Q2",
+    "deadline": "2027-06-30",
+    "p": 0.295,
+    "b": 0.295,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-27Q3",
+    "deadline": "2027-09-30",
+    "p": 0.445,
+    "b": 0.445,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-27Q4",
+    "deadline": "2027-12-31",
+    "p": 0.575,
+    "b": 0.575,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-28Q1",
+    "deadline": "2028-03-31",
+    "p": 0.595,
+    "b": 0.595,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-28Q2",
+    "deadline": "2028-06-30",
+    "p": 0.64,
+    "b": 0.64,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-28Q3",
+    "deadline": "2028-09-30",
+    "p": 0.66,
+    "b": 0.66,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-28Q4",
+    "deadline": "2028-12-31",
+    "p": 0.685,
+    "b": 0.685,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-29",
+    "deadline": "2029-12-31",
+    "p": 0.805,
+    "b": 0.805,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-30",
+    "deadline": "2030-12-31",
+    "p": 0.845,
+    "b": 0.845,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
