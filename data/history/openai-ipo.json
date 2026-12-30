@@ -9604,5 +9604,100 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "venue": "kalshi",
+  "implied_date": "2027-06-06",
+  "median_date": "2027-06-01",
+  "p25_date": "2027-03-30",
+  "p75_date": "2027-08-31",
+  "p_beyond_cap": 0.23,
+  "cap_date": "2027-09-30",
+  "hazard_implied_date": "2027-06-06",
+  "n_points": 10,
+  "flags": [],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JAN01",
+    "deadline": "2026-12-31",
+    "p": 0.005,
+    "b": 0.005,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27FEB01",
+    "deadline": "2027-01-31",
+    "p": 0.015,
+    "b": 0.015,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAR01",
+    "deadline": "2027-02-28",
+    "p": 0.115,
+    "b": 0.115,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27APR01",
+    "deadline": "2027-03-31",
+    "p": 0.255,
+    "b": 0.255,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27MAY01",
+    "deadline": "2027-04-30",
+    "p": 0.395,
+    "b": 0.395,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-27JUN01",
+    "deadline": "2027-05-31",
+    "p": 0.495,
+    "b": 0.495,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27JUL01",
+    "deadline": "2027-06-30",
+    "p": 0.665,
+    "b": 0.665,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27AUG01",
+    "deadline": "2027-07-31",
+    "p": 0.71,
+    "b": 0.71,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27SEP01",
+    "deadline": "2027-08-31",
+    "p": 0.75,
+    "b": 0.75,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXIPOOPENAI-DATE-27OCT01",
+    "deadline": "2027-09-30",
+    "p": 0.77,
+    "b": 0.77,
+    "method": "midpoint"
+   }
+  ]
  }
 ]

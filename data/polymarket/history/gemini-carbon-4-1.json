@@ -3351,5 +3351,39 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "venue": "polymarket_buckets",
+  "implied_date": "2026-12-31",
+  "median_date": null,
+  "p25_date": null,
+  "p75_date": null,
+  "p_beyond_cap": 0.9974,
+  "cap_date": "2026-12-31",
+  "hazard_implied_date": "2026-12-31",
+  "n_points": 1,
+  "flags": [
+   "mostly_capped",
+   "thin"
+  ],
+  "points": [
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029494",
+    "deadline": "2026-12-31",
+    "p": 0.0025,
+    "b": 0.0026,
+    "method": "midpoint"
+   },
+   {
+    "venue": "polymarket_buckets",
+    "market_id": "7029497",
+    "deadline": null,
+    "p": 0.966,
+    "b": null,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
