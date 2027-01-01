@@ -6724,5 +6724,102 @@
     "method": "midpoint"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "venue": "kalshi",
+  "implied_date": "2028-06-06",
+  "median_date": "2027-11-01",
+  "p25_date": "2027-06-01",
+  "p75_date": "2029-05-03",
+  "p_beyond_cap": 0.145,
+  "cap_date": "2030-12-31",
+  "hazard_implied_date": "2028-06-04",
+  "n_points": 10,
+  "flags": [
+   "isotonic_adjusted"
+  ],
+  "points": [
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-27Q1",
+    "deadline": "2027-03-31",
+    "p": 0.155,
+    "b": 0.155,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-27Q2",
+    "deadline": "2027-06-30",
+    "p": 0.295,
+    "b": 0.295,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-27Q3",
+    "deadline": "2027-09-30",
+    "p": 0.465,
+    "b": 0.465,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-27Q4",
+    "deadline": "2027-12-31",
+    "p": 0.565,
+    "b": 0.565,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-28Q1",
+    "deadline": "2028-03-31",
+    "p": 0.63,
+    "b": 0.63,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-28Q2",
+    "deadline": "2028-06-30",
+    "p": 0.695,
+    "b": 0.695,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-28Q3",
+    "deadline": "2028-09-30",
+    "p": 0.735,
+    "b": 0.7221,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-28Q4",
+    "deadline": "2028-12-31",
+    "p": 0.7,
+    "b": 0.7221,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-29",
+    "deadline": "2029-12-31",
+    "p": 0.805,
+    "b": 0.805,
+    "method": "midpoint"
+   },
+   {
+    "venue": "kalshi",
+    "market_id": "KXAGICO-COMP-30",
+    "deadline": "2030-12-31",
+    "p": 0.855,
+    "b": 0.855,
+    "method": "midpoint"
+   }
+  ]
  }
 ]
